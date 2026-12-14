@@ -364,7 +364,7 @@ void sensitize(char *dp)
 
 void simulate(char *dp)
 {
-iki_register_root_pointers(7, 34056, -7,0,54040, -7,0,29320, -7,0,85616, 19,0,0,25768, 20,2, 0, 32,26152, 21,0,0,25960, 20,2, 0, 32) ; 
+iki_register_root_pointers(7, 85616, 19,0,0,29320, -7,0,34056, -7,0,25768, 20,2, 0, 32,26152, 21,0,0,25960, 20,2, 0, 32,54040, -7,0) ; 
 		iki_schedule_processes_at_time_zero(dp, "xsim.dir/tb_aes128_behav/xsim.reloc");
 	// Initialize Verilog nets in mixed simulation, for the cases when the value at time 0 should be propagated from the mixed language Vhdl net
 	iki_execute_processes();
@@ -374,8 +374,8 @@ iki_register_root_pointers(7, 34056, -7,0,54040, -7,0,29320, -7,0,85616, 19,0,0,
 
 }
 #include "iki_bridge.h"
-void subprog_m_e09f3141_a16fb330_2() ;
-static char* ng20[] = {(void *)subprog_m_e09f3141_a16fb330_2};
+void subprog_m_82b92643_a16fb330_2() ;
+static char* ng20[] = {(void *)subprog_m_82b92643_a16fb330_2};
 void relocate(char *);
 
 void sensitize(char *);

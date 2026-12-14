@@ -57,7 +57,6 @@ if {$::dispatch::connected} {
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param general.usePosixSpawnForFork 1
-set_param chipscope.maxJobs 3
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7a100tcsg324-1
 
@@ -86,7 +85,6 @@ read_verilog -library xil_defaultlib -sv {
   F:/Project/AES-128/AES-128.srcs/sources_1/new/inv_shift_rows.sv
   F:/Project/AES-128/AES-128.srcs/sources_1/new/inv_mix_columns.sv
   F:/Project/AES-128/AES-128.srcs/sources_1/new/inv_sbox.sv
-  F:/Project/AES-128/AES-128.srcs/sources_1/new/tb_aes128_raw.sv
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being

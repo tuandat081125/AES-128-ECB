@@ -572,6 +572,8 @@ module aes128(
     set_done = 0;
     clr_done = 0;
     clr_round_count = 0;
+    ld_round_running = 0;
+    clr_round_running = 0; 
     case(state)
       IDLE: begin
         if(start) begin

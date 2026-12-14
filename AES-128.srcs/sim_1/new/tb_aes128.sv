@@ -158,6 +158,7 @@ class aes_generator;
     t.key = 128'h000102030405060708090a0b0c0d0e0f;
     t.data_in = 128'h69c4e0d86a7b0430d8cdb78070b4c55a; t.inv = 1;
     gen2drv.put(t);
+    
   endtask
   
   task run_random(int n);
