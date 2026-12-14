@@ -1,10 +1,51 @@
 Time resolution is 1 ps
-Error: MISMATCH inv=0 key=000102030405060708090a0b0c0d0e0f data_in=00112233445566778899aabbccddeeff data_out=69c4e0d86a7b0430d8cdb78070b4c55a exp=00000000000000000000000000000000
-Time: 365 ns  Iteration: 1  Process: /$unit_aes128_sv_3205676280/aes_scoreboard::run  Scope: $unit_aes128_sv_3205676280.aes_scoreboard::run  File: F:/Project/AES-128/AES-128.srcs/sim_1/new/tb_aes128.sv Line: 458
-Error: MISMATCH inv=1 key=000102030405060708090a0b0c0d0e0f data_in=69c4e0d86a7b0430d8cdb78070b4c55a data_out=00112233445566778899aabbccddeeff exp=00000000000000000000000000000000
-Time: 715 ns  Iteration: 1  Process: /$unit_aes128_sv_3205676280/aes_scoreboard::run  Scope: $unit_aes128_sv_3205676280.aes_scoreboard::run  File: F:/Project/AES-128/AES-128.srcs/sim_1/new/tb_aes128.sv Line: 458
-Error: TIMEOUT: in_scb pass=104 fail=0, scb pass=0 fail=2
-Time: 5020 ns  Iteration: 0  Process: /$unit_aes128_sv_3205676280/aes_env::run/xilinx_isim_temp_7_ln573disable_fork_::_Block567_7  Scope: $unit_aes128_sv_3205676280.aes_env::run  File: F:/Project/AES-128/AES-128.srcs/sim_1/new/tb_aes128.sv Line: 569
-SCOREBOARD: PASS=0 FAIL=2
-SCOREBOARD: PASS=104 FAIL=0
-$finish called at time : 5020 ns : File "F:/Project/AES-128/AES-128.srcs/sim_1/new/tb_aes128.sv" Line 617
+20000 DRV got txn inv=0 key=000102030405060708090a0b0c0d0e0f
+365000 DRV done waiting
+365000 DRV got txn inv=1 key=000102030405060708090a0b0c0d0e0f
+715000 DRV done waiting
+715000 DRV got txn inv=1 key=e64e94c9fe0adad703bad30ddd037901
+1065000 DRV done waiting
+1065000 DRV got txn inv=1 key=fc18593db66fdbba19751e67c6fddf4f
+1415000 DRV done waiting
+1415000 DRV got txn inv=0 key=32135bdfd3286b793c5df8c605e422f0
+1765000 DRV done waiting
+1765000 DRV got txn inv=0 key=95e461d0eb758673c8930645fe9602e8
+Error: MISMATCH inv=0 key=32135bdfd3286b793c5df8c605e422f0 data_in=d31b545c8b906cb833fa4004cd37316c data_out=a3319b180910456af41dcc119c9e8e1f exp=099821ae31d9fbf775b134b01bcfd782
+Time: 1765 ns  Iteration: 1  Process: /$unit_aes128_sv_1086162950/aes_scoreboard::run  Scope: $unit_aes128_sv_1086162950.aes_scoreboard::run  File: F:/Project/AES-128/AES-128.srcs/sim_1/new/tb_aes128.sv Line: 624
+2115000 DRV done waiting
+2115000 DRV got txn inv=0 key=ec2294f7e0f5e93d2d7683dd8eebdd50
+Error: MISMATCH inv=0 key=95e461d0eb758673c8930645fe9602e8 data_in=e209133885eb993ae444c17de3731050 data_out=a48ecb8f5dcdd685d190f3a97fd336b6 exp=19e2dce7177f7b4cb734a0441ffa4e39
+Time: 2115 ns  Iteration: 1  Process: /$unit_aes128_sv_1086162950/aes_scoreboard::run  Scope: $unit_aes128_sv_1086162950.aes_scoreboard::run  File: F:/Project/AES-128/AES-128.srcs/sim_1/new/tb_aes128.sv Line: 624
+2465000 DRV done waiting
+2465000 DRV got txn inv=0 key=3204da0d9a03097ae35390bbfe670678
+Error: MISMATCH inv=0 key=ec2294f7e0f5e93d2d7683dd8eebdd50 data_in=d0bfa9e2ecc226062c22da7fc1d3cc92 data_out=0c6439334e0c36b86a30b2140afbf8b0 exp=1ac1b0cdcaad3680005349c1c0555de5
+Time: 2465 ns  Iteration: 1  Process: /$unit_aes128_sv_1086162950/aes_scoreboard::run  Scope: $unit_aes128_sv_1086162950.aes_scoreboard::run  File: F:/Project/AES-128/AES-128.srcs/sim_1/new/tb_aes128.sv Line: 624
+2815000 DRV done waiting
+2815000 DRV got txn inv=1 key=d6e0567e2b184356ceb8dbb1f751f874
+Error: MISMATCH inv=0 key=3204da0d9a03097ae35390bbfe670678 data_in=35ead39d8e6de5970ca246c53783cd25 data_out=d6afe7f0e35e44a58cf08452939f0e0c exp=78981059bead536cbfa5b86674eb137f
+Time: 2815 ns  Iteration: 1  Process: /$unit_aes128_sv_1086162950/aes_scoreboard::run  Scope: $unit_aes128_sv_1086162950.aes_scoreboard::run  File: F:/Project/AES-128/AES-128.srcs/sim_1/new/tb_aes128.sv Line: 624
+3165000 DRV done waiting
+3165000 DRV got txn inv=1 key=d2712a069f00c4503131571babef567e
+3515000 DRV done waiting
+3515000 DRV got txn inv=1 key=b69ef64eadeb39229c24540b2c698306
+3865000 DRV done waiting
+3865000 DRV got txn inv=1 key=c8f3b29fbe40af0a0b16d4ae3d361b90
+4215000 DRV done waiting
+4215000 DRV got txn inv=0 key=00000000000000000000000000000000
+4565000 DRV done waiting
+4565000 DRV got txn inv=1 key=00000000000000000000000000000000
+Error: MISMATCH inv=0 key=00000000000000000000000000000000 data_in=00000000000000000000000000000000 data_out=ce3aa66cb77dac36082341c45210ed11 exp=66e94bd4ef8a2c3b884cfa59ca342b2e
+Time: 4565 ns  Iteration: 1  Process: /$unit_aes128_sv_1086162950/aes_scoreboard::run  Scope: $unit_aes128_sv_1086162950.aes_scoreboard::run  File: F:/Project/AES-128/AES-128.srcs/sim_1/new/tb_aes128.sv Line: 624
+4915000 DRV done waiting
+4915000 DRV got txn inv=0 key=ffffffffffffffffffffffffffffffff
+5265000 DRV done waiting
+5265000 DRV got txn inv=1 key=ffffffffffffffffffffffffffffffff
+Error: MISMATCH inv=0 key=ffffffffffffffffffffffffffffffff data_in=ffffffffffffffffffffffffffffffff data_out=acdfc82f6d9dbe5ca918c78eb14836b9 exp=bcbf217cb280cf30b2517052193ab979
+Time: 5265 ns  Iteration: 1  Process: /$unit_aes128_sv_1086162950/aes_scoreboard::run  Scope: $unit_aes128_sv_1086162950.aes_scoreboard::run  File: F:/Project/AES-128/AES-128.srcs/sim_1/new/tb_aes128.sv Line: 624
+5615000 DRV done waiting
+Error: TIMEOUT: in_scb pass=104 fail=0, scb pass=10 fail=6
+Time: 40020 ns  Iteration: 0  Process: /$unit_aes128_sv_1086162950/aes_env::run/xilinx_isim_temp_7_ln749disable_fork_::_Block743_7  Scope: $unit_aes128_sv_1086162950.aes_env::run  File: F:/Project/AES-128/AES-128.srcs/sim_1/new/tb_aes128.sv Line: 745
+SCOREBOARD: PASS=10 FAIL=6
+-------------------------------------------------
+INTERNAL SCOREBOARD: PASS=104 FAIL=0
+$finish called at time : 40020 ns : File "F:/Project/AES-128/AES-128.srcs/sim_1/new/tb_aes128.sv" Line 793

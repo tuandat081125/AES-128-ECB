@@ -19,7 +19,6 @@
 // 
 //////////////////////////////////////////////////////////////////////////////////
 
-
 //-------------------------------------------
 // Interface chính (port của DUT)
 //-------------------------------------------
@@ -160,6 +159,32 @@ class aes_generator;
     t.data_in = 128'h69c4e0d86a7b0430d8cdb78070b4c55a; t.inv = 1;
     gen2drv.put(t);
   endtask
+  
+  task run_random(int n);
+    aes_txn t;
+    repeat (n) begin
+      t = new();                  
+      if (!t.randomize()) $fatal(1, "randomize failed");
+      gen2drv.put(t);
+    end
+  endtask
+  
+  task run_corner();
+    aes_txn t;
+    // All 0, encrypt
+    t = new(); t.key = '0; t.data_in = '0; t.inv = 0; gen2drv.put(t);
+    // All 0, decrypt
+    t = new(); t.key = '0; t.data_in = '0; t.inv = 1; gen2drv.put(t);
+    // All 1
+    t = new(); t.key = '1; t.data_in = '1; t.inv = 0; gen2drv.put(t);
+    t = new(); t.key = '1; t.data_in = '1; t.inv = 1; gen2drv.put(t);
+  endtask 
+  
+  task run();
+    run_vector_c();
+    run_random(10);
+    run_corner();
+  endtask
     
   
 endclass
@@ -179,6 +204,7 @@ class aes_driver;
     aes_txn t;
     forever begin
       gen2drv.get(t);
+      $display("%0t DRV got txn inv=%0b key=%h", $time, t.inv, t.key);
       @(vif.drv_cb);
       vif.drv_cb.key   <= t.key;
       vif.drv_cb.data_in   <= t.data_in;
@@ -186,7 +212,9 @@ class aes_driver;
       vif.drv_cb.start <= 1'b1;
       @(vif.drv_cb);
       vif.drv_cb.start <= 1'b0;
+      @(vif.drv_cb);
       wait (vif.drv_cb.data_out_ready);       // chờ DUT xong rồi mới nhận txn tiếp
+      $display("%0t DRV done waiting", $time);
     end
   endtask
   
@@ -309,12 +337,150 @@ endclass
 class aes_ref_model;
   internal_state s;
 
+  bit [7:0]   sbox     [256];
+  bit [7:0]   inv_sbox [256];
+  bit [127:0] rk       [11];    
+
   function new();
+    init_sbox();
   endfunction
-  
+
+  // GF(2^8)
+  function bit [7:0] xtime(bit [7:0] x);
+    return {x[6:0], 1'b0} ^ (x[7] ? 8'h1b : 8'h00);
+  endfunction
+
+  function bit [7:0] gmul(bit [7:0] a, bit [7:0] b);
+    bit [7:0] p = 0;
+    for (int i = 0; i < 8; i++) begin
+      if (b[0]) p ^= a;
+      a = xtime(a);
+      b >>= 1;
+    end
+    return p;
+  endfunction
+
+  // S-box
+  function void init_sbox();
+    bit [7:0] inv, x;
+    for (int i = 0; i < 256; i++) begin
+      inv = 0;
+      if (i != 0)
+        for (int j = 1; j < 256; j++)
+          if (gmul(i[7:0], j[7:0]) == 8'h01) begin
+            inv = j[7:0];
+            break;
+          end
+      x = inv ^ {inv[6:0],inv[7]} ^ {inv[5:0],inv[7:6]}
+                ^ {inv[4:0],inv[7:5]} ^ {inv[3:0],inv[7:4]} ^ 8'h63;
+      sbox[i]  = x;
+      inv_sbox[x] = i[7:0];
+    end
+  endfunction
+
+  // AES Round
+  function bit [127:0] sub_bytes(bit [127:0] x);
+    bit [127:0] r;
+    for (int i = 0; i < 16; i++) r[127-8*i -: 8] = sbox[x[127-8*i -: 8]];
+    return r;
+  endfunction
+
+  function bit [127:0] inv_sub_bytes(bit [127:0] x);
+    bit [127:0] r;
+    for (int i = 0; i < 16; i++) r[127-8*i -: 8] = inv_sbox[x[127-8*i -: 8]];
+    return r;
+  endfunction
+
+  function bit [127:0] shift_rows(bit [127:0] x);
+    bit [127:0] r;
+    for (int c = 0; c < 4; c++)
+      for (int rw = 0; rw < 4; rw++)
+        r[127-8*(rw+4*c) -: 8] = x[127-8*(rw+4*((c+rw)%4)) -: 8];
+    return r;
+  endfunction
+
+  function bit [127:0] inv_shift_rows(bit [127:0] x);
+    bit [127:0] r;
+    for (int c = 0; c < 4; c++)
+      for (int rw = 0; rw < 4; rw++)
+        r[127-8*(rw+4*((c+rw)%4)) -: 8] = x[127-8*(rw+4*c) -: 8];
+    return r;
+  endfunction
+
+  function bit [127:0] mix_columns(bit [127:0] x);
+    bit [127:0] r;
+    bit [7:0] a0, a1, a2, a3;
+    for (int c = 0; c < 4; c++) begin
+      a0 = x[127-8*(4*c)   -: 8];
+      a1 = x[127-8*(4*c+1) -: 8];
+      a2 = x[127-8*(4*c+2) -: 8];
+      a3 = x[127-8*(4*c+3) -: 8];
+      r[127-8*(4*c)   -: 8] = gmul(a0,2) ^ gmul(a1,3) ^ a2 ^ a3;
+      r[127-8*(4*c+1) -: 8] = a0 ^ gmul(a1,2) ^ gmul(a2,3) ^ a3;
+      r[127-8*(4*c+2) -: 8] = a0 ^ a1 ^ gmul(a2,2) ^ gmul(a3,3);
+      r[127-8*(4*c+3) -: 8] = gmul(a0,3) ^ a1 ^ a2 ^ gmul(a3,2);
+    end
+    return r;
+  endfunction
+
+  function bit [127:0] inv_mix_columns(bit [127:0] x);
+    bit [127:0] r;
+    bit [7:0] a0, a1, a2, a3;
+    for (int c = 0; c < 4; c++) begin
+      a0 = x[127-8*(4*c)   -: 8];
+      a1 = x[127-8*(4*c+1) -: 8];
+      a2 = x[127-8*(4*c+2) -: 8];
+      a3 = x[127-8*(4*c+3) -: 8];
+      r[127-8*(4*c)   -: 8] = gmul(a0,14) ^ gmul(a1,11) ^ gmul(a2,13) ^ gmul(a3,9);
+      r[127-8*(4*c+1) -: 8] = gmul(a0,9)  ^ gmul(a1,14) ^ gmul(a2,11) ^ gmul(a3,13);
+      r[127-8*(4*c+2) -: 8] = gmul(a0,13) ^ gmul(a1,9)  ^ gmul(a2,14) ^ gmul(a3,11);
+      r[127-8*(4*c+3) -: 8] = gmul(a0,11) ^ gmul(a1,13) ^ gmul(a2,9)  ^ gmul(a3,14);
+    end
+    return r;
+  endfunction
+
+  function void key_expand(bit [127:0] key);
+    bit [31:0] w [44];
+    bit [31:0] t;
+    bit [7:0]  rcon = 8'h01;
+    for (int i = 0; i < 4; i++) w[i] = key[127-32*i -: 32];
+    for (int i = 4; i < 44; i++) begin
+      t = w[i-1];
+      if (i % 4 == 0) begin
+        t = {t[23:0], t[31:24]};                                   // RotWord
+        t = {sbox[t[31:24]], sbox[t[23:16]], sbox[t[15:8]], sbox[t[7:0]]};  // SubWord
+        t[31:24] = t[31:24] ^ rcon;
+        rcon = xtime(rcon);
+      end
+      w[i] = w[i-4] ^ t;
+    end
+    for (int r = 0; r <= 10; r++) rk[r] = {w[4*r], w[4*r+1], w[4*r+2], w[4*r+3]};
+  endfunction
+
+  function bit [127:0] encrypt(bit [127:0] key, bit [127:0] din);
+    bit [127:0] st;
+    key_expand(key);
+    st = din ^ rk[0];
+    for (int r = 1; r <= 9; r++)
+      st = mix_columns(shift_rows(sub_bytes(st))) ^ rk[r];
+    st = shift_rows(sub_bytes(st)) ^ rk[10];
+    return st;
+  endfunction
+
+  function bit [127:0] decrypt(bit [127:0] key, bit [127:0] din);
+    bit [127:0] st;
+    key_expand(key);
+    st = din ^ rk[10];
+    for (int r = 9; r >= 1; r--) begin
+      st = inv_sub_bytes(inv_shift_rows(st));
+      st = inv_mix_columns(st ^ rk[r]);
+    end
+    st = inv_sub_bytes(inv_shift_rows(st)) ^ rk[0];
+    return st;
+  endfunction
+
   function bit [0:127] compute(bit [127:0] key, bit [127:0] din, bit mode);
-    // TODO
-    return '0;
+    return mode ? decrypt(key, din) : encrypt(key, din);
   endfunction
   
   function internal_state get_vector(bit inv);
@@ -472,6 +638,7 @@ class aes_internal_scoreboard;
   mailbox #(internal_state) mon2scb;
   aes_ref_model      model = new();
   int pass_cnt, fail_cnt;
+  bit stop;
 
   function new(mailbox #(internal_state) m); 
     mon2scb = m; 
@@ -481,7 +648,7 @@ class aes_internal_scoreboard;
     internal_state s;
     internal_state exp;
     int round;
-    forever begin
+    while(!stop) begin
       mon2scb.get(s);
       exp = model.get_vector(s.inv);
       round = 0;
@@ -523,11 +690,15 @@ class aes_internal_scoreboard;
           $error("MISMATCH ADDROUNDKEY round=%0d got=%h exp=%h", round, s.after_addroundkey[round], exp.after_addroundkey[round]);
         end
       end
+      
+     if(pass_cnt + fail_cnt == 104)
+       stop = 1;
     end
   endtask
 
   function void report();
-    $display("SCOREBOARD: PASS=%0d FAIL=%0d", pass_cnt, fail_cnt);
+    $display("-------------------------------------------------");
+    $display("INTERNAL SCOREBOARD: PASS=%0d FAIL=%0d", pass_cnt, fail_cnt);
   endfunction
 endclass
 
@@ -560,12 +731,17 @@ class aes_env;
 
   task run();
     fork
-      gen.run_vector_c(); drv.run(); mon.run(); scb.run(); in_mon.run(); in_scb.run();
+      gen.run(); 
+      drv.run(); 
+      mon.run(); 
+      scb.run(); 
+      in_mon.run(); 
+      in_scb.run();
     join_none
 
     fork
       begin
-        #5000;
+        #40000;
         $error("TIMEOUT: in_scb pass=%0d fail=%0d, scb pass=%0d fail=%0d",
                in_scb.pass_cnt, in_scb.fail_cnt, scb.pass_cnt, scb.fail_cnt);
       end
