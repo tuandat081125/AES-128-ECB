@@ -7,7 +7,7 @@ Lõi mã hóa/giải mã **AES-128 (chế độ ECB)** viết bằng SystemVeril
 - **Testbench SystemVerilog** (kiểu UVM-lite: generator, driver, monitor, scoreboard) và testbench dùng **AXI VIP**.
 - **Ứng dụng Vitis (C)** chạy trên MicroBlaze, điều khiển IP qua UART + ngắt và kiểm tra bằng vector chuẩn FIPS-197.
 
-> Công cụ: Vivado / Vitis **2025.2**. Part mục tiêu: **xc7a100tcsg324-1** (Artix-7). Clock hệ thống: **100 MHz**.
+> Công cụ: Vivado / Vitis **2025.2**. Part mục tiêu: **xc7a100tcsg324-1** (Artix-7) (Board Arty A7-35). Clock hệ thống: **100 MHz**.
 
 ---
 
