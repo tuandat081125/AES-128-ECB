@@ -1,7 +1,0 @@
-Running: xsim.dir/tb_aes128_behav/xsimk.exe -simmode gui -wdb tb_aes128_behav.wdb -simrunnum 0 -socket 57347
-Design successfully loaded
-Design Loading Memory Usage: 10424 KB (Peak: 10424 KB)
-Design Loading CPU Usage: 62 ms
-Simulation completed
-Simulation Memory Usage: 13324 KB (Peak: 13324 KB)
-Simulation CPU Usage: 186 ms

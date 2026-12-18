@@ -1,6 +1,6 @@
 
 *** Running vivado
-    with args -log aes128.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source aes128.tcl
+    with args -log platform_design_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source platform_design_wrapper.tcl
 
 
 
@@ -8,180 +8,177 @@
   **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
   **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
   **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-  **** Start of session at: Mon Dec 14 17:50:01 2026
+  **** Start of session at: Thu Dec 17 23:20:52 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
-source aes128.tcl -notrace
-Command: read_checkpoint -auto_incremental -incremental F:/Project/AES-128/AES-128.srcs/utils_1/imports/synth_1/aes128.dcp
-INFO: [Vivado 12-5825] Read reference checkpoint from F:/Project/AES-128/AES-128.srcs/utils_1/imports/synth_1/aes128.dcp for incremental synthesis
+source platform_design_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:09 . Memory (MB): peak = 568.547 ; gain = 257.102
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'F:/Program/Vivado/2025.2/Vivado/data/ip'.
+add_files: Time (s): cpu = 00:00:06 ; elapsed = 00:00:09 . Memory (MB): peak = 610.230 ; gain = 41.684
+Command: read_checkpoint -auto_incremental -incremental {F:/Project/AES-128 - IP/AES-128.srcs/utils_1/imports/synth_1/aes128.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from F:/Project/AES-128 - IP/AES-128.srcs/utils_1/imports/synth_1/aes128.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
-Command: synth_design -top aes128 -part xc7a100tcsg324-1
+Command: synth_design -top platform_design_wrapper -part xc7a100tcsg324-1
 Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
 INFO: [Device 21-403] Loading part xc7a100tcsg324-1
-INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
-INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 20108
+INFO: [Synth 8-7075] Helper process launched with PID 7452
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1318.441 ; gain = 544.027
+Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1375.148 ; gain = 541.316
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-6157] synthesizing module 'aes128' [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'sub_bytes' [F:/Project/AES-128/AES-128.srcs/sources_1/new/sub_bytes.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'sbox' [F:/Project/AES-128/AES-128.srcs/sources_1/new/sbox.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'sbox' (0#1) [F:/Project/AES-128/AES-128.srcs/sources_1/new/sbox.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'sub_bytes' (0#1) [F:/Project/AES-128/AES-128.srcs/sources_1/new/sub_bytes.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'shift_rows' [F:/Project/AES-128/AES-128.srcs/sources_1/new/shift_rows.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'shift_rows' (0#1) [F:/Project/AES-128/AES-128.srcs/sources_1/new/shift_rows.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'mix_columns' [F:/Project/AES-128/AES-128.srcs/sources_1/new/mix_columns.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'mix_columns' (0#1) [F:/Project/AES-128/AES-128.srcs/sources_1/new/mix_columns.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'add_round_key' [F:/Project/AES-128/AES-128.srcs/sources_1/new/add_round_key.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'add_round_key' (0#1) [F:/Project/AES-128/AES-128.srcs/sources_1/new/add_round_key.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'inv_shift_rows' [F:/Project/AES-128/AES-128.srcs/sources_1/new/inv_shift_rows.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'inv_shift_rows' (0#1) [F:/Project/AES-128/AES-128.srcs/sources_1/new/inv_shift_rows.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'inv_sub_bytes' [F:/Project/AES-128/AES-128.srcs/sources_1/new/inv_sub_bytes.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'inv_sbox' [F:/Project/AES-128/AES-128.srcs/sources_1/new/inv_sbox.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'inv_sbox' (0#1) [F:/Project/AES-128/AES-128.srcs/sources_1/new/inv_sbox.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'inv_sub_bytes' (0#1) [F:/Project/AES-128/AES-128.srcs/sources_1/new/inv_sub_bytes.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'inv_mix_columns' [F:/Project/AES-128/AES-128.srcs/sources_1/new/inv_mix_columns.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'inv_mix_columns' (0#1) [F:/Project/AES-128/AES-128.srcs/sources_1/new/inv_mix_columns.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'rot_word' [F:/Project/AES-128/AES-128.srcs/sources_1/new/rot_word.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'rot_word' (0#1) [F:/Project/AES-128/AES-128.srcs/sources_1/new/rot_word.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'add_rcon' [F:/Project/AES-128/AES-128.srcs/sources_1/new/add_rcon.sv:23]
-INFO: [Synth 8-6155] done synthesizing module 'add_rcon' (0#1) [F:/Project/AES-128/AES-128.srcs/sources_1/new/add_rcon.sv:23]
-WARNING: [Synth 8-689] width (6) of port connection 'w' does not match port width (4) of module 'add_rcon' [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:181]
-INFO: [Synth 8-6155] done synthesizing module 'aes128' (0#1) [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:23]
-WARNING: [Synth 8-87] always_comb on 'data_in_subbytes_reg' did not result in combinational logic [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:101]
-WARNING: [Synth 8-87] always_comb on 'ktemp_after_subword_reg' did not result in combinational logic [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:182]
-WARNING: [Synth 8-87] always_comb on 'state_in_shiftrows_reg' did not result in combinational logic [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:107]
-WARNING: [Synth 8-87] always_comb on 'state_in_addroundkey_reg' did not result in combinational logic [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:119]
-WARNING: [Synth 8-87] always_comb on 'state_in_inv_addroundkey_reg' did not result in combinational logic [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:148]
-WARNING: [Synth 8-87] always_comb on 'state_after_round_inv_reg' did not result in combinational logic [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:228]
-WARNING: [Synth 8-87] always_comb on 'state_in_inv_shiftrows_reg' did not result in combinational logic [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:136]
-WARNING: [Synth 8-87] always_comb on 'state_in_inv_mixcolumns_reg' did not result in combinational logic [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:155]
-WARNING: [Synth 8-3848] Net w_count_in in module/entity aes128 does not have driver. [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:369]
-WARNING: [Synth 8-3848] Net ld_w_count in module/entity aes128 does not have driver. [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:368]
-WARNING: [Synth 8-3848] Net round_count_in in module/entity aes128 does not have driver. [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:390]
-WARNING: [Synth 8-3848] Net ld_round_count in module/entity aes128 does not have driver. [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:389]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_wrapper' [F:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/hdl/platform_design_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'platform_design' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:226]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_aes128_ip_0_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_aes128_ip_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_aes128_ip_0_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_aes128_ip_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_axi_uartlite_0_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_axi_uartlite_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_axi_uartlite_0_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_axi_uartlite_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_clk_wiz_0_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_clk_wiz_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_clk_wiz_0_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_clk_wiz_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_mdm_1_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_mdm_1_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_mdm_1_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_mdm_1_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_microblaze_0_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_microblaze_0_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_microblaze_0_axi_intc_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_axi_intc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_microblaze_0_axi_intc_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_axi_intc_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_microblaze_0_axi_periph_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_axi_periph_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_microblaze_0_axi_periph_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_axi_periph_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'M00_AXI_awprot' of module 'platform_design_microblaze_0_axi_periph_0' is unconnected for instance 'microblaze_0_axi_periph' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:497]
+WARNING: [Synth 8-7071] port 'M00_AXI_arprot' of module 'platform_design_microblaze_0_axi_periph_0' is unconnected for instance 'microblaze_0_axi_periph' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:497]
+WARNING: [Synth 8-7071] port 'M01_AXI_awprot' of module 'platform_design_microblaze_0_axi_periph_0' is unconnected for instance 'microblaze_0_axi_periph' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:497]
+WARNING: [Synth 8-7071] port 'M01_AXI_arprot' of module 'platform_design_microblaze_0_axi_periph_0' is unconnected for instance 'microblaze_0_axi_periph' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:497]
+WARNING: [Synth 8-7023] instance 'microblaze_0_axi_periph' of module 'platform_design_microblaze_0_axi_periph_0' has 78 connections declared, but only 74 given [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:497]
+INFO: [Synth 8-6157] synthesizing module 'microblaze_0_local_memory_imp_1OHYUXV' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:13]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_dlmb_bram_if_cntlr_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_dlmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_dlmb_bram_if_cntlr_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_dlmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_dlmb_v10_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_dlmb_v10_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_dlmb_v10_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_dlmb_v10_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'LMB_Rst' of module 'platform_design_dlmb_v10_0' is unconnected for instance 'dlmb_v10' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:138]
+WARNING: [Synth 8-7023] instance 'dlmb_v10' of module 'platform_design_dlmb_v10_0' has 25 connections declared, but only 24 given [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:138]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_ilmb_bram_if_cntlr_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_ilmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_ilmb_bram_if_cntlr_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_ilmb_bram_if_cntlr_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_ilmb_v10_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_ilmb_v10_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_ilmb_v10_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_ilmb_v10_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'LMB_Rst' of module 'platform_design_ilmb_v10_0' is unconnected for instance 'ilmb_v10' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:184]
+WARNING: [Synth 8-7023] instance 'ilmb_v10' of module 'platform_design_ilmb_v10_0' has 25 connections declared, but only 24 given [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:184]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_lmb_bram_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_lmb_bram_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_lmb_bram_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_lmb_bram_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'rsta_busy' of module 'platform_design_lmb_bram_0' is unconnected for instance 'lmb_bram' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:209]
+WARNING: [Synth 8-7071] port 'rstb_busy' of module 'platform_design_lmb_bram_0' is unconnected for instance 'lmb_bram' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:209]
+WARNING: [Synth 8-7023] instance 'lmb_bram' of module 'platform_design_lmb_bram_0' has 16 connections declared, but only 14 given [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:209]
+INFO: [Synth 8-6155] done synthesizing module 'microblaze_0_local_memory_imp_1OHYUXV' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:13]
+INFO: [Synth 8-6157] synthesizing module 'platform_design_rst_clk_wiz_0_100M_0' [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_rst_clk_wiz_0_100M_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_rst_clk_wiz_0_100M_0' (0#1) [F:/Project/AES-128 - IP/AES-128.runs/synth_1/.Xil/Vivado-17972-LAPTOP-3O671DBN/realtime/platform_design_rst_clk_wiz_0_100M_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'platform_design_rst_clk_wiz_0_100M_0' is unconnected for instance 'rst_clk_wiz_0_100M' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:595]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'platform_design_rst_clk_wiz_0_100M_0' is unconnected for instance 'rst_clk_wiz_0_100M' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:595]
+WARNING: [Synth 8-7023] instance 'rst_clk_wiz_0_100M' of module 'platform_design_rst_clk_wiz_0_100M_0' has 10 connections declared, but only 8 given [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:595]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v:226]
+INFO: [Synth 8-6155] done synthesizing module 'platform_design_wrapper' (0#1) [F:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/hdl/platform_design_wrapper.v:13]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1467.195 ; gain = 692.781
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1503.375 ; gain = 669.543
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1467.195 ; gain = 692.781
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1503.375 ; gain = 669.543
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1467.195 ; gain = 692.781
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1503.375 ; gain = 669.543
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.105 . Memory (MB): peak = 1467.195 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 1503.375 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [F:/Project/AES-128/AES-128.srcs/constrs_1/new/clock_freq.xdc]
-Finished Parsing XDC File [F:/Project/AES-128/AES-128.srcs/constrs_1/new/clock_freq.xdc]
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_0/platform_design_microblaze_0_0/platform_design_microblaze_0_0_in_context.xdc] for cell 'platform_design_i/microblaze_0'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_0/platform_design_microblaze_0_0/platform_design_microblaze_0_0_in_context.xdc] for cell 'platform_design_i/microblaze_0'
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_clk_wiz_0_0/platform_design_clk_wiz_0_0/platform_design_clk_wiz_0_0_in_context.xdc] for cell 'platform_design_i/clk_wiz_0'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_clk_wiz_0_0/platform_design_clk_wiz_0_0/platform_design_clk_wiz_0_0_in_context.xdc] for cell 'platform_design_i/clk_wiz_0'
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0_in_context.xdc] for cell 'platform_design_i/axi_uartlite_0'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0_in_context.xdc] for cell 'platform_design_i/axi_uartlite_0'
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_dlmb_v10_0/platform_design_dlmb_v10_0/platform_design_dlmb_v10_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_local_memory/dlmb_v10'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_dlmb_v10_0/platform_design_dlmb_v10_0/platform_design_dlmb_v10_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_local_memory/dlmb_v10'
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_ilmb_v10_0/platform_design_ilmb_v10_0/platform_design_dlmb_v10_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_local_memory/ilmb_v10'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_ilmb_v10_0/platform_design_ilmb_v10_0/platform_design_dlmb_v10_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_local_memory/ilmb_v10'
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_dlmb_bram_if_cntlr_0/platform_design_dlmb_bram_if_cntlr_0/platform_design_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_dlmb_bram_if_cntlr_0/platform_design_dlmb_bram_if_cntlr_0/platform_design_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_ilmb_bram_if_cntlr_0/platform_design_ilmb_bram_if_cntlr_0/platform_design_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_ilmb_bram_if_cntlr_0/platform_design_ilmb_bram_if_cntlr_0/platform_design_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_lmb_bram_0/platform_design_lmb_bram_0/platform_design_lmb_bram_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_local_memory/lmb_bram'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_lmb_bram_0/platform_design_lmb_bram_0/platform_design_lmb_bram_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_local_memory/lmb_bram'
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_axi_periph'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_axi_periph'
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_axi_intc'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0_in_context.xdc] for cell 'platform_design_i/microblaze_0_axi_intc'
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_mdm_1_0/platform_design_mdm_1_0/platform_design_mdm_1_0_in_context.xdc] for cell 'platform_design_i/mdm_1'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_mdm_1_0/platform_design_mdm_1_0/platform_design_mdm_1_0_in_context.xdc] for cell 'platform_design_i/mdm_1'
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_rst_clk_wiz_0_100M_0/platform_design_rst_clk_wiz_0_100M_0/platform_design_rst_clk_wiz_0_100M_0_in_context.xdc] for cell 'platform_design_i/rst_clk_wiz_0_100M'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_rst_clk_wiz_0_100M_0/platform_design_rst_clk_wiz_0_100M_0/platform_design_rst_clk_wiz_0_100M_0_in_context.xdc] for cell 'platform_design_i/rst_clk_wiz_0_100M'
+Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_aes128_ip_0_0/platform_design_aes128_ip_0_0/platform_design_aes128_ip_0_0_in_context.xdc] for cell 'platform_design_i/aes128_ip_0'
+Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_aes128_ip_0_0/platform_design_aes128_ip_0_0/platform_design_aes128_ip_0_0_in_context.xdc] for cell 'platform_design_i/aes128_ip_0'
+Parsing XDC File [F:/Project/AES-128 - IP/AES-128.srcs/constrs_1/new/clock_freq.xdc]
+WARNING: [Vivado 12-584] No ports matched 'clk'. [F:/Project/AES-128 - IP/AES-128.srcs/constrs_1/new/clock_freq.xdc:1]
+Finished Parsing XDC File [F:/Project/AES-128 - IP/AES-128.srcs/constrs_1/new/clock_freq.xdc]
+WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [F:/Project/AES-128 - IP/AES-128.srcs/constrs_1/new/clock_freq.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/platform_design_wrapper_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
+Parsing XDC File [F:/Project/AES-128 - IP/AES-128.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [F:/Project/AES-128 - IP/AES-128.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1534.258 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1503.375 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.043 . Memory (MB): peak = 1534.258 ; gain = 0.000
-INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
-INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 1503.375 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'platform_design_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1534.258 ; gain = 759.844
+Finished Constraint Validation : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1503.375 ; gain = 669.543
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a100tcsg324-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1534.258 ; gain = 759.844
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1503.375 ; gain = 669.543
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1534.258 ; gain = 759.844
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1503.375 ; gain = 669.543
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-802] inferred FSM for state register 'state_ke_reg' in module 'aes128'
-INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'aes128'
----------------------------------------------------------------------------------------------------
-                   State |                     New Encoding |                Previous Encoding 
----------------------------------------------------------------------------------------------------
-                 IDLE_KE |                             0001 |                      00000000000
-                 TEMP_KE |                             0010 |                      00000000001
-                ROUND_KE |                             0100 |                      00000000010
-                 DONE_KE |                             1000 |                      00000000011
----------------------------------------------------------------------------------------------------
-INFO: [Synth 8-3354] encoded FSM with state register 'state_ke_reg' using encoding 'one-hot' in module 'aes128'
----------------------------------------------------------------------------------------------------
-                   State |                     New Encoding |                Previous Encoding 
----------------------------------------------------------------------------------------------------
-                    IDLE |                            00001 |                             0000
-           KEY_EXPANSION |                            00010 |                             0001
-                  ROUND0 |                            00100 |                             0010
-               ROUND1TO9 |                            01000 |                             0011
-                 ROUND10 |                            10000 |                             0100
----------------------------------------------------------------------------------------------------
-INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'aes128'
-WARNING: [Synth 8-327] inferring latch for variable 'state_after_round_inv_reg' [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:228]
-WARNING: [Synth 8-327] inferring latch for variable 'state_in_addroundkey_reg' [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:119]
-WARNING: [Synth 8-327] inferring latch for variable 'ktemp_after_subword_reg' [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:182]
-WARNING: [Synth 8-327] inferring latch for variable 'state_in_inv_mixcolumns_reg' [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:155]
-WARNING: [Synth 8-327] inferring latch for variable 'state_in_inv_addroundkey_reg' [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:148]
-WARNING: [Synth 8-327] inferring latch for variable 'state_in_shiftrows_reg' [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:107]
-WARNING: [Synth 8-327] inferring latch for variable 'data_in_subbytes_reg' [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:101]
-WARNING: [Synth 8-327] inferring latch for variable 'state_in_inv_shiftrows_reg' [F:/Project/AES-128/AES-128.srcs/sources_1/new/aes128.sv:136]
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1534.258 ; gain = 759.844
+Start Preparing Guide Design
 ---------------------------------------------------------------------------------
+CRITICAL WARNING: [Synth 8-6895] The reference checkpoint F:/Project/AES-128 - IP/AES-128.srcs/utils_1/imports/synth_1/aes128.dcp is not suitable for use with incremental synthesis for this design. Please regenerate the checkpoint for this design with -incremental_synth switch in the same Vivado session that synth_design has been run. Synthesis will continue with the default flow
+---------------------------------------------------------------------------------
+Finished Doing Graph Differ : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1503.375 ; gain = 669.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Preparing Guide Design : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1503.375 ; gain = 669.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1503.375 ; gain = 669.543
+---------------------------------------------------------------------------------
+
+
+Incremental Synthesis Report Summary:
+
+1. Incremental synthesis run: no
+
+   Reason for not running incremental synthesis : 
+
+
+INFO: [Synth 8-7130] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
-+---Adders : 
-	   2 Input    6 Bit       Adders := 1     
-	   2 Input    5 Bit       Adders := 1     
-+---XORs : 
-	   2 Input    128 Bit         XORs := 2     
-	   2 Input     32 Bit         XORs := 5     
-	   2 Input      8 Bit         XORs := 90    
-	   4 Input      8 Bit         XORs := 3     
-	   3 Input      8 Bit         XORs := 12    
-	   7 Input      8 Bit         XORs := 2     
-	   5 Input      8 Bit         XORs := 9     
-	   9 Input      8 Bit         XORs := 1     
-	   8 Input      8 Bit         XORs := 10    
-+---Registers : 
-	             1408 Bit    Registers := 1     
-	              128 Bit    Registers := 1     
-	               32 Bit    Registers := 1     
-	                6 Bit    Registers := 1     
-	                5 Bit    Registers := 1     
-	                1 Bit    Registers := 5     
-+---Muxes : 
-	   2 Input 1408 Bit        Muxes := 2     
-	   2 Input 1280 Bit        Muxes := 1     
-	   2 Input  128 Bit        Muxes := 11    
-	   2 Input   32 Bit        Muxes := 1     
-	   2 Input    8 Bit        Muxes := 64    
-	   2 Input    6 Bit        Muxes := 1     
-	   2 Input    5 Bit        Muxes := 3     
-	   5 Input    5 Bit        Muxes := 1     
-	   4 Input    4 Bit        Muxes := 1     
-	   6 Input    4 Bit        Muxes := 1     
-	   2 Input    4 Bit        Muxes := 2     
-	   5 Input    4 Bit        Muxes := 1     
-	   2 Input    1 Bit        Muxes := 11    
-	   4 Input    1 Bit        Muxes := 3     
-	   5 Input    1 Bit        Muxes := 8     
 ---------------------------------------------------------------------------------
 Finished RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -198,25 +195,25 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:48 ; elapsed = 00:00:52 . Memory (MB): peak = 1656.863 ; gain = 882.449
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 1514.984 ; gain = 681.152
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:52 ; elapsed = 00:00:56 . Memory (MB): peak = 1696.137 ; gain = 921.723
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1679.074 ; gain = 845.242
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:57 ; elapsed = 00:01:01 . Memory (MB): peak = 1876.000 ; gain = 1101.586
+Finished Timing Optimization : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1679.223 ; gain = 845.391
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:58 ; elapsed = 00:01:03 . Memory (MB): peak = 1885.035 ; gain = 1110.621
+Finished Technology Mapping : Time (s): cpu = 00:00:37 ; elapsed = 00:00:39 . Memory (MB): peak = 1689.688 ; gain = 855.855
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -234,93 +231,102 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:01:02 ; elapsed = 00:01:06 . Memory (MB): peak = 1954.387 ; gain = 1179.973
+Finished IO Insertion : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1938.516 ; gain = 1104.684
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:01:02 ; elapsed = 00:01:06 . Memory (MB): peak = 1954.387 ; gain = 1179.973
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1938.516 ; gain = 1104.684
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:02 ; elapsed = 00:01:06 . Memory (MB): peak = 1954.387 ; gain = 1179.973
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1938.516 ; gain = 1104.684
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:01:02 ; elapsed = 00:01:06 . Memory (MB): peak = 1954.387 ; gain = 1179.973
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1938.516 ; gain = 1104.684
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:01:02 ; elapsed = 00:01:07 . Memory (MB): peak = 1954.387 ; gain = 1179.973
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1938.516 ; gain = 1104.684
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:01:02 ; elapsed = 00:01:07 . Memory (MB): peak = 1954.387 ; gain = 1179.973
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1938.516 ; gain = 1104.684
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
 ---------------------------------------------------------------------------------
 
 Report BlackBoxes: 
-+-+--------------+----------+
-| |BlackBox name |Instances |
-+-+--------------+----------+
-+-+--------------+----------+
++------+------------------------------------------+----------+
+|      |BlackBox name                             |Instances |
++------+------------------------------------------+----------+
+|1     |platform_design_aes128_ip_0_0             |         1|
+|2     |platform_design_axi_uartlite_0_0          |         1|
+|3     |platform_design_clk_wiz_0_0               |         1|
+|4     |platform_design_mdm_1_0                   |         1|
+|5     |platform_design_microblaze_0_0            |         1|
+|6     |platform_design_microblaze_0_axi_intc_0   |         1|
+|7     |platform_design_microblaze_0_axi_periph_0 |         1|
+|8     |platform_design_rst_clk_wiz_0_100M_0      |         1|
+|9     |platform_design_dlmb_bram_if_cntlr_0      |         1|
+|10    |platform_design_dlmb_v10_0                |         1|
+|11    |platform_design_ilmb_bram_if_cntlr_0      |         1|
+|12    |platform_design_ilmb_v10_0                |         1|
+|13    |platform_design_lmb_bram_0                |         1|
++------+------------------------------------------+----------+
 
 Report Cell Usage: 
-+------+------+------+
-|      |Cell  |Count |
-+------+------+------+
-|1     |BUFG  |     7|
-|2     |LUT1  |    11|
-|3     |LUT2  |   233|
-|4     |LUT3  |   368|
-|5     |LUT4  |   299|
-|6     |LUT5  |   511|
-|7     |LUT6  |  2975|
-|8     |MUXF7 |   512|
-|9     |MUXF8 |   256|
-|10    |FDCE  |     3|
-|11    |FDPE  |     1|
-|12    |FDRE  |  1603|
-|13    |FDSE  |     9|
-|14    |LD    |   928|
-|15    |IBUF  |   260|
-|16    |OBUF  |   130|
-+------+------+------+
++------+----------------------------------------+------+
+|      |Cell                                    |Count |
++------+----------------------------------------+------+
+|1     |platform_design_aes128_ip_0             |     1|
+|2     |platform_design_axi_uartlite_0          |     1|
+|3     |platform_design_clk_wiz_0               |     1|
+|4     |platform_design_dlmb_bram_if_cntlr      |     1|
+|5     |platform_design_dlmb_v10                |     1|
+|6     |platform_design_ilmb_bram_if_cntlr      |     1|
+|7     |platform_design_ilmb_v10                |     1|
+|8     |platform_design_lmb_bram                |     1|
+|9     |platform_design_mdm_1                   |     1|
+|10    |platform_design_microblaze_0            |     1|
+|11    |platform_design_microblaze_0_axi_intc   |     1|
+|12    |platform_design_microblaze_0_axi_periph |     1|
+|13    |platform_design_rst_clk_wiz_0_100M      |     1|
+|14    |IBUF                                    |     2|
+|15    |OBUF                                    |     1|
++------+----------------------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:01:02 ; elapsed = 00:01:07 . Memory (MB): peak = 1954.387 ; gain = 1179.973
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:43 ; elapsed = 00:00:45 . Memory (MB): peak = 1938.516 ; gain = 1104.684
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 8 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:54 ; elapsed = 00:01:04 . Memory (MB): peak = 1954.387 ; gain = 1112.910
-Synthesis Optimization Complete : Time (s): cpu = 00:01:02 ; elapsed = 00:01:07 . Memory (MB): peak = 1954.387 ; gain = 1179.973
+Synthesis finished with 0 errors, 1 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:29 ; elapsed = 00:00:42 . Memory (MB): peak = 1938.516 ; gain = 1104.684
+Synthesis Optimization Complete : Time (s): cpu = 00:00:44 ; elapsed = 00:00:46 . Memory (MB): peak = 1938.516 ; gain = 1104.684
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.045 . Memory (MB): peak = 1963.539 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 1696 Unisim elements for replacement
-INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
-WARNING: [Netlist 29-101] Netlist 'aes128' is not ideal for floorplanning, since the cellview 'aes128' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 1947.707 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1967.246 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1951.352 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
-  A total of 928 instances were transformed.
-  LD => LDCE: 928 instances
+No Unisim elements were transformed.
 
-Synth Design complete | Checksum: 78856573
+Synth Design complete | Checksum: 505434fb
 INFO: [Common 17-83] Releasing license: Synthesis
-48 Infos, 22 Warnings, 0 Critical Warnings and 0 Errors encountered.
+50 Infos, 18 Warnings, 1 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:01:07 ; elapsed = 00:01:21 . Memory (MB): peak = 1967.246 ; gain = 1393.344
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1967.246 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'F:/Project/AES-128/AES-128.runs/synth_1/aes128.dcp' has been generated.
-INFO: [Vivado 12-24828] Executing command : report_utilization -file aes128_utilization_synth.rpt -pb aes128_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Mon Dec 14 17:51:30 2026...
+synth_design: Time (s): cpu = 00:00:49 ; elapsed = 00:00:55 . Memory (MB): peak = 1951.352 ; gain = 1321.160
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1951.352 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'F:/Project/AES-128 - IP/AES-128.runs/synth_1/platform_design_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file platform_design_wrapper_utilization_synth.rpt -pb platform_design_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 17 23:22:08 2026...

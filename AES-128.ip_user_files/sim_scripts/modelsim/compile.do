@@ -1,0 +1,65 @@
+vlib modelsim_lib/work
+vlib modelsim_lib/msim
+
+vlib modelsim_lib/msim/xilinx_vip
+vlib modelsim_lib/msim/xil_defaultlib
+vlib modelsim_lib/msim/axi_infrastructure_v1_1_0
+vlib modelsim_lib/msim/axi_vip_v1_1_22
+
+vmap xilinx_vip modelsim_lib/msim/xilinx_vip
+vmap xil_defaultlib modelsim_lib/msim/xil_defaultlib
+vmap axi_infrastructure_v1_1_0 modelsim_lib/msim/axi_infrastructure_v1_1_0
+vmap axi_vip_v1_1_22 modelsim_lib/msim/axi_vip_v1_1_22
+
+vlog -work xilinx_vip  -incr -mfcu  -sv -L xilinx_vip "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/hdl/axi4stream_vip_axi4streampc.sv" \
+"F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/hdl/axi_vip_axi4pc.sv" \
+"F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/hdl/xil_common_vip_pkg.sv" \
+"F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/hdl/axi4stream_vip_pkg.sv" \
+"F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/hdl/axi_vip_pkg.sv" \
+"F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/hdl/axi4stream_vip_if.sv" \
+"F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/hdl/axi_vip_if.sv" \
+"F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/hdl/clk_vip_if.sv" \
+"F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/hdl/rst_vip_if.sv" \
+
+vlog -work xil_defaultlib  -incr -mfcu  -sv -L xilinx_vip "+incdir+../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../AES-128.srcs/sources_1/new/add_rcon.sv" \
+"../../../AES-128.srcs/sources_1/new/add_round_key.sv" \
+"../../../AES-128.srcs/sources_1/new/aes128.sv" \
+"../../../AES-128.srcs/sources_1/new/aes128_axi_slave.sv" \
+"../../../AES-128.srcs/sources_1/new/inv_mix_columns.sv" \
+"../../../AES-128.srcs/sources_1/new/inv_sbox.sv" \
+"../../../AES-128.srcs/sources_1/new/inv_shift_rows.sv" \
+"../../../AES-128.srcs/sources_1/new/inv_sub_bytes.sv" \
+"../../../AES-128.srcs/sources_1/new/mix_columns.sv" \
+"../../../AES-128.srcs/sources_1/new/rot_word.sv" \
+"../../../AES-128.srcs/sources_1/new/sbox.sv" \
+"../../../AES-128.srcs/sources_1/new/shift_rows.sv" \
+"../../../AES-128.srcs/sources_1/new/sub_bytes.sv" \
+
+vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../AES-128.srcs/sources_1/new/aes128_ip.v" \
+
+vlog -work axi_infrastructure_v1_1_0  -incr -mfcu  "+incdir+../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v" \
+
+vlog -work xil_defaultlib  -incr -mfcu  -sv -L xilinx_vip "+incdir+../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../AES-128.gen/sources_1/bd/verification_design/ip/verification_design_axi_vip_0_0/sim/verification_design_axi_vip_0_0_pkg.sv" \
+
+vlog -work axi_vip_v1_1_22  -incr -mfcu  -sv -L xilinx_vip "+incdir+../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../AES-128.gen/sources_1/bd/verification_design/ipshared/b16a/hdl/axi_vip_v1_1_vl_rfs.sv" \
+
+vlog -work xil_defaultlib  -incr -mfcu  -sv -L xilinx_vip "+incdir+../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../AES-128.gen/sources_1/bd/verification_design/ip/verification_design_axi_vip_0_0/sim/verification_design_axi_vip_0_0.sv" \
+
+vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../AES-128.gen/sources_1/bd/verification_design/ip/verification_design_aes128_ip_0_0/sim/verification_design_aes128_ip_0_0.v" \
+"../../../AES-128.gen/sources_1/bd/verification_design/sim/verification_design.v" \
+"../../../AES-128.gen/sources_1/bd/verification_design/hdl/verification_design_wrapper.v" \
+
+vlog -work xil_defaultlib  -incr -mfcu  -sv -L xilinx_vip "+incdir+../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../AES-128.srcs/sim_1/new/aes128_vip_sim.sv" \
+
+vlog -work xil_defaultlib \
+"glbl.v"
+

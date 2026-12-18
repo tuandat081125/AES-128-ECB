@@ -1,0 +1,536 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Thu Dec 17 23:25:29 2026
+| Host         : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
+| Command      : report_clock_utilization -file platform_design_wrapper_clock_utilization_routed.rpt
+| Design       : platform_design_wrapper
+| Device       : 7a100t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Utilization Report
+
+Table of Contents
+-----------------
+1. Clock Primitive Utilization
+2. Global Clock Resources
+3. Global Clock Source Details
+4. Clock Regions: Key Resource Utilization
+5. Clock Regions : Global Clock Summary
+6. Device Cell Placement Summary for Global Clock g0
+7. Device Cell Placement Summary for Global Clock g1
+8. Device Cell Placement Summary for Global Clock g2
+9. Device Cell Placement Summary for Global Clock g3
+10. Device Cell Placement Summary for Global Clock g4
+11. Device Cell Placement Summary for Global Clock g5
+12. Device Cell Placement Summary for Global Clock g6
+13. Device Cell Placement Summary for Global Clock g7
+14. Device Cell Placement Summary for Global Clock g8
+15. Device Cell Placement Summary for Global Clock g9
+16. Clock Region Cell Placement per Global Clock: Region X1Y1
+17. Clock Region Cell Placement per Global Clock: Region X0Y2
+18. Clock Region Cell Placement per Global Clock: Region X1Y2
+19. Clock Region Cell Placement per Global Clock: Region X0Y3
+20. Clock Region Cell Placement per Global Clock: Region X1Y3
+
+1. Clock Primitive Utilization
+------------------------------
+
++----------+------+-----------+-----+--------------+--------+
+| Type     | Used | Available | LOC | Clock Region | Pblock |
++----------+------+-----------+-----+--------------+--------+
+| BUFGCTRL |   10 |        32 |   0 |            0 |      0 |
+| BUFH     |    0 |        96 |   0 |            0 |      0 |
+| BUFIO    |    0 |        24 |   0 |            0 |      0 |
+| BUFMR    |    0 |        12 |   0 |            0 |      0 |
+| BUFR     |    0 |        24 |   0 |            0 |      0 |
+| MMCM     |    1 |         6 |   0 |            0 |      0 |
+| PLL      |    0 |         6 |   0 |            0 |      0 |
++----------+------+-----------+-----+--------------+--------+
+
+
+2. Global Clock Resources
+-------------------------
+
++-----------+-----------+-----------------+------------+----------------+--------------+-------------------+-------------+-----------------+--------------+-------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------+
+| Global Id | Source Id | Driver Type/Pin | Constraint | Site           | Clock Region | Load Clock Region | Clock Loads | Non-Clock Loads | Clock Period | Clock                                                             | Driver Pin                                                                                                             | Net                                                                                                             |
++-----------+-----------+-----------------+------------+----------------+--------------+-------------------+-------------+-----------------+--------------+-------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------+
+| g0        | src0      | BUFG/O          | None       | BUFGCTRL_X0Y16 | n/a          |                 4 |        3680 |               0 |       10.000 | clk_out1_platform_design_clk_wiz_0_0                              | platform_design_i/clk_wiz_0/inst/clkout1_buf/O                                                                         | platform_design_i/clk_wiz_0/inst/clk_out1                                                                       |
+| g1        | src1      | BUFG/O          | None       | BUFGCTRL_X0Y0  | n/a          |                 3 |         384 |               0 |              |                                                                   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0[0]_BUFG_inst/O           | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0_BUFG[0]           |
+| g2        | src2      | BUFG/O          | None       | BUFGCTRL_X0Y1  | n/a          |                 2 |         232 |               0 |       33.333 | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/DRCK   | platform_design_i/mdm_1/U0/No_Dbg_Reg_Access.BUFG_DRCK/Using_FPGA.Native/O                                             | platform_design_i/mdm_1/U0/No_Dbg_Reg_Access.BUFG_DRCK/Dbg_Clk_0                                                |
+| g3        | src3      | BUFG/O          | None       | BUFGCTRL_X0Y2  | n/a          |                 3 |         224 |               0 |              |                                                                   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows[0]_BUFG_inst/O                 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows_BUFG[0]                 |
+| g4        | src4      | BUFG/O          | None       | BUFGCTRL_X0Y3  | n/a          |                 3 |         128 |               0 |              |                                                                   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0[0]_BUFG_inst/O         | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0_BUFG[0]         |
+| g5        | src5      | BUFG/O          | None       | BUFGCTRL_X0Y4  | n/a          |                 3 |         128 |               0 |              |                                                                   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG_inst/O | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG |
+| g6        | src6      | BUFG/O          | None       | BUFGCTRL_X0Y6  | n/a          |                 1 |          39 |               1 |       33.333 | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Dbg_Update_0_BUFG_inst/O                                                     | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Dbg_Update_0_BUFG                                                     |
+| g7        | src7      | BUFG/O          | None       | BUFGCTRL_X0Y7  | n/a          |                 2 |          32 |               0 |              |                                                                   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0_BUFG_inst/O       | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0_BUFG       |
+| g8        | src8      | BUFG/O          | None       | BUFGCTRL_X0Y5  | n/a          |                 5 |          32 |              35 |              |                                                                   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG_inst/O                 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG                 |
+| g9        | src9      | BUFG/O          | None       | BUFGCTRL_X0Y17 | n/a          |                 1 |           1 |               0 |       10.000 | clkfbout_platform_design_clk_wiz_0_0                              | platform_design_i/clk_wiz_0/inst/clkf_buf/O                                                                            | platform_design_i/clk_wiz_0/inst/clkfbout_buf_platform_design_clk_wiz_0_0                                       |
++-----------+-----------+-----------------+------------+----------------+--------------+-------------------+-------------+-----------------+--------------+-------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+
+
+3. Global Clock Source Details
+------------------------------
+
++-----------+-----------+---------------------+------------+-----------------+--------------+-------------+-----------------+---------------------+-------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| Source Id | Global Id | Driver Type/Pin     | Constraint | Site            | Clock Region | Clock Loads | Non-Clock Loads | Source Clock Period | Source Clock                                                      | Driver Pin                                                                                                | Net                                                                                                        |
++-----------+-----------+---------------------+------------+-----------------+--------------+-------------+-----------------+---------------------+-------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| src0      | g0        | MMCME2_ADV/CLKOUT0  | None       | MMCME2_ADV_X1Y2 | X1Y2         |           1 |               0 |              10.000 | clk_out1_platform_design_clk_wiz_0_0                              | platform_design_i/clk_wiz_0/inst/mmcm_adv_inst/CLKOUT0                                                    | platform_design_i/clk_wiz_0/inst/clk_out1_platform_design_clk_wiz_0_0                                      |
+| src1      | g1        | LUT3/O              | None       | SLICE_X52Y96    | X1Y1         |           1 |               0 |                     |                                                                   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv_reg[0]_i_2/O   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0[0]           |
+| src2      | g2        | BSCANE2/DRCK        | None       | BSCAN_X0Y1      | X0Y1         |           1 |               0 |              33.333 | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/DRCK   | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/DRCK                                           | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/DRCK                                                             |
+| src3      | g3        | LUT2/O              | None       | SLICE_X52Y96    | X1Y1         |           1 |               0 |                     |                                                                   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[32]_i_1/O       | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows[0]                 |
+| src4      | g4        | LUT3/O              | None       | SLICE_X52Y96    | X1Y1         |           1 |               0 |                     |                                                                   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns_reg[0]_i_2/O | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0[0]         |
+| src5      | g5        | LUT3/O              | None       | SLICE_X52Y96    | X1Y1         |           1 |               0 |                     |                                                                   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1/O  | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0 |
+| src6      | g6        | BSCANE2/UPDATE      | None       | BSCAN_X0Y1      | X0Y1         |           1 |               0 |              33.333 | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE                                         | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Dbg_Update_0                                                     |
+| src7      | g7        | LUT2/O              | None       | SLICE_X52Y96    | X1Y1         |           1 |               0 |                     |                                                                   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2/O        | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0       |
+| src8      | g8        | FDRE/Q              | None       | SLICE_X53Y143   | X1Y2         |           1 |               0 |                     |                                                                   | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_reg/Q          | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running                 |
+| src9      | g9        | MMCME2_ADV/CLKFBOUT | None       | MMCME2_ADV_X1Y2 | X1Y2         |           1 |               0 |              10.000 | clkfbout_platform_design_clk_wiz_0_0                              | platform_design_i/clk_wiz_0/inst/mmcm_adv_inst/CLKFBOUT                                                   | platform_design_i/clk_wiz_0/inst/clkfbout_platform_design_clk_wiz_0_0                                      |
++-----------+-----------+---------------------+------------+-----------------+--------------+-------------+-----------------+---------------------+-------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+
+
+4. Clock Regions: Key Resource Utilization
+------------------------------------------
+
++-------------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+
+|                   | Global Clock |     BUFRs    |    BUFMRs    |    BUFIOs    |     MMCM     |      PLL     |      GT      |      PCI     |    ILOGIC    |    OLOGIC    |      FF      |     LUTM     |    RAMB18    |    RAMB36    |    DSP48E2   |
++-------------------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+
+| Clock Region Name | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail |
++-------------------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+
+| X0Y0              |    0 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 |    0 |  2600 |    0 |   600 |    0 |    20 |    0 |    10 |    0 |    20 |
+| X1Y0              |    0 |    12 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     4 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |  1500 |    0 |   550 |    0 |    40 |    0 |    20 |    0 |    40 |
+| X0Y1              |    0 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 |    0 |  2000 |    0 |   600 |    0 |    20 |    0 |    10 |    0 |    20 |
+| X1Y1              |    1 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 |    0 |  1900 |    0 |   650 |    0 |    60 |    0 |    30 |    0 |    40 |
+| X0Y2              |    8 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 | 1972 |  2000 |  590 |   600 |    0 |    20 |    0 |    10 |    0 |    20 |
+| X1Y2              |    4 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    1 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 |  406 |  1900 |  169 |   650 |    0 |    60 |    8 |    30 |    0 |    40 |
+| X0Y3              |    7 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 | 1116 |  2600 |  397 |   600 |    0 |    20 |    0 |    10 |    0 |    20 |
+| X1Y3              |    7 |    12 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     4 |    0 |     1 |    0 |     0 |    0 |     0 |  282 |  1350 |  127 |   500 |    0 |    30 |    0 |    15 |    0 |    40 |
++-------------------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+
+* Global Clock column represents track count; while other columns represents cell counts
+
+
+5. Clock Regions : Global Clock Summary
+---------------------------------------
+
+All Modules
++----+----+----+
+|    | X0 | X1 |
++----+----+----+
+| Y3 |  0 |  0 |
+| Y2 |  0 |  0 |
+| Y1 |  0 |  0 |
+| Y0 |  0 |  0 |
++----+----+----+
+
+
+6. Device Cell Placement Summary for Global Clock g0
+----------------------------------------------------
+
++-----------+-----------------+-------------------+--------------------------------------+-------------+---------------+-------------+----------+----------------+----------+-------------------------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock                                | Period (ns) | Waveform (ns) | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                                       |
++-----------+-----------------+-------------------+--------------------------------------+-------------+---------------+-------------+----------+----------------+----------+-------------------------------------------+
+| g0        | BUFG/O          | n/a               | clk_out1_platform_design_clk_wiz_0_0 |      10.000 | {0.000 5.000} |        3632 |        0 |              0 |        0 | platform_design_i/clk_wiz_0/inst/clk_out1 |
++-----------+-----------------+-------------------+--------------------------------------+-------------+---------------+-------------+----------+----------------+----------+-------------------------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+-------+------+-----------------------+
+|    | X0    | X1   | HORIZONTAL PROG DELAY |
++----+-------+------+-----------------------+
+| Y3 |  1116 |  282 |                     0 |
+| Y2 |  1860 |  374 |                     0 |
+| Y1 |     0 |    0 |                     - |
+| Y0 |     0 |    0 |                     - |
++----+-------+------+-----------------------+
+
+
+7. Device Cell Placement Summary for Global Clock g1
+----------------------------------------------------
+
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-------------------------------------------------------------------------------------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock | Period (ns) | Waveform (ns) | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                                                                                                   |
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-------------------------------------------------------------------------------------------------------+
+| g1        | BUFG/O          | n/a               |       |             |               |         384 |        0 |              0 |        0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0_BUFG[0] |
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-------------------------------------------------------------------------------------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+------+-----+-----------------------+
+|    | X0   | X1  | HORIZONTAL PROG DELAY |
++----+------+-----+-----------------------+
+| Y3 |  280 |  28 |                     0 |
+| Y2 |   76 |   0 |                     0 |
+| Y1 |    0 |   0 |                     - |
+| Y0 |    0 |   0 |                     - |
++----+------+-----+-----------------------+
+
+
+8. Device Cell Placement Summary for Global Clock g2
+----------------------------------------------------
+
++-----------+-----------------+-------------------+-----------------------------------------------------------------+-------------+----------------+-------------+----------+----------------+----------+------------------------------------------------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock                                                           | Period (ns) | Waveform (ns)  | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                                                              |
++-----------+-----------------+-------------------+-----------------------------------------------------------------+-------------+----------------+-------------+----------+----------------+----------+------------------------------------------------------------------+
+| g2        | BUFG/O          | n/a               | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/DRCK |      33.333 | {0.000 16.667} |         232 |        0 |              0 |        0 | platform_design_i/mdm_1/U0/No_Dbg_Reg_Access.BUFG_DRCK/Dbg_Clk_0 |
++-----------+-----------------+-------------------+-----------------------------------------------------------------+-------------+----------------+-------------+----------+----------------+----------+------------------------------------------------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+------+-----+-----------------------+
+|    | X0   | X1  | HORIZONTAL PROG DELAY |
++----+------+-----+-----------------------+
+| Y3 |    0 |   0 |                     - |
+| Y2 |  172 |  60 |                     0 |
+| Y1 |    0 |   0 |                     - |
+| Y0 |    0 |   0 |                     - |
++----+------+-----+-----------------------+
+
+
+9. Device Cell Placement Summary for Global Clock g3
+----------------------------------------------------
+
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-------------------------------------------------------------------------------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock | Period (ns) | Waveform (ns) | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                                                                                             |
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-------------------------------------------------------------------------------------------------+
+| g3        | BUFG/O          | n/a               |       |             |               |         224 |        0 |              0 |        0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows_BUFG[0] |
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-------------------------------------------------------------------------------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+------+----+-----------------------+
+|    | X0   | X1 | HORIZONTAL PROG DELAY |
++----+------+----+-----------------------+
+| Y3 |  192 |  7 |                     0 |
+| Y2 |   25 |  0 |                     0 |
+| Y1 |    0 |  0 |                     - |
+| Y0 |    0 |  0 |                     - |
++----+------+----+-----------------------+
+
+
+10. Device Cell Placement Summary for Global Clock g4
+-----------------------------------------------------
+
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+---------------------------------------------------------------------------------------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock | Period (ns) | Waveform (ns) | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                                                                                                     |
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+---------------------------------------------------------------------------------------------------------+
+| g4        | BUFG/O          | n/a               |       |             |               |         128 |        0 |              0 |        0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0_BUFG[0] |
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+---------------------------------------------------------------------------------------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+------+----+-----------------------+
+|    | X0   | X1 | HORIZONTAL PROG DELAY |
++----+------+----+-----------------------+
+| Y3 |  119 |  1 |                     0 |
+| Y2 |    8 |  0 |                     0 |
+| Y1 |    0 |  0 |                     - |
+| Y0 |    0 |  0 |                     - |
++----+------+----+-----------------------+
+
+
+11. Device Cell Placement Summary for Global Clock g5
+-----------------------------------------------------
+
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-----------------------------------------------------------------------------------------------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock | Period (ns) | Waveform (ns) | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                                                                                                             |
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-----------------------------------------------------------------------------------------------------------------+
+| g5        | BUFG/O          | n/a               |       |             |               |         128 |        0 |              0 |        0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG |
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-----------------------------------------------------------------------------------------------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+-----+----+-----------------------+
+|    | X0  | X1 | HORIZONTAL PROG DELAY |
++----+-----+----+-----------------------+
+| Y3 |  99 |  1 |                     0 |
+| Y2 |  28 |  0 |                     0 |
+| Y1 |   0 |  0 |                     - |
+| Y0 |   0 |  0 |                     - |
++----+-----+----+-----------------------+
+
+
+12. Device Cell Placement Summary for Global Clock g6
+-----------------------------------------------------
+
++-----------+-----------------+-------------------+-------------------------------------------------------------------+-------------+----------------+-------------+----------+----------------+----------+-------------------------------------------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock                                                             | Period (ns) | Waveform (ns)  | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                                                         |
++-----------+-----------------+-------------------+-------------------------------------------------------------------+-------------+----------------+-------------+----------+----------------+----------+-------------------------------------------------------------+
+| g6        | BUFG/O          | n/a               | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE |      33.333 | {0.000 16.667} |          40 |        0 |              0 |        0 | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Dbg_Update_0_BUFG |
++-----------+-----------------+-------------------+-------------------------------------------------------------------+-------------+----------------+-------------+----------+----------------+----------+-------------------------------------------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+-----+----+-----------------------+
+|    | X0  | X1 | HORIZONTAL PROG DELAY |
++----+-----+----+-----------------------+
+| Y3 |   0 |  0 |                     - |
+| Y2 |  40 |  0 |                     0 |
+| Y1 |   0 |  0 |                     - |
+| Y0 |   0 |  0 |                     - |
++----+-----+----+-----------------------+
+
+
+13. Device Cell Placement Summary for Global Clock g7
+-----------------------------------------------------
+
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-----------------------------------------------------------------------------------------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock | Period (ns) | Waveform (ns) | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                                                                                                       |
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-----------------------------------------------------------------------------------------------------------+
+| g7        | BUFG/O          | n/a               |       |             |               |          32 |        0 |              0 |        0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0_BUFG |
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-----------------------------------------------------------------------------------------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+-----+----+-----------------------+
+|    | X0  | X1 | HORIZONTAL PROG DELAY |
++----+-----+----+-----------------------+
+| Y3 |  28 |  4 |                     0 |
+| Y2 |   0 |  0 |                     - |
+| Y1 |   0 |  0 |                     - |
+| Y0 |   0 |  0 |                     - |
++----+-----+----+-----------------------+
+
+
+14. Device Cell Placement Summary for Global Clock g8
+-----------------------------------------------------
+
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-------------------------------------------------------------------------------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock | Period (ns) | Waveform (ns) | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                                                                                             |
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-------------------------------------------------------------------------------------------------+
+| g8        | BUFG/O          | n/a               |       |             |               |          67 |        0 |              0 |        0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG |
++-----------+-----------------+-------------------+-------+-------------+---------------+-------------+----------+----------------+----------+-------------------------------------------------------------------------------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+-----+----+-----------------------+
+|    | X0  | X1 | HORIZONTAL PROG DELAY |
++----+-----+----+-----------------------+
+| Y3 |  48 |  8 |                     0 |
+| Y2 |   6 |  3 |                     0 |
+| Y1 |   0 |  2 |                     0 |
+| Y0 |   0 |  0 |                     - |
++----+-----+----+-----------------------+
+
+
+15. Device Cell Placement Summary for Global Clock g9
+-----------------------------------------------------
+
++-----------+-----------------+-------------------+--------------------------------------+-------------+---------------+-------------+----------+----------------+----------+---------------------------------------------------------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock                                | Period (ns) | Waveform (ns) | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                                                                       |
++-----------+-----------------+-------------------+--------------------------------------+-------------+---------------+-------------+----------+----------------+----------+---------------------------------------------------------------------------+
+| g9        | BUFG/O          | n/a               | clkfbout_platform_design_clk_wiz_0_0 |      10.000 | {0.000 5.000} |           0 |        0 |              1 |        0 | platform_design_i/clk_wiz_0/inst/clkfbout_buf_platform_design_clk_wiz_0_0 |
++-----------+-----------------+-------------------+--------------------------------------+-------------+---------------+-------------+----------+----------------+----------+---------------------------------------------------------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+----+----+-----------------------+
+|    | X0 | X1 | HORIZONTAL PROG DELAY |
++----+----+----+-----------------------+
+| Y3 |  0 |  0 |                     - |
+| Y2 |  0 |  1 |                     0 |
+| Y1 |  0 |  0 |                     - |
+| Y0 |  0 |  0 |                     - |
++----+----+----+-----------------------+
+
+
+16. Clock Region Cell Placement per Global Clock: Region X1Y1
+-------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+----+-------------+------+-----+----+------+-----+---------+-------------------------------------------------------------------------------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                                                                                             |
++-----------+-------+-----------------+------------+-------------+-----------------+----+-------------+------+-----+----+------+-----+---------+-------------------------------------------------------------------------------------------------+
+| g8        | n/a   | BUFG/O          | None       |           0 |               2 |  0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG |
++-----------+-------+-----------------+------------+-------------+-----------------+----+-------------+------+-----+----+------+-----+---------+-------------------------------------------------------------------------------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+17. Clock Region Cell Placement per Global Clock: Region X0Y2
+-------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------------------------------------------------------------------------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF   | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                                                                                                             |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------------------------------------------------------------------------------------------+
+| g0        | n/a   | BUFG/O          | None       |        1860 |               0 | 1783 |          77 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/clk_wiz_0/inst/clk_out1                                                                       |
+| g1        | n/a   | BUFG/O          | None       |          76 |               0 |    0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0_BUFG[0]           |
+| g2        | n/a   | BUFG/O          | None       |         172 |               0 |  150 |          22 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/mdm_1/U0/No_Dbg_Reg_Access.BUFG_DRCK/Dbg_Clk_0                                                |
+| g3        | n/a   | BUFG/O          | None       |          25 |               0 |    0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows_BUFG[0]                 |
+| g4        | n/a   | BUFG/O          | None       |           8 |               0 |    0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0_BUFG[0]         |
+| g5        | n/a   | BUFG/O          | None       |          28 |               0 |    0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG |
+| g6        | n/a   | BUFG/O          | None       |          39 |               1 |   39 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Dbg_Update_0_BUFG                                                     |
+| g8        | n/a   | BUFG/O          | None       |           5 |               1 |    0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG                 |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------------------------------------------------------------------------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+18. Clock Region Cell Placement per Global Clock: Region X1Y2
+-------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+-----+-------------+------+-----+----+------+-----+---------+-------------------------------------------------------------------------------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF  | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                                                                                             |
++-----------+-------+-----------------+------------+-------------+-----------------+-----+-------------+------+-----+----+------+-----+---------+-------------------------------------------------------------------------------------------------+
+| g0        | n/a   | BUFG/O          | None       |         374 |               0 | 346 |          20 |    8 |   0 |  0 |    0 |   0 |       0 | platform_design_i/clk_wiz_0/inst/clk_out1                                                       |
+| g2        | n/a   | BUFG/O          | None       |          60 |               0 |  60 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/mdm_1/U0/No_Dbg_Reg_Access.BUFG_DRCK/Dbg_Clk_0                                |
+| g8        | n/a   | BUFG/O          | None       |           2 |               1 |   0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG |
+| g9        | n/a   | BUFG/O          | None       |           1 |               0 |   0 |           0 |    0 |   0 |  0 |    1 |   0 |       0 | platform_design_i/clk_wiz_0/inst/clkfbout_buf_platform_design_clk_wiz_0_0                       |
++-----------+-------+-----------------+------------+-------------+-----------------+-----+-------------+------+-----+----+------+-----+---------+-------------------------------------------------------------------------------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+19. Clock Region Cell Placement per Global Clock: Region X0Y3
+-------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------------------------------------------------------------------------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF   | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                                                                                                             |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------------------------------------------------------------------------------------------+
+| g0        | n/a   | BUFG/O          | None       |        1116 |               0 | 1116 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/clk_wiz_0/inst/clk_out1                                                                       |
+| g1        | n/a   | BUFG/O          | None       |         280 |               0 |    0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0_BUFG[0]           |
+| g3        | n/a   | BUFG/O          | None       |         192 |               0 |    0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows_BUFG[0]                 |
+| g4        | n/a   | BUFG/O          | None       |         119 |               0 |    0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0_BUFG[0]         |
+| g5        | n/a   | BUFG/O          | None       |          99 |               0 |    0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG |
+| g7        | n/a   | BUFG/O          | None       |          28 |               0 |    0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0_BUFG       |
+| g8        | n/a   | BUFG/O          | None       |          20 |              28 |    0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG                 |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------------------------------------------------------------------------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+20. Clock Region Cell Placement per Global Clock: Region X1Y3
+-------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+-----+-------------+------+-----+----+------+-----+---------+-----------------------------------------------------------------------------------------------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF  | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                                                                                                             |
++-----------+-------+-----------------+------------+-------------+-----------------+-----+-------------+------+-----+----+------+-----+---------+-----------------------------------------------------------------------------------------------------------------+
+| g0        | n/a   | BUFG/O          | None       |         282 |               0 | 282 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/clk_wiz_0/inst/clk_out1                                                                       |
+| g1        | n/a   | BUFG/O          | None       |          28 |               0 |   0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0_BUFG[0]           |
+| g3        | n/a   | BUFG/O          | None       |           7 |               0 |   0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows_BUFG[0]                 |
+| g4        | n/a   | BUFG/O          | None       |           1 |               0 |   0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0_BUFG[0]         |
+| g5        | n/a   | BUFG/O          | None       |           1 |               0 |   0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG |
+| g7        | n/a   | BUFG/O          | None       |           4 |               0 |   0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0_BUFG       |
+| g8        | n/a   | BUFG/O          | None       |           5 |               3 |   0 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG                 |
++-----------+-------+-----------------+------------+-------------+-----------------+-----+-------------+------+-----+----+------+-----+---------+-----------------------------------------------------------------------------------------------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+
+# Location of BUFG Primitives 
+set_property LOC BUFGCTRL_X0Y6 [get_cells platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Dbg_Update_0_BUFG_inst]
+set_property LOC BUFGCTRL_X0Y1 [get_cells platform_design_i/mdm_1/U0/No_Dbg_Reg_Access.BUFG_DRCK/Using_FPGA.Native]
+set_property LOC BUFGCTRL_X0Y17 [get_cells platform_design_i/clk_wiz_0/inst/clkf_buf]
+set_property LOC BUFGCTRL_X0Y16 [get_cells platform_design_i/clk_wiz_0/inst/clkout1_buf]
+set_property LOC BUFGCTRL_X0Y2 [get_cells platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows[0]_BUFG_inst]
+set_property LOC BUFGCTRL_X0Y4 [get_cells platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG_inst]
+set_property LOC BUFGCTRL_X0Y3 [get_cells platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0[0]_BUFG_inst]
+set_property LOC BUFGCTRL_X0Y0 [get_cells platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0[0]_BUFG_inst]
+set_property LOC BUFGCTRL_X0Y5 [get_cells platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG_inst]
+set_property LOC BUFGCTRL_X0Y7 [get_cells platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0_BUFG_inst]
+
+# Location of IO Primitives which is load of clock spine
+
+# Location of clock ports
+set_property LOC IOB_X1Y126 [get_ports sys_clock]
+
+# Clock net "platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Dbg_Update_0_BUFG" driven by instance "platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Dbg_Update_0_BUFG_inst" located at site "BUFGCTRL_X0Y6"
+#startgroup
+create_pblock {CLKAG_platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Dbg_Update_0_BUFG}
+add_cells_to_pblock [get_pblocks  {CLKAG_platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Dbg_Update_0_BUFG}] [get_cells -filter { PRIMITIVE_GROUP != I/O && IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Dbg_Update_0_BUFG"}]]]
+resize_pblock [get_pblocks {CLKAG_platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Dbg_Update_0_BUFG}] -add {CLOCKREGION_X0Y2:CLOCKREGION_X0Y2}
+#endgroup
+
+# Clock net "platform_design_i/mdm_1/U0/No_Dbg_Reg_Access.BUFG_DRCK/Dbg_Clk_0" driven by instance "platform_design_i/mdm_1/U0/No_Dbg_Reg_Access.BUFG_DRCK/Using_FPGA.Native" located at site "BUFGCTRL_X0Y1"
+#startgroup
+create_pblock {CLKAG_platform_design_i/mdm_1/U0/No_Dbg_Reg_Access.BUFG_DRCK/Dbg_Clk_0}
+add_cells_to_pblock [get_pblocks  {CLKAG_platform_design_i/mdm_1/U0/No_Dbg_Reg_Access.BUFG_DRCK/Dbg_Clk_0}] [get_cells -filter { PRIMITIVE_GROUP != I/O && IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="platform_design_i/mdm_1/U0/No_Dbg_Reg_Access.BUFG_DRCK/Dbg_Clk_0"}]]]
+resize_pblock [get_pblocks {CLKAG_platform_design_i/mdm_1/U0/No_Dbg_Reg_Access.BUFG_DRCK/Dbg_Clk_0}] -add {CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2}
+#endgroup
+
+# Clock net "platform_design_i/clk_wiz_0/inst/clk_out1" driven by instance "platform_design_i/clk_wiz_0/inst/clkout1_buf" located at site "BUFGCTRL_X0Y16"
+#startgroup
+create_pblock {CLKAG_platform_design_i/clk_wiz_0/inst/clk_out1}
+add_cells_to_pblock [get_pblocks  {CLKAG_platform_design_i/clk_wiz_0/inst/clk_out1}] [get_cells -filter { PRIMITIVE_GROUP != I/O && IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="platform_design_i/clk_wiz_0/inst/clk_out1"}]]]
+resize_pblock [get_pblocks {CLKAG_platform_design_i/clk_wiz_0/inst/clk_out1}] -add {CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows_BUFG[0]" driven by instance "platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows[0]_BUFG_inst" located at site "BUFGCTRL_X0Y2"
+#startgroup
+create_pblock {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows_BUFG[0]}
+add_cells_to_pblock [get_pblocks  {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows_BUFG[0]}] [get_cells -filter { PRIMITIVE_GROUP != I/O && IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows_BUFG[0]"}]]]
+resize_pblock [get_pblocks {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_shiftrows_BUFG[0]}] -add {CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG" driven by instance "platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG_inst" located at site "BUFGCTRL_X0Y4"
+#startgroup
+create_pblock {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG}
+add_cells_to_pblock [get_pblocks  {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG}] [get_cells -filter { PRIMITIVE_GROUP != I/O && IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG"}]]]
+resize_pblock [get_pblocks {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_shiftrows_reg[0]_i_1_n_0_BUFG}] -add {CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0_BUFG[0]" driven by instance "platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0[0]_BUFG_inst" located at site "BUFGCTRL_X0Y3"
+#startgroup
+create_pblock {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0_BUFG[0]}
+add_cells_to_pblock [get_pblocks  {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0_BUFG[0]}] [get_cells -filter { PRIMITIVE_GROUP != I/O && IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0_BUFG[0]"}]]]
+resize_pblock [get_pblocks {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_in_inv_mixcolumns__0_BUFG[0]}] -add {CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0_BUFG[0]" driven by instance "platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0[0]_BUFG_inst" located at site "BUFGCTRL_X0Y0"
+#startgroup
+create_pblock {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0_BUFG[0]}
+add_cells_to_pblock [get_pblocks  {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0_BUFG[0]}] [get_cells -filter { PRIMITIVE_GROUP != I/O && IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0_BUFG[0]"}]]]
+resize_pblock [get_pblocks {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/state_after_round_inv__0_BUFG[0]}] -add {CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG" driven by instance "platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG_inst" located at site "BUFGCTRL_X0Y5"
+#startgroup
+create_pblock {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG}
+add_cells_to_pblock [get_pblocks  {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG}] [get_cells -filter { PRIMITIVE_GROUP != I/O && IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG"}]]]
+resize_pblock [get_pblocks {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/key_expansion_running_BUFG}] -add {CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+
+# Clock net "platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0_BUFG" driven by instance "platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0_BUFG_inst" located at site "BUFGCTRL_X0Y7"
+#startgroup
+create_pblock {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0_BUFG}
+add_cells_to_pblock [get_pblocks  {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0_BUFG}] [get_cells -filter { PRIMITIVE_GROUP != I/O && IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0_BUFG"}]]]
+resize_pblock [get_pblocks {CLKAG_platform_design_i/aes128_ip_0/inst/aes128_axi_slave_inst/aes128_inst/data_in_subbytes_reg[0]_i_2_n_0_BUFG}] -add {CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup

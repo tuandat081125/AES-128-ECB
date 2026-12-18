@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='F:/Project/AES-128/AES-128.runs/synth_1'
+HD_PWD='F:/Project/AES-128 - IP/AES-128.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log
@@ -41,4 +41,4 @@ EAStep()
      fi
 }
 
-EAStep vivado -log aes128.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source aes128.tcl
+EAStep vivado -log platform_design_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source platform_design_wrapper.tcl

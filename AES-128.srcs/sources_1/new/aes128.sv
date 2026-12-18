@@ -1,24 +1,4 @@
 `timescale 1ns / 1ps
-//////////////////////////////////////////////////////////////////////////////////
-// Company: 
-// Engineer: 
-// 
-// Create Date: 10/31/2026 09:19:05 AM
-// Design Name: 
-// Module Name: aes128
-// Project Name: 
-// Target Devices: 
-// Tool Versions: 
-// Description: 
-// 
-// Dependencies: 
-// 
-// Revision:
-// Revision 0.01 - File Created
-// Additional Comments:
-// 
-//////////////////////////////////////////////////////////////////////////////////
-
 
 module aes128( 
   input clk,
@@ -51,8 +31,8 @@ module aes128(
     else if(start) begin
       running <= 1;
     end
-    else if(running) begin
-      running <= 1;
+    else if(set_done) begin
+      running <= 0;
     end
   
   logic ld_key_expansion_running;
@@ -432,7 +412,7 @@ module aes128(
   
   state_ke_t state_ke, next_state_ke;
   
-  always_ff @(posedge clk or negedge rst) begin
+  always_ff @(posedge clk) begin
     if (!rst)
       state_ke <= IDLE_KE;
     else

@@ -1,0 +1,1 @@
+--incr --debug typical --relax --mt 2  -L xil_defaultlib -L xilinx_vip -L axi_infrastructure_v1_1_0 -L axi_vip_v1_1_22 -L uvm -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip --snapshot aes128_vip_sim xil_defaultlib.aes128_vip_sim xil_defaultlib.glbl -log elaborate.log

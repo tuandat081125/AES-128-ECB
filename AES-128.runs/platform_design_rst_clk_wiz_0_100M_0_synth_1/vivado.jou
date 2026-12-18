@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Dec 17 23:17:42 2026
+# Process ID         : 26812
+# Current directory  : F:/Project/AES-128 - IP/AES-128.runs/platform_design_rst_clk_wiz_0_100M_0_synth_1
+# Command line       : vivado.exe -log platform_design_rst_clk_wiz_0_100M_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source platform_design_rst_clk_wiz_0_100M_0.tcl
+# Log file           : F:/Project/AES-128 - IP/AES-128.runs/platform_design_rst_clk_wiz_0_100M_0_synth_1/platform_design_rst_clk_wiz_0_100M_0.vds
+# Journal file       : F:/Project/AES-128 - IP/AES-128.runs/platform_design_rst_clk_wiz_0_100M_0_synth_1\vivado.jou
+# Running On         : LAPTOP-3O671DBN
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450HX
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16873 MB
+# Swap memory        : 10255 MB
+# Total Virtual      : 27129 MB
+# Available Virtual  : 5444 MB
+#-----------------------------------------------------------
+source platform_design_rst_clk_wiz_0_100M_0.tcl -notrace

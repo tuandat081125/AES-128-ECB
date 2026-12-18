@@ -1,0 +1,36 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" --include "../../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" --include "F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../../AES-128.srcs/sources_1/new/add_rcon.sv" \
+"../../../../AES-128.srcs/sources_1/new/add_round_key.sv" \
+"../../../../AES-128.srcs/sources_1/new/aes128.sv" \
+"../../../../AES-128.srcs/sources_1/new/aes128_axi_slave.sv" \
+"../../../../AES-128.srcs/sources_1/new/inv_mix_columns.sv" \
+"../../../../AES-128.srcs/sources_1/new/inv_sbox.sv" \
+"../../../../AES-128.srcs/sources_1/new/inv_shift_rows.sv" \
+"../../../../AES-128.srcs/sources_1/new/inv_sub_bytes.sv" \
+"../../../../AES-128.srcs/sources_1/new/mix_columns.sv" \
+"../../../../AES-128.srcs/sources_1/new/rot_word.sv" \
+"../../../../AES-128.srcs/sources_1/new/sbox.sv" \
+"../../../../AES-128.srcs/sources_1/new/shift_rows.sv" \
+"../../../../AES-128.srcs/sources_1/new/sub_bytes.sv" \
+
+verilog xil_defaultlib  --include "../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" --include "../../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" --include "F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../../AES-128.srcs/sources_1/new/aes128_ip.v" \
+
+sv xil_defaultlib  --include "../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" --include "../../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" --include "F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../../AES-128.ip_user_files/bd/verification_design/ip/verification_design_axi_vip_0_0/sim/verification_design_axi_vip_0_0_pkg.sv" \
+"../../../../AES-128.ip_user_files/bd/verification_design/ip/verification_design_axi_vip_0_0/sim/verification_design_axi_vip_0_0.sv" \
+
+verilog xil_defaultlib  --include "../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" --include "../../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" --include "F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../../AES-128.ip_user_files/bd/verification_design/ip/verification_design_aes128_ip_0_0/sim/verification_design_aes128_ip_0_0.v" \
+"../../../../AES-128.ip_user_files/bd/verification_design/sim/verification_design.v" \
+"../../../../AES-128.gen/sources_1/bd/verification_design/hdl/verification_design_wrapper.v" \
+
+sv xil_defaultlib  --include "../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" --include "../../../../AES-128.gen/sources_1/bd/verification_design/ipshared/ec67/hdl" --include "F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
+"../../../../AES-128.srcs/sim_1/new/aes128_vip_sim.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
