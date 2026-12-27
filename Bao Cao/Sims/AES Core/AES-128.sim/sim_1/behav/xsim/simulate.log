@@ -1,0 +1,39 @@
+Time resolution is 1 ps
+20000 DRV got txn inv=0 key=000102030405060708090a0b0c0d0e0f
+365000 DRV done waiting
+365000 DRV got txn inv=1 key=000102030405060708090a0b0c0d0e0f
+715000 DRV done waiting
+715000 DRV got txn inv=1 key=e64e94c9fe0adad703bad30ddd037901
+1065000 DRV done waiting
+1065000 DRV got txn inv=1 key=fc18593db66fdbba19751e67c6fddf4f
+1415000 DRV done waiting
+1415000 DRV got txn inv=0 key=32135bdfd3286b793c5df8c605e422f0
+1765000 DRV done waiting
+1765000 DRV got txn inv=0 key=95e461d0eb758673c8930645fe9602e8
+2115000 DRV done waiting
+2115000 DRV got txn inv=0 key=ec2294f7e0f5e93d2d7683dd8eebdd50
+2465000 DRV done waiting
+2465000 DRV got txn inv=0 key=3204da0d9a03097ae35390bbfe670678
+2815000 DRV done waiting
+2815000 DRV got txn inv=1 key=d6e0567e2b184356ceb8dbb1f751f874
+3165000 DRV done waiting
+3165000 DRV got txn inv=1 key=d2712a069f00c4503131571babef567e
+3515000 DRV done waiting
+3515000 DRV got txn inv=1 key=b69ef64eadeb39229c24540b2c698306
+3865000 DRV done waiting
+3865000 DRV got txn inv=1 key=c8f3b29fbe40af0a0b16d4ae3d361b90
+4215000 DRV done waiting
+4215000 DRV got txn inv=0 key=00000000000000000000000000000000
+4565000 DRV done waiting
+4565000 DRV got txn inv=1 key=00000000000000000000000000000000
+4915000 DRV done waiting
+4915000 DRV got txn inv=0 key=ffffffffffffffffffffffffffffffff
+5265000 DRV done waiting
+5265000 DRV got txn inv=1 key=ffffffffffffffffffffffffffffffff
+5615000 DRV done waiting
+Error: TIMEOUT: in_scb pass=104 fail=0, scb pass=16 fail=0
+Time: 40020 ns  Iteration: 0  Process: /$unit_add_rcon_sv_127334327/aes_env::run/xilinx_isim_temp_7_ln750disable_fork_::_Block744_7  Scope: $unit_add_rcon_sv_127334327.aes_env::run  File: F:/Project/AES-128-IP/AES-128.srcs/sim_1/new/tb_aes128.sv Line: 746
+SCOREBOARD: PASS=16 FAIL=0
+-------------------------------------------------
+INTERNAL SCOREBOARD: PASS=104 FAIL=0
+$finish called at time : 40020 ns : File "F:/Project/AES-128-IP/AES-128.srcs/sim_1/new/tb_aes128.sv" Line 794

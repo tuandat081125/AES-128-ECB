@@ -1,4 +1,4 @@
-set_property SRC_FILE_INFO {cfile:{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_0/platform_design_microblaze_0_0.xdc} rfile:../../../AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_0/platform_design_microblaze_0_0.xdc id:1 order:EARLY scoped_inst:U0} [current_design]
+set_property SRC_FILE_INFO {cfile:f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_0/platform_design_microblaze_0_0.xdc rfile:../../../AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_0/platform_design_microblaze_0_0.xdc id:1 order:EARLY scoped_inst:U0} [current_design]
 current_instance U0
 set_property src_info {type:SCOPED_XDC file:1 line:4 export:INPUT save:INPUT read:READ} [current_design]
 create_waiver -internal -scoped -user microblaze -tags 12436 -type CDC -id CDC-10 -description "Asynchronous reset" -to [get_pins -quiet "MicroBlaze_Core_I/Reset_DFF/Synchronize.use_sync_reset.sync_reg\[1\]/D"]

@@ -2,14 +2,14 @@
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
--- Date        : Thu Dec 17 23:19:44 2026
+-- Date        : Sun Dec 27 15:28:10 2026
 -- Host        : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode funcsim {f:/Project/AES-128 -
---               IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_dlmb_bram_if_cntlr_0/platform_design_dlmb_bram_if_cntlr_0_sim_netlist.vhdl}
+-- Command     : write_vhdl -force -mode funcsim
+--               f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_dlmb_bram_if_cntlr_0/platform_design_dlmb_bram_if_cntlr_0_sim_netlist.vhdl
 -- Design      : platform_design_dlmb_bram_if_cntlr_0
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
--- Device      : xc7a100tcsg324-1
+-- Device      : xc7a35ticsg324-1L
 -- --------------------------------------------------------------------------------
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
@@ -180,7 +180,7 @@ entity platform_design_dlmb_bram_if_cntlr_0_lmb_bram_if_cntlr is
   attribute C_LMB_PROTOCOL : integer;
   attribute C_LMB_PROTOCOL of platform_design_dlmb_bram_if_cntlr_0_lmb_bram_if_cntlr : entity is 0;
   attribute C_MASK : string;
-  attribute C_MASK of platform_design_dlmb_bram_if_cntlr_0_lmb_bram_if_cntlr : entity is "64'b0000000000000000000000000000000000000000001000010000000000000000";
+  attribute C_MASK of platform_design_dlmb_bram_if_cntlr_0_lmb_bram_if_cntlr : entity is "64'b0000000000000000000000000000000001000000000000010000000000000000";
   attribute C_MASK1 : string;
   attribute C_MASK1 of platform_design_dlmb_bram_if_cntlr_0_lmb_bram_if_cntlr : entity is "64'b0000000000000000000000000000000000000000100000000000000000000000";
   attribute C_MASK2 : string;
@@ -564,7 +564,7 @@ begin
     )
         port map (
       I0 => \^lmb_abus\(15),
-      I1 => \^lmb_abus\(10),
+      I1 => \^lmb_abus\(1),
       I2 => LMB_WriteStrobe,
       I3 => LMB_BE(0),
       O => BRAM_WEN_A(0)
@@ -575,7 +575,7 @@ begin
     )
         port map (
       I0 => \^lmb_abus\(15),
-      I1 => \^lmb_abus\(10),
+      I1 => \^lmb_abus\(1),
       I2 => LMB_WriteStrobe,
       I3 => LMB_BE(1),
       O => BRAM_WEN_A(1)
@@ -586,7 +586,7 @@ begin
     )
         port map (
       I0 => \^lmb_abus\(15),
-      I1 => \^lmb_abus\(10),
+      I1 => \^lmb_abus\(1),
       I2 => LMB_WriteStrobe,
       I3 => LMB_BE(2),
       O => BRAM_WEN_A(2)
@@ -597,7 +597,7 @@ begin
     )
         port map (
       I0 => \^lmb_abus\(15),
-      I1 => \^lmb_abus\(10),
+      I1 => \^lmb_abus\(1),
       I2 => LMB_WriteStrobe,
       I3 => LMB_BE(3),
       O => BRAM_WEN_A(3)
@@ -611,7 +611,7 @@ GND: unisim.vcomponents.GND
       INIT => X"01"
     )
         port map (
-      I0 => \^lmb_abus\(10),
+      I0 => \^lmb_abus\(1),
       I1 => \^lmb_abus\(15),
       I2 => LMB_Rst,
       O => \No_ECC.Sl_Rdy_i_1_n_0\
@@ -775,7 +775,7 @@ architecture STRUCTURE of platform_design_dlmb_bram_if_cntlr_0 is
   attribute C_LMB_PROTOCOL : integer;
   attribute C_LMB_PROTOCOL of U0 : label is 0;
   attribute C_MASK : string;
-  attribute C_MASK of U0 : label is "64'b0000000000000000000000000000000000000000001000010000000000000000";
+  attribute C_MASK of U0 : label is "64'b0000000000000000000000000000000001000000000000010000000000000000";
   attribute C_MASK1 : string;
   attribute C_MASK1 of U0 : label is "64'b0000000000000000000000000000000000000000100000000000000000000000";
   attribute C_MASK2 : string;

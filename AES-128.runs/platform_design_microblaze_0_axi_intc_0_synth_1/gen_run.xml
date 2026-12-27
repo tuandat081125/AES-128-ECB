@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="platform_design_microblaze_0_axi_intc_0_synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1797524130">
+<GenRun Id="platform_design_microblaze_0_axi_intc_0_synth_1" LaunchPart="xc7a35ticsg324-1L" LaunchTime="1798360046">
   <File Type="PA-TCL" Name="platform_design_microblaze_0_axi_intc_0.tcl"/>
-  <File Type="RDS-PROPCONSTRS" Name="platform_design_microblaze_0_axi_intc_0_drc_synth.rpt"/>
   <File Type="REPORTS-TCL" Name="platform_design_microblaze_0_axi_intc_0_reports.tcl"/>
   <File Type="RDS-RDS" Name="platform_design_microblaze_0_axi_intc_0.vds"/>
+  <File Type="RDS-PROPCONSTRS" Name="platform_design_microblaze_0_axi_intc_0_drc_synth.rpt"/>
   <File Type="RDS-UTIL" Name="platform_design_microblaze_0_axi_intc_0_utilization_synth.rpt"/>
   <File Type="RDS-UTIL-PB" Name="platform_design_microblaze_0_axi_intc_0_utilization_synth.pb"/>
   <File Type="RDS-DCP" Name="platform_design_microblaze_0_axi_intc_0.dcp"/>
@@ -52,9 +52,7 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-      <Desc>Vivado Synthesis Defaults</Desc>
-    </StratHandle>
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
     <Step Id="synth_design"/>
   </Strategy>
 </GenRun>

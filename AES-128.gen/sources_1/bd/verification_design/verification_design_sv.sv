@@ -54,15 +54,12 @@
 
 module verification_design_sv (
   (* X_INTERFACE_IGNORE = "true" *)
-  output wire interrupt_0,
-  (* X_INTERFACE_IGNORE = "true" *)
   input wire aclk_0,
   (* X_INTERFACE_IGNORE = "true" *)
   input wire aresetn_0
 );
 
   verification_design inst (
-    .interrupt_0(interrupt_0),
     .aclk_0(aclk_0),
     .aresetn_0(aresetn_0)
   );

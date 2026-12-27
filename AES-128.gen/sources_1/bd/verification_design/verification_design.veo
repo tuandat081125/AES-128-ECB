@@ -54,7 +54,6 @@
 
 // INST_TAG     ------ Begin cut for INSTANTIATION Template ------
 verification_design your_instance_name (
-  .interrupt_0(interrupt_0), // output wire interrupt_0
   .aclk_0(aclk_0), // input wire aclk_0
   .aresetn_0(aresetn_0) // input wire aresetn_0
 );

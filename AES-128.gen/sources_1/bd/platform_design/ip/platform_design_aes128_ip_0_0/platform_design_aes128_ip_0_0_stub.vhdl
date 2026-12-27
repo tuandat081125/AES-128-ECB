@@ -2,13 +2,13 @@
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
--- Date        : Thu Dec 17 23:20:49 2026
+-- Date        : Sun Dec 27 15:25:03 2026
 -- Host        : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode synth_stub {f:/Project/AES-128 -
---               IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_aes128_ip_0_0/platform_design_aes128_ip_0_0_stub.vhdl}
+-- Command     : write_vhdl -force -mode synth_stub
+--               f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_aes128_ip_0_0/platform_design_aes128_ip_0_0_stub.vhdl
 -- Design      : platform_design_aes128_ip_0_0
 -- Purpose     : Stub declaration of top-level module interface
--- Device      : xc7a100tcsg324-1
+-- Device      : xc7a35ticsg324-1L
 -- --------------------------------------------------------------------------------
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
@@ -35,8 +35,7 @@ entity platform_design_aes128_ip_0_0 is
     s00_axi_rdata : out STD_LOGIC_VECTOR ( 31 downto 0 );
     s00_axi_rresp : out STD_LOGIC_VECTOR ( 1 downto 0 );
     s00_axi_rvalid : out STD_LOGIC;
-    s00_axi_rready : in STD_LOGIC;
-    interrupt : out STD_LOGIC
+    s00_axi_rready : in STD_LOGIC
   );
 
   attribute CHECK_LICENSE_TYPE : string;
@@ -53,7 +52,7 @@ architecture stub of platform_design_aes128_ip_0_0 is
   attribute syn_black_box : boolean;
   attribute black_box_pad_pin : string;
   attribute syn_black_box of stub : architecture is true;
-  attribute black_box_pad_pin of stub : architecture is "s00_axi_aclk,s00_axi_aresetn,s00_axi_awaddr[5:0],s00_axi_awprot[2:0],s00_axi_awvalid,s00_axi_awready,s00_axi_wdata[31:0],s00_axi_wstrb[3:0],s00_axi_wvalid,s00_axi_wready,s00_axi_bresp[1:0],s00_axi_bvalid,s00_axi_bready,s00_axi_araddr[5:0],s00_axi_arprot[2:0],s00_axi_arvalid,s00_axi_arready,s00_axi_rdata[31:0],s00_axi_rresp[1:0],s00_axi_rvalid,s00_axi_rready,interrupt";
+  attribute black_box_pad_pin of stub : architecture is "s00_axi_aclk,s00_axi_aresetn,s00_axi_awaddr[5:0],s00_axi_awprot[2:0],s00_axi_awvalid,s00_axi_awready,s00_axi_wdata[31:0],s00_axi_wstrb[3:0],s00_axi_wvalid,s00_axi_wready,s00_axi_bresp[1:0],s00_axi_bvalid,s00_axi_bready,s00_axi_araddr[5:0],s00_axi_arprot[2:0],s00_axi_arvalid,s00_axi_arready,s00_axi_rdata[31:0],s00_axi_rresp[1:0],s00_axi_rvalid,s00_axi_rready";
   attribute X_INTERFACE_INFO : string;
   attribute X_INTERFACE_INFO of s00_axi_aclk : signal is "xilinx.com:signal:clock:1.0 s00_axi_aclk CLK";
   attribute X_INTERFACE_MODE : string;
@@ -84,9 +83,6 @@ architecture stub of platform_design_aes128_ip_0_0 is
   attribute X_INTERFACE_INFO of s00_axi_rresp : signal is "xilinx.com:interface:aximm:1.0 s00_axi RRESP";
   attribute X_INTERFACE_INFO of s00_axi_rvalid : signal is "xilinx.com:interface:aximm:1.0 s00_axi RVALID";
   attribute X_INTERFACE_INFO of s00_axi_rready : signal is "xilinx.com:interface:aximm:1.0 s00_axi RREADY";
-  attribute X_INTERFACE_INFO of interrupt : signal is "xilinx.com:signal:interrupt:1.0 interrupt INTERRUPT";
-  attribute X_INTERFACE_MODE of interrupt : signal is "master";
-  attribute X_INTERFACE_PARAMETER of interrupt : signal is "XIL_INTERFACENAME interrupt, SENSITIVITY LEVEL_HIGH, PortWidth 1";
   attribute X_CORE_INFO : string;
   attribute X_CORE_INFO of stub : architecture is "aes128_ip,Vivado 2025.2";
 begin

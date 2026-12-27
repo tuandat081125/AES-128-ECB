@@ -1,1 +1,1 @@
-set(DRIVER_LIST bram;common;intc;uartlite)
+set(DRIVER_LIST bram;common;intc;tmrctr;uartlite)

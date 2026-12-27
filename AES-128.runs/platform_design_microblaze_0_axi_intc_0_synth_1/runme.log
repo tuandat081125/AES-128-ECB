@@ -8,24 +8,24 @@
   **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
   **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
   **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-  **** Start of session at: Thu Dec 17 23:19:25 2026
+  **** Start of session at: Sun Dec 27 15:27:29 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source platform_design_microblaze_0_axi_intc_0.tcl -notrace
-create_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:12 . Memory (MB): peak = 569.770 ; gain = 257.105
-Command: synth_design -top platform_design_microblaze_0_axi_intc_0 -part xc7a100tcsg324-1 -incremental_mode off -mode out_of_context
+create_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:07 . Memory (MB): peak = 570.781 ; gain = 256.539
+Command: synth_design -top platform_design_microblaze_0_axi_intc_0 -part xc7a35ticsg324-1L -incremental_mode off -mode out_of_context
 Starting synth_design
-Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
-INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
-INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 11532
+INFO: [Synth 8-7075] Helper process launched with PID 5264
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1324.195 ; gain = 541.887
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1310.125 ; gain = 541.500
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-638] synthesizing module 'platform_design_microblaze_0_axi_intc_0' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/synth/platform_design_microblaze_0_axi_intc_0.vhd:89]
+INFO: [Synth 8-638] synthesizing module 'platform_design_microblaze_0_axi_intc_0' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/synth/platform_design_microblaze_0_axi_intc_0.vhd:89]
 	Parameter C_FAMILY bound to: artix7 - type: string 
 	Parameter C_INSTANCE bound to: platform_design_microblaze_0_axi_intc_0 - type: string 
 	Parameter C_S_AXI_ADDR_WIDTH bound to: 9 - type: integer 
@@ -52,64 +52,64 @@ INFO: [Synth 8-638] synthesizing module 'platform_design_microblaze_0_axi_intc_0
 	Parameter C_HAS_FAST bound to: 1 - type: integer 
 	Parameter C_EN_CASCADE_MODE bound to: 0 - type: integer 
 	Parameter C_CASCADE_MASTER bound to: 0 - type: integer 
-INFO: [Synth 8-3491] module 'axi_intc' declared at 'f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:3442' bound to instance 'U0' of component 'axi_intc' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/synth/platform_design_microblaze_0_axi_intc_0.vhd:203]
-INFO: [Synth 8-638] synthesizing module 'axi_intc' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:3543]
-INFO: [Synth 8-638] synthesizing module 'intc_core' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:786]
-INFO: [Synth 8-638] synthesizing module 'shared_ram_ivar' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:316]
-INFO: [Synth 8-256] done synthesizing module 'shared_ram_ivar' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:316]
-INFO: [Synth 8-256] done synthesizing module 'intc_core' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:786]
-INFO: [Synth 8-638] synthesizing module 'axi_lite_ipif' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2948]
-INFO: [Synth 8-638] synthesizing module 'slave_attachment' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2341]
-INFO: [Synth 8-638] synthesizing module 'address_decoder' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1775]
-INFO: [Synth 8-638] synthesizing module 'pselect_f' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized0' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized0' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized1' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized1' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized2' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized2' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized3' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized3' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized4' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized4' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized5' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized5' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized6' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized6' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized7' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized7' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized8' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized8' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized9' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized9' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized10' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized10' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized11' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized11' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized12' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized12' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized13' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized13' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized14' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized14' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized15' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized15' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized16' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized16' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized17' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized17' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized18' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized18' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized19' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized19' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'address_decoder' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1775]
-INFO: [Synth 8-226] default block is never used [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2550]
-INFO: [Synth 8-256] done synthesizing module 'slave_attachment' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2341]
-INFO: [Synth 8-256] done synthesizing module 'axi_lite_ipif' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2948]
-INFO: [Synth 8-256] done synthesizing module 'axi_intc' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:3543]
-INFO: [Synth 8-256] done synthesizing module 'platform_design_microblaze_0_axi_intc_0' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/synth/platform_design_microblaze_0_axi_intc_0.vhd:89]
-WARNING: [Synth 8-6014] Unused sequential element ACK_EN_SYNC_ON_AXI_CLK_GEN.NO_CASCADE_MASTER.second_ack_sync_d3_reg was removed.  [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:1322]
+INFO: [Synth 8-3491] module 'axi_intc' declared at 'f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:3442' bound to instance 'U0' of component 'axi_intc' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/synth/platform_design_microblaze_0_axi_intc_0.vhd:203]
+INFO: [Synth 8-638] synthesizing module 'axi_intc' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:3543]
+INFO: [Synth 8-638] synthesizing module 'intc_core' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:786]
+INFO: [Synth 8-638] synthesizing module 'shared_ram_ivar' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:316]
+INFO: [Synth 8-256] done synthesizing module 'shared_ram_ivar' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:316]
+INFO: [Synth 8-256] done synthesizing module 'intc_core' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:786]
+INFO: [Synth 8-638] synthesizing module 'axi_lite_ipif' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2948]
+INFO: [Synth 8-638] synthesizing module 'slave_attachment' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2341]
+INFO: [Synth 8-638] synthesizing module 'address_decoder' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1775]
+INFO: [Synth 8-638] synthesizing module 'pselect_f' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized0' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized0' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized1' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized1' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized2' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized2' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized3' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized3' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized4' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized4' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized5' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized5' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized6' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized6' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized7' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized7' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized8' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized8' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized9' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized9' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized10' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized10' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized11' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized11' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized12' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized12' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized13' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized13' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized14' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized14' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized15' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized15' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized16' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized16' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized17' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized17' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized18' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized18' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized19' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized19' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'address_decoder' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1775]
+INFO: [Synth 8-226] default block is never used [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2550]
+INFO: [Synth 8-256] done synthesizing module 'slave_attachment' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2341]
+INFO: [Synth 8-256] done synthesizing module 'axi_lite_ipif' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2948]
+INFO: [Synth 8-256] done synthesizing module 'axi_intc' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:3543]
+INFO: [Synth 8-256] done synthesizing module 'platform_design_microblaze_0_axi_intc_0' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/synth/platform_design_microblaze_0_axi_intc_0.vhd:89]
+WARNING: [Synth 8-6014] Unused sequential element ACK_EN_SYNC_ON_AXI_CLK_GEN.NO_CASCADE_MASTER.second_ack_sync_d3_reg was removed.  [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/f258/hdl/axi_intc_v4_1_vh_rfs.vhd:1322]
 INFO: [Synth 8-7129] Port A[1] in module pselect_f__parameterized17 is either unconnected or has no load
 INFO: [Synth 8-7129] Port A[2] in module pselect_f__parameterized17 is either unconnected or has no load
 INFO: [Synth 8-7129] Port A[3] in module pselect_f__parameterized17 is either unconnected or has no load
@@ -190,53 +190,53 @@ INFO: [Synth 8-7129] Port Interrupt_address_in[1] in module intc_core is either 
 INFO: [Synth 8-7129] Port Interrupt_address_in[0] in module intc_core is either unconnected or has no load
 INFO: [Synth 8-7129] Port irq_in in module axi_intc is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:12 ; elapsed = 00:00:16 . Memory (MB): peak = 1457.289 ; gain = 674.980
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1442.824 ; gain = 674.199
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:16 . Memory (MB): peak = 1457.289 ; gain = 674.980
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1442.824 ; gain = 674.199
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:16 . Memory (MB): peak = 1457.289 ; gain = 674.980
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1442.824 ; gain = 674.199
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 1457.289 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 1442.824 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0_ooc.xdc] for cell 'U0'
-Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0_ooc.xdc] for cell 'U0'
-Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0.xdc] for cell 'U0'
-Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0.xdc] for cell 'U0'
-Parsing XDC File [F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_intc_0_synth_1/dont_touch.xdc]
-Finished Parsing XDC File [F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_intc_0_synth_1/dont_touch.xdc]
-Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0_clocks.xdc] for cell 'U0'
-Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0_clocks.xdc] for cell 'U0'
+Parsing XDC File [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0_ooc.xdc] for cell 'U0'
+Finished Parsing XDC File [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0_ooc.xdc] for cell 'U0'
+Parsing XDC File [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0.xdc] for cell 'U0'
+Finished Parsing XDC File [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0.xdc] for cell 'U0'
+Parsing XDC File [F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_intc_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_intc_0_synth_1/dont_touch.xdc]
+Parsing XDC File [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0_clocks.xdc] for cell 'U0'
+Finished Parsing XDC File [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_intc_0/platform_design_microblaze_0_axi_intc_0_clocks.xdc] for cell 'U0'
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1529.152 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1510.504 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.058 . Memory (MB): peak = 1529.152 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 1510.504 ; gain = 0.000
 INFO: [Designutils 20-5008] Incremental synthesis strategy off
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:23 ; elapsed = 00:00:28 . Memory (MB): peak = 1529.152 ; gain = 746.844
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1510.504 ; gain = 741.879
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
-Loading part: xc7a100tcsg324-1
+Loading part: xc7a35ticsg324-1L
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:23 ; elapsed = 00:00:28 . Memory (MB): peak = 1529.152 ; gain = 746.844
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1510.504 ; gain = 741.879
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:28 . Memory (MB): peak = 1529.152 ; gain = 746.844
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1510.504 ; gain = 741.879
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'IRQ_LEVEL_GEN.IRQ_LEVEL_FAST_ON_AXI_CLK_GEN.current_state_reg' in module 'intc_core'
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'slave_attachment'
@@ -258,7 +258,7 @@ INFO: [Synth 8-3354] encoded FSM with state register 'IRQ_LEVEL_GEN.IRQ_LEVEL_FA
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'slave_attachment'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:23 ; elapsed = 00:00:28 . Memory (MB): peak = 1529.152 ; gain = 746.844
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1510.504 ; gain = 741.879
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -290,8 +290,8 @@ Finished RTL Component Statistics
 Start Part Resource Summary
 ---------------------------------------------------------------------------------
 Part Resources:
-DSPs: 240 (col length:80)
-BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
 ---------------------------------------------------------------------------------
 Finished Part Resource Summary
 ---------------------------------------------------------------------------------
@@ -321,7 +321,7 @@ INFO: [Synth 8-7129] Port interrupt_address_in[15] in module axi_intc is either 
 INFO: [Synth 8-7129] Port interrupt_address_in[14] in module axi_intc is either unconnected or has no load
 INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:26 ; elapsed = 00:00:31 . Memory (MB): peak = 1529.152 ; gain = 746.844
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1510.504 ; gain = 741.879
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP, Shift Register and Retiming Reporting
@@ -342,13 +342,13 @@ Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:36 ; elapsed = 00:00:42 . Memory (MB): peak = 1642.621 ; gain = 860.312
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1622.301 ; gain = 853.676
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:36 ; elapsed = 00:00:43 . Memory (MB): peak = 1677.715 ; gain = 895.406
+Finished Timing Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1657.195 ; gain = 888.570
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP, Shift Register and Retiming Reporting
@@ -368,7 +368,7 @@ Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:37 ; elapsed = 00:00:43 . Memory (MB): peak = 1678.270 ; gain = 895.961
+Finished Technology Mapping : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1657.730 ; gain = 889.105
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -386,37 +386,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:43 ; elapsed = 00:00:50 . Memory (MB): peak = 1904.379 ; gain = 1122.070
+Finished IO Insertion : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1884.449 ; gain = 1115.824
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:43 ; elapsed = 00:00:50 . Memory (MB): peak = 1904.379 ; gain = 1122.070
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1884.449 ; gain = 1115.824
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:43 ; elapsed = 00:00:50 . Memory (MB): peak = 1904.379 ; gain = 1122.070
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1884.449 ; gain = 1115.824
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:43 ; elapsed = 00:00:50 . Memory (MB): peak = 1904.379 ; gain = 1122.070
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1884.449 ; gain = 1115.824
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:43 ; elapsed = 00:00:50 . Memory (MB): peak = 1904.379 ; gain = 1122.070
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1884.449 ; gain = 1115.824
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:43 ; elapsed = 00:00:50 . Memory (MB): peak = 1904.379 ; gain = 1122.070
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1884.449 ; gain = 1115.824
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -443,18 +443,18 @@ Report Cell Usage:
 |9     |FDSE     |     2|
 +------+---------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:43 ; elapsed = 00:00:50 . Memory (MB): peak = 1904.379 ; gain = 1122.070
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1884.449 ; gain = 1115.824
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:27 ; elapsed = 00:00:46 . Memory (MB): peak = 1904.379 ; gain = 1050.207
-Synthesis Optimization Complete : Time (s): cpu = 00:00:43 ; elapsed = 00:00:50 . Memory (MB): peak = 1904.379 ; gain = 1122.070
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:26 . Memory (MB): peak = 1884.449 ; gain = 1048.145
+Synthesis Optimization Complete : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1884.449 ; gain = 1115.824
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1907.734 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1893.641 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 32 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1909.398 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1897.309 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 32 instances were transformed.
   RAM16X1D => RAM32X1D (RAMD32(x2)): 32 instances
@@ -463,12 +463,12 @@ Synth Design complete | Checksum: 13e18c6e
 INFO: [Common 17-83] Releasing license: Synthesis
 178 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:48 ; elapsed = 00:00:58 . Memory (MB): peak = 1909.398 ; gain = 1326.977
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1909.398 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_intc_0_synth_1/platform_design_microblaze_0_axi_intc_0.dcp' has been generated.
-INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP platform_design_microblaze_0_axi_intc_0, cache-ID = a1498312aa6b0dea
+synth_design: Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1897.309 ; gain = 1314.621
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1897.309 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_intc_0_synth_1/platform_design_microblaze_0_axi_intc_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP platform_design_microblaze_0_axi_intc_0, cache-ID = 3276e4cf075df930
 INFO: [Coretcl 2-1174] Renamed 6 cell refs.
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1909.398 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_intc_0_synth_1/platform_design_microblaze_0_axi_intc_0.dcp' has been generated.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1897.309 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_intc_0_synth_1/platform_design_microblaze_0_axi_intc_0.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file platform_design_microblaze_0_axi_intc_0_utilization_synth.rpt -pb platform_design_microblaze_0_axi_intc_0_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Thu Dec 17 23:20:41 2026...
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 27 15:28:11 2026...

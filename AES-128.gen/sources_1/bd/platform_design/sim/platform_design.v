@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-//Date        : Thu Dec 17 23:15:09 2026
+//Date        : Sun Dec 27 15:27:18 2026
 //Host        : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
 //Command     : generate_target platform_design.bd
 //Design      : platform_design
@@ -223,7 +223,7 @@ module microblaze_0_local_memory_imp_1OHYUXV
         .web({microblaze_0_ilmb_cntlr_WE[0],microblaze_0_ilmb_cntlr_WE[1],microblaze_0_ilmb_cntlr_WE[2],microblaze_0_ilmb_cntlr_WE[3]}));
 endmodule
 
-(* CORE_GENERATION_INFO = "platform_design,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=platform_design,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=15,numReposBlks=14,numNonXlnxBlks=0,numHierBlks=1,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=1,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=1,da_board_cnt=4,da_mb_cnt=2,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "platform_design.hwdef" *) 
+(* CORE_GENERATION_INFO = "platform_design,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=platform_design,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=16,numReposBlks=15,numNonXlnxBlks=0,numHierBlks=1,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=1,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=2,da_board_cnt=4,da_mb_cnt=2,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "platform_design.hwdef" *) 
 module platform_design
    (reset,
     sys_clock,
@@ -294,6 +294,23 @@ module platform_design
   wire microblaze_0_axi_periph_M02_AXI_WREADY;
   wire [3:0]microblaze_0_axi_periph_M02_AXI_WSTRB;
   wire microblaze_0_axi_periph_M02_AXI_WVALID;
+  wire [4:0]microblaze_0_axi_periph_M03_AXI_ARADDR;
+  wire microblaze_0_axi_periph_M03_AXI_ARREADY;
+  wire microblaze_0_axi_periph_M03_AXI_ARVALID;
+  wire [4:0]microblaze_0_axi_periph_M03_AXI_AWADDR;
+  wire microblaze_0_axi_periph_M03_AXI_AWREADY;
+  wire microblaze_0_axi_periph_M03_AXI_AWVALID;
+  wire microblaze_0_axi_periph_M03_AXI_BREADY;
+  wire [1:0]microblaze_0_axi_periph_M03_AXI_BRESP;
+  wire microblaze_0_axi_periph_M03_AXI_BVALID;
+  wire [31:0]microblaze_0_axi_periph_M03_AXI_RDATA;
+  wire microblaze_0_axi_periph_M03_AXI_RREADY;
+  wire [1:0]microblaze_0_axi_periph_M03_AXI_RRESP;
+  wire microblaze_0_axi_periph_M03_AXI_RVALID;
+  wire [31:0]microblaze_0_axi_periph_M03_AXI_WDATA;
+  wire microblaze_0_axi_periph_M03_AXI_WREADY;
+  wire [3:0]microblaze_0_axi_periph_M03_AXI_WSTRB;
+  wire microblaze_0_axi_periph_M03_AXI_WVALID;
   wire microblaze_0_debug_CAPTURE;
   wire microblaze_0_debug_CLK;
   wire microblaze_0_debug_DISABLE;
@@ -352,8 +369,7 @@ module platform_design
   wire usb_uart_txd;
 
   platform_design_aes128_ip_0_0 aes128_ip_0
-       (.interrupt(aes128_ip_0_interrupt),
-        .s00_axi_aclk(microblaze_0_Clk),
+       (.s00_axi_aclk(microblaze_0_Clk),
         .s00_axi_araddr(microblaze_0_axi_periph_M02_AXI_ARADDR),
         .s00_axi_aresetn(rst_clk_wiz_0_100M_peripheral_aresetn),
         .s00_axi_arprot(microblaze_0_axi_periph_M02_AXI_ARPROT),
@@ -374,6 +390,30 @@ module platform_design
         .s00_axi_wready(microblaze_0_axi_periph_M02_AXI_WREADY),
         .s00_axi_wstrb(microblaze_0_axi_periph_M02_AXI_WSTRB),
         .s00_axi_wvalid(microblaze_0_axi_periph_M02_AXI_WVALID));
+  platform_design_axi_timer_0_0 axi_timer_0
+       (.capturetrig0(1'b0),
+        .capturetrig1(1'b0),
+        .freeze(1'b0),
+        .interrupt(aes128_ip_0_interrupt),
+        .s_axi_aclk(microblaze_0_Clk),
+        .s_axi_araddr(microblaze_0_axi_periph_M03_AXI_ARADDR),
+        .s_axi_aresetn(rst_clk_wiz_0_100M_peripheral_aresetn),
+        .s_axi_arready(microblaze_0_axi_periph_M03_AXI_ARREADY),
+        .s_axi_arvalid(microblaze_0_axi_periph_M03_AXI_ARVALID),
+        .s_axi_awaddr(microblaze_0_axi_periph_M03_AXI_AWADDR),
+        .s_axi_awready(microblaze_0_axi_periph_M03_AXI_AWREADY),
+        .s_axi_awvalid(microblaze_0_axi_periph_M03_AXI_AWVALID),
+        .s_axi_bready(microblaze_0_axi_periph_M03_AXI_BREADY),
+        .s_axi_bresp(microblaze_0_axi_periph_M03_AXI_BRESP),
+        .s_axi_bvalid(microblaze_0_axi_periph_M03_AXI_BVALID),
+        .s_axi_rdata(microblaze_0_axi_periph_M03_AXI_RDATA),
+        .s_axi_rready(microblaze_0_axi_periph_M03_AXI_RREADY),
+        .s_axi_rresp(microblaze_0_axi_periph_M03_AXI_RRESP),
+        .s_axi_rvalid(microblaze_0_axi_periph_M03_AXI_RVALID),
+        .s_axi_wdata(microblaze_0_axi_periph_M03_AXI_WDATA),
+        .s_axi_wready(microblaze_0_axi_periph_M03_AXI_WREADY),
+        .s_axi_wstrb(microblaze_0_axi_periph_M03_AXI_WSTRB),
+        .s_axi_wvalid(microblaze_0_axi_periph_M03_AXI_WVALID));
   platform_design_axi_uartlite_0_0 axi_uartlite_0
        (.interrupt(axi_uartlite_0_interrupt),
         .rx(usb_uart_rxd),
@@ -548,6 +588,23 @@ module platform_design
         .M02_AXI_wready(microblaze_0_axi_periph_M02_AXI_WREADY),
         .M02_AXI_wstrb(microblaze_0_axi_periph_M02_AXI_WSTRB),
         .M02_AXI_wvalid(microblaze_0_axi_periph_M02_AXI_WVALID),
+        .M03_AXI_araddr(microblaze_0_axi_periph_M03_AXI_ARADDR),
+        .M03_AXI_arready(microblaze_0_axi_periph_M03_AXI_ARREADY),
+        .M03_AXI_arvalid(microblaze_0_axi_periph_M03_AXI_ARVALID),
+        .M03_AXI_awaddr(microblaze_0_axi_periph_M03_AXI_AWADDR),
+        .M03_AXI_awready(microblaze_0_axi_periph_M03_AXI_AWREADY),
+        .M03_AXI_awvalid(microblaze_0_axi_periph_M03_AXI_AWVALID),
+        .M03_AXI_bready(microblaze_0_axi_periph_M03_AXI_BREADY),
+        .M03_AXI_bresp(microblaze_0_axi_periph_M03_AXI_BRESP),
+        .M03_AXI_bvalid(microblaze_0_axi_periph_M03_AXI_BVALID),
+        .M03_AXI_rdata(microblaze_0_axi_periph_M03_AXI_RDATA),
+        .M03_AXI_rready(microblaze_0_axi_periph_M03_AXI_RREADY),
+        .M03_AXI_rresp(microblaze_0_axi_periph_M03_AXI_RRESP),
+        .M03_AXI_rvalid(microblaze_0_axi_periph_M03_AXI_RVALID),
+        .M03_AXI_wdata(microblaze_0_axi_periph_M03_AXI_WDATA),
+        .M03_AXI_wready(microblaze_0_axi_periph_M03_AXI_WREADY),
+        .M03_AXI_wstrb(microblaze_0_axi_periph_M03_AXI_WSTRB),
+        .M03_AXI_wvalid(microblaze_0_axi_periph_M03_AXI_WVALID),
         .S00_AXI_araddr(microblaze_0_axi_dp_ARADDR),
         .S00_AXI_arprot(microblaze_0_axi_dp_ARPROT),
         .S00_AXI_arready(microblaze_0_axi_dp_ARREADY),

@@ -3,8 +3,8 @@
   "type": "PLATFORM",
   "configuration": {
     "description": "",
-    "xsa": "F:/Project/AES-128-IP/platform_design_wrapper.xsa",
-    "xsaPathInPlatform": "platform/hw/platform_design_wrapper.xsa",
+    "xsa": "F:/Project/AES-128-IP/platform.xsa",
+    "xsaPathInPlatform": "platform/hw/platform.xsa",
     "emulationXsa": "",
     "emulationXsaPathInPlatform": "",
     "isCustomFSBL": false,

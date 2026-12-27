@@ -151,6 +151,10 @@ lib_folder: lib
 libsrc_folder: libsrc
 drv_info:
   aes128_ip_0: None
+  axi_timer_0:
+    driver: tmrctr
+    ip_name: axi_timer
+    path: F:\Program\Vivado\2025.2\Vitis\data\embeddedsw\XilinxProcessorIPLib\drivers\tmrctr_v4_14
   axi_uartlite_0:
     driver: uartlite
     ip_name: axi_uartlite
@@ -183,10 +187,11 @@ lib_config:
       name: XILTIMER_sleep_timer
       permission: read_write
       type: string
-      value: Default
-      default: Default
+      value: Default;
+      default: Default;
       options:
       - Default
+      - axi_timer_0
       description: This parameter is used to select specific timer for sleep functionality
     XILTIMER_tick_timer:
       name: XILTIMER_tick_timer
@@ -196,4 +201,5 @@ lib_config:
       default: None
       options:
       - None
+      - axi_timer_0
       description: This parameter is used to select specific timer for tick functionality

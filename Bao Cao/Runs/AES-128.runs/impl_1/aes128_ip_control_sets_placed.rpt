@@ -1,0 +1,105 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sun Dec 27 15:11:24 2026
+| Host         : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file aes128_ip_control_sets_placed.rpt
+| Design       : aes128_ip
+| Device       : xc7a100t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    27 |
+|    Minimum number of control sets                        |    27 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |     9 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    27 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     2 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     1 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     1 |
+| >= 16              |    23 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               8 |            6 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |              32 |           24 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |            1871 |         1057 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-------------------------+------------------------------------------------------------------+-------------------------------------------------------------+------------------+----------------+--------------+
+|       Clock Signal      |                           Enable Signal                          |                       Set/Reset Signal                      | Slice Load Count | Bel Load Count | Bels / Slice |
++-------------------------+------------------------------------------------------------------+-------------------------------------------------------------+------------------+----------------+--------------+
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/FSM_onehot_state_ke[3]_i_1_n_0 | aes128_axi_slave_inst/aes128_inst/SR[0]                     |                1 |              4 |         4.00 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/FSM_onehot_state[4]_i_1_n_0    | aes128_axi_slave_inst/aes128_inst/SR[0]                     |                2 |              5 |         2.50 |
+|  s00_axi_aclk_IBUF_BUFG |                                                                  |                                                             |                6 |              8 |         1.33 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/incr_w_count                   | aes128_axi_slave_inst/aes128_inst/w_count[5]_i_1_n_0        |                5 |             15 |         3.00 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/incr_round_count               | aes128_axi_slave_inst/aes128_inst/round_count[4]_i_1_n_0    |                8 |             23 |         2.88 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/running_reg_0[0]               | aes128_axi_slave_inst/aes128_inst/SR[0]                     |               19 |             32 |         1.68 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/running_reg_0[2]               | aes128_axi_slave_inst/aes128_inst/SR[0]                     |               18 |             32 |         1.78 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/running_reg_0[1]               | aes128_axi_slave_inst/aes128_inst/SR[0]                     |               19 |             32 |         1.68 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/running_reg_0[3]               | aes128_axi_slave_inst/aes128_inst/SR[0]                     |               13 |             32 |         2.46 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/s_axi_arready                              | aes128_axi_slave_inst/aes128_inst/SR[0]                     |               25 |             32 |         1.28 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/ld_ktemp                       |                                                             |               24 |             32 |         1.33 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/E[2]                           | aes128_axi_slave_inst/aes128_inst/SR[0]                     |                8 |             32 |         4.00 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/E[3]                           | aes128_axi_slave_inst/aes128_inst/SR[0]                     |               15 |             32 |         2.13 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/E[0]                           | aes128_axi_slave_inst/aes128_inst/SR[0]                     |               17 |             32 |         1.88 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/E[1]                           | aes128_axi_slave_inst/aes128_inst/SR[0]                     |               21 |             32 |         1.52 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/state_reg[0]_i_1_n_0           | aes128_axi_slave_inst/aes128_inst/SR[0]                     |               84 |            128 |         1.52 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/key_expanded[0]_i_1_n_0        | aes128_axi_slave_inst/aes128_inst/SR[0]                     |               81 |            128 |         1.58 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/key_expanded[1024]_i_1_n_0     | aes128_axi_slave_inst/aes128_inst/key_expanded[128]_i_1_n_0 |               79 |            128 |         1.62 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/key_expanded[1152]_i_1_n_0     | aes128_axi_slave_inst/aes128_inst/key_expanded[128]_i_1_n_0 |               61 |            128 |         2.10 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/key_expanded[128]_i_2_n_0      | aes128_axi_slave_inst/aes128_inst/key_expanded[128]_i_1_n_0 |               91 |            128 |         1.41 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/key_expanded[1280]_i_1_n_0     | aes128_axi_slave_inst/aes128_inst/key_expanded[128]_i_1_n_0 |               82 |            128 |         1.56 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/key_expanded[256]_i_1_n_0      | aes128_axi_slave_inst/aes128_inst/key_expanded[128]_i_1_n_0 |               76 |            128 |         1.68 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/key_expanded[384]_i_1_n_0      | aes128_axi_slave_inst/aes128_inst/key_expanded[128]_i_1_n_0 |               67 |            128 |         1.91 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/key_expanded[512]_i_1_n_0      | aes128_axi_slave_inst/aes128_inst/key_expanded[128]_i_1_n_0 |               76 |            128 |         1.68 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/key_expanded[640]_i_1_n_0      | aes128_axi_slave_inst/aes128_inst/key_expanded[128]_i_1_n_0 |               56 |            128 |         2.29 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/key_expanded[768]_i_1_n_0      | aes128_axi_slave_inst/aes128_inst/key_expanded[128]_i_1_n_0 |               66 |            128 |         1.94 |
+|  s00_axi_aclk_IBUF_BUFG | aes128_axi_slave_inst/aes128_inst/key_expanded[896]_i_1_n_0      | aes128_axi_slave_inst/aes128_inst/key_expanded[128]_i_1_n_0 |               67 |            128 |         1.91 |
++-------------------------+------------------------------------------------------------------+-------------------------------------------------------------+------------------+----------------+--------------+
+
+

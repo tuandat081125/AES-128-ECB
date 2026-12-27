@@ -1,1 +1,1 @@
-create_clock -period 10.000 -name clk [get_ports clk]
+create_clock -period 10.000 -name clk [get_ports s00_axi_aclk]

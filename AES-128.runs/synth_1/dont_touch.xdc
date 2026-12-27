@@ -45,4 +45,7 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==platform_de
 # IP: bd/platform_design/ip/platform_design_aes128_ip_0_0/platform_design_aes128_ip_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==platform_design_aes128_ip_0_0 || ORIG_REF_NAME==platform_design_aes128_ip_0_0} -quiet] -quiet
 
-# XDC: f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/platform_design_ooc.xdc
+# IP: bd/platform_design/ip/platform_design_axi_timer_0_0/platform_design_axi_timer_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==platform_design_axi_timer_0_0 || ORIG_REF_NAME==platform_design_axi_timer_0_0} -quiet] -quiet
+
+# XDC: f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/platform_design_ooc.xdc

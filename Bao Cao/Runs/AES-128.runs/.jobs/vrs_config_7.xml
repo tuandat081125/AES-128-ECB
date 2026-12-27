@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="platform_design_ilmb_bram_if_cntlr_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_ilmb_bram_if_cntlr_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="platform_design_microblaze_0_axi_periph_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="platform_design_microblaze_0_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="platform_design_clk_wiz_0_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_clk_wiz_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="platform_design_axi_uartlite_0_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="platform_design_dlmb_v10_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_dlmb_v10_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="platform_design_ilmb_v10_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_ilmb_v10_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado" IsOrderedIPRun="true">
+		<Parent Id="platform_design_dlmb_v10_0_synth_1"/>
+	</Run>
+	<Run Id="platform_design_dlmb_bram_if_cntlr_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_dlmb_bram_if_cntlr_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="platform_design_lmb_bram_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_lmb_bram_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="platform_design_rst_clk_wiz_0_100M_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_rst_clk_wiz_0_100M_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="platform_design_aes128_ip_0_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_aes128_ip_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="platform_design_mdm_1_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_mdm_1_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="platform_design_microblaze_0_axi_intc_0_synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_intc_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="synth_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="platform_design_ilmb_bram_if_cntlr_0_synth_1"/>
+		<Parent Id="platform_design_microblaze_0_axi_periph_0_synth_1"/>
+		<Parent Id="platform_design_microblaze_0_0_synth_1"/>
+		<Parent Id="platform_design_clk_wiz_0_0_synth_1"/>
+		<Parent Id="platform_design_axi_uartlite_0_0_synth_1"/>
+		<Parent Id="platform_design_dlmb_v10_0_synth_1"/>
+		<Parent Id="platform_design_ilmb_v10_0_synth_1"/>
+		<Parent Id="platform_design_dlmb_bram_if_cntlr_0_synth_1"/>
+		<Parent Id="platform_design_lmb_bram_0_synth_1"/>
+		<Parent Id="platform_design_rst_clk_wiz_0_100M_0_synth_1"/>
+		<Parent Id="platform_design_aes128_ip_0_0_synth_1"/>
+		<Parent Id="platform_design_mdm_1_0_synth_1"/>
+		<Parent Id="platform_design_microblaze_0_axi_intc_0_synth_1"/>
+	</Run>
+	<Run Id="impl_1" LaunchDir="F:/Project/AES-128 - IP/AES-128.runs/impl_1" FlowId="Vivado_Implementation" FromStepId="init_design" ToStepId="write_bitstream">
+		<Parent Id="synth_1"/>
+		<Parent Id="platform_design_ilmb_bram_if_cntlr_0_synth_1"/>
+		<Parent Id="platform_design_microblaze_0_axi_periph_0_synth_1"/>
+		<Parent Id="platform_design_microblaze_0_0_synth_1"/>
+		<Parent Id="platform_design_clk_wiz_0_0_synth_1"/>
+		<Parent Id="platform_design_axi_uartlite_0_0_synth_1"/>
+		<Parent Id="platform_design_dlmb_v10_0_synth_1"/>
+		<Parent Id="platform_design_ilmb_v10_0_synth_1"/>
+		<Parent Id="platform_design_dlmb_bram_if_cntlr_0_synth_1"/>
+		<Parent Id="platform_design_lmb_bram_0_synth_1"/>
+		<Parent Id="platform_design_rst_clk_wiz_0_100M_0_synth_1"/>
+		<Parent Id="platform_design_aes128_ip_0_0_synth_1"/>
+		<Parent Id="platform_design_mdm_1_0_synth_1"/>
+		<Parent Id="platform_design_microblaze_0_axi_intc_0_synth_1"/>
+	</Run>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+		<Parameter Name="general.shortenLongPath" Val="true" Type="bool"/>
+		<Parameter Name="general.usePosixSpawnForFork" Val="true" Type="bool"/>
+	</Parameters>
+	<ProductInfo Name="vivado"/>
+</Runs>
+

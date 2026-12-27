@@ -2,14 +2,14 @@
 // Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-// Date        : Thu Dec 17 23:20:31 2026
+// Date        : Sun Dec 27 15:24:05 2026
 // Host        : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
-// Command     : write_verilog -force -mode funcsim {f:/Project/AES-128 -
-//               IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_mdm_1_0/platform_design_mdm_1_0_sim_netlist.v}
+// Command     : write_verilog -force -mode funcsim
+//               f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_mdm_1_0/platform_design_mdm_1_0_sim_netlist.v
 // Design      : platform_design_mdm_1_0
 // Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
 //               or synthesized. This netlist cannot be used for SDF annotated simulation.
-// Device      : xc7a100tcsg324-1
+// Device      : xc7a35ticsg324-1L
 // --------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
@@ -938,7 +938,7 @@ module platform_design_mdm_1_0
   (* C_DBG_MEM_ACCESS = "0" *) 
   (* C_DBG_REG_ACCESS = "0" *) 
   (* C_DEBUG_INTERFACE = "0" *) 
-  (* C_DEVICE = "xc7a100t" *) 
+  (* C_DEVICE = "xc7a35ti" *) 
   (* C_EXT_TRIG_RESET_VALUE = "20'b11110001001000110100" *) 
   (* C_FAMILY = "artix7" *) 
   (* C_INTERCONNECT = "2" *) 
@@ -4733,7 +4733,7 @@ endmodule
 
 (* C_ADDR_SIZE = "32" *) (* C_AVOID_PRIMITIVES = "0" *) (* C_BSCANID = "76547328" *) 
 (* C_DATA_SIZE = "32" *) (* C_DBG_MEM_ACCESS = "0" *) (* C_DBG_REG_ACCESS = "0" *) 
-(* C_DEBUG_INTERFACE = "0" *) (* C_DEVICE = "xc7a100t" *) (* C_EXT_TRIG_RESET_VALUE = "20'b11110001001000110100" *) 
+(* C_DEBUG_INTERFACE = "0" *) (* C_DEVICE = "xc7a35ti" *) (* C_EXT_TRIG_RESET_VALUE = "20'b11110001001000110100" *) 
 (* C_FAMILY = "artix7" *) (* C_INTERCONNECT = "2" *) (* C_JTAG_CHAIN = "2" *) 
 (* C_LMB_PROTOCOL = "0" *) (* C_MB_DBG_PORTS = "1" *) (* C_M_AXIS_DATA_WIDTH = "32" *) 
 (* C_M_AXIS_ID_WIDTH = "7" *) (* C_M_AXI_ADDR_WIDTH = "32" *) (* C_M_AXI_DATA_WIDTH = "32" *) 

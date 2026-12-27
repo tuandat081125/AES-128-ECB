@@ -1,0 +1,16 @@
+2026-12-27 15:37:47 [info] : [Platform Server] Creating platform platform  output stream finished - platform. 
+2026-12-27 15:39:29 [info] : [Platform Server] Creating platform platform  output stream finished - platform. 
+2026-12-27 15:42:17 [info] : [Platform Server] Updating platform XSA for platform platform output stream finished - platform. 
+2026-12-27 15:42:24 [info] : [Platform Server] Generate platform output stream finished - platform. 
+2026-12-27 15:47:05 [info] : [Platform Server] Generate platform output stream finished - platform. 
+2026-12-27 15:47:10 [info] : [Build Server] Build output stream finished - app::. 
+2026-12-27 15:47:44 [info] : [Platform Server] Generate platform output stream finished - platform. 
+2026-12-27 15:47:47 [info] : [Build Server] Build output stream finished - app::. 
+2026-12-27 15:49:02 [info] : [Platform Server] Generate platform output stream finished - platform. 
+2026-12-27 15:49:03 [info] : [Build Server] Build output stream finished - app::. 
+2026-12-27 15:49:07 [info] : [Platform Server] Generate platform output stream finished - platform. 
+2026-12-27 15:49:09 [info] : [Build Server] Build output stream finished - app::. 
+2026-12-27 15:49:59 [info] : [Debug Manager] Successfully verified the target connection used  Local 
+2026-12-27 15:49:59 [info] : [Debug Manager] Starting launch in 'run' mode using configuration: {"type":"tcf-debug","request":"launch","name":"app_app_hw_1","debugType":"baremetal-fpga","attachToRunningTargetOptions":{"targetSetupMode":"standalone","executeScript":true,"scriptPath":""},"autoAttachProcessChildren":false,"target":{"targetConnectionId":"Local","peersIniPath":"../../_ide/.peers.ini","context":"fpga"},"pathMap":[],"targetSetup":{"resetSystem":true,"programDevice":true,"partialBitstream":false,"skipRevisionCheck":false,"device":{"plDevice":"Auto Detect","psDevice":"Auto Detect"},"bitstreamFile":"${workspaceFolder}\\app\\_ide\\bitstream\\platform.bit","downloadElf":[{"core":"microblaze_0","resetProcessor":true,"elfFile":"${workspaceFolder}\\app\\build\\app.elf","stopAtEntry":false,"isSelfRelocatingApp":false,"relativeAddress":""}]},"internalConsoleOptions":"openOnSessionStart","__configUri":"file:///f%3A/Project/AES-128-IP/Vitis/app/_ide/launch.json"} 
+2026-12-27 15:49:59 [info] : [Debug Manager] Disabling breakpoints in the tool to enable run mode for 'app_app_hw_1 [app]'. 
+2026-12-27 15:50:00 [info] : [Debug Manager] Launch session has started on the configuration 'app_app_hw_1 [app]' 

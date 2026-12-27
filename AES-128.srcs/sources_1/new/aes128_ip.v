@@ -28,10 +28,7 @@ module aes128_ip #
     output wire [C_S00_AXI_DATA_WIDTH-1 : 0]   s00_axi_rdata,
     output wire [1 : 0]                        s00_axi_rresp,
     output wire                                s00_axi_rvalid,
-    input  wire                                s00_axi_rready,
-    
-    // Output
-    output wire interrupt
+    input  wire                                s00_axi_rready
 );
 
     // Instantiation of AES-128 AXI slave
@@ -63,8 +60,7 @@ module aes128_ip #
         .s_axi_rdata   (s00_axi_rdata),
         .s_axi_rresp   (s00_axi_rresp),
         .s_axi_rvalid  (s00_axi_rvalid),
-        .s_axi_rready  (s00_axi_rready),
-        .interrupt     (interrupt)
+        .s_axi_rready  (s00_axi_rready)
     );
 
 endmodule

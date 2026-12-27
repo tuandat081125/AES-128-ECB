@@ -1,40 +1,60 @@
 #include "aes128.h"
+#include "xil_io.h"
 
+#define AES128_TIMEOUT  100000
 
-u32 AES_ReadCTRL(UINTPTR base)
+/* Ghi 16 byte vao 4 thanh ghi, byte 0 nam o bit [127:120] */
+static void write128(u32 offset, const u8 data[16])
 {
-    return Xil_In32(base + AES_CTRL);
+    int i;
+    for (i = 0; i < 4; i++) {
+        u32 word = ((u32)data[4 * i]     << 24) |
+                   ((u32)data[4 * i + 1] << 16) |
+                   ((u32)data[4 * i + 2] <<  8) |
+                   ((u32)data[4 * i + 3]);
+        Xil_Out32(AES128_BASEADDR + offset + 4 * i, word);
+    }
 }
 
-void AES_SetCTRL(UINTPTR base, u32 mask)
+static void read128(u32 offset, u8 data[16])
 {
-    Xil_Out32(base + AES_CTRL, Xil_In32(base + AES_CTRL) | mask);
+    int i;
+    for (i = 0; i < 4; i++) {
+        u32 word = Xil_In32(AES128_BASEADDR + offset + 4 * i);
+        data[4 * i]     = (u8)(word >> 24);
+        data[4 * i + 1] = (u8)(word >> 16);
+        data[4 * i + 2] = (u8)(word >> 8);
+        data[4 * i + 3] = (u8)word;
+    }
 }
 
-void AES_WriteCTRL(UINTPTR base, u32 ctrl)
+static int run(const u8 in[16], u8 out[16], u32 ctrl)
 {
-    Xil_Out32(base + AES_CTRL, ctrl);
+    int t;
+
+    write128(AES128_DATA_IN, in);
+    Xil_Out32(AES128_BASEADDR + AES128_CTRL, ctrl);
+
+    for (t = 0; t < AES128_TIMEOUT; t++) {
+        if (Xil_In32(AES128_BASEADDR + AES128_STATUS) & AES128_STATUS_DONE) {
+            read128(AES128_DATA_OUT, out);
+            return 0;
+        }
+    }
+    return -1;
 }
 
-void AES_LoadKey(UINTPTR base, const u32 key[4])
+void aes128_set_key(const u8 key[16])
 {
-    for (int i = 0; i < 4; i++)
-        Xil_Out32(base + AES_KEY + 4*i, key[i]);
+    write128(AES128_KEY, key);
 }
 
-void AES_LoadDIN(UINTPTR base, const u32 din[4])
+int aes128_encrypt(const u8 in[16], u8 out[16])
 {
-    for (int i = 0; i < 4; i++)
-        Xil_Out32(base + AES_DIN + 4*i, din[i]);
+    return run(in, out, AES128_CTRL_START);
 }
 
-void AES_ReadDOUT(UINTPTR base, u32 dout[4])
+int aes128_decrypt(const u8 in[16], u8 out[16])
 {
-    for (int i = 0; i < 4; i++)
-        dout[i] = Xil_In32(base + AES_DOUT + 4*i);
-}
-
-u32 AES_ReadSTATUS(UINTPTR base)
-{
-    return Xil_In32(base + AES_STATUS);
+    return run(in, out, AES128_CTRL_START | AES128_CTRL_INV);
 }

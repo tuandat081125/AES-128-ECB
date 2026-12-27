@@ -3,12 +3,12 @@
 # SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Thu Dec 17 23:15:35 2026
-# Process ID         : 4596
-# Current directory  : F:/Project/AES-128 - IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1
+# Start of session at: Sun Dec 27 15:22:14 2026
+# Process ID         : 26396
+# Current directory  : F:/Project/AES-128-IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1
 # Command line       : vivado.exe -log platform_design_axi_uartlite_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source platform_design_axi_uartlite_0_0.tcl
-# Log file           : F:/Project/AES-128 - IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1/platform_design_axi_uartlite_0_0.vds
-# Journal file       : F:/Project/AES-128 - IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1\vivado.jou
+# Log file           : F:/Project/AES-128-IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1/platform_design_axi_uartlite_0_0.vds
+# Journal file       : F:/Project/AES-128-IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1\vivado.jou
 # Running On         : LAPTOP-3O671DBN
 # Platform           : Windows Server 2016 or Windows 10
 # Operating System   : 26300
@@ -17,24 +17,24 @@
 # CPU Physical cores : 8
 # CPU Logical cores  : 12
 # Host memory        : 16873 MB
-# Swap memory        : 10200 MB
-# Total Virtual      : 27074 MB
-# Available Virtual  : 9108 MB
+# Swap memory        : 11274 MB
+# Total Virtual      : 28147 MB
+# Available Virtual  : 10599 MB
 #-----------------------------------------------------------
 source platform_design_axi_uartlite_0_0.tcl -notrace
-create_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:25 . Memory (MB): peak = 567.652 ; gain = 254.770
-Command: synth_design -top platform_design_axi_uartlite_0_0 -part xc7a100tcsg324-1 -incremental_mode off -mode out_of_context
+create_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:09 . Memory (MB): peak = 570.539 ; gain = 256.414
+Command: synth_design -top platform_design_axi_uartlite_0_0 -part xc7a35ticsg324-1L -incremental_mode off -mode out_of_context
 Starting synth_design
-Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
-INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
-INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 26444
+INFO: [Synth 8-7075] Helper process launched with PID 12488
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:18 . Memory (MB): peak = 1319.980 ; gain = 540.297
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1308.402 ; gain = 540.578
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-638] synthesizing module 'platform_design_axi_uartlite_0_0' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/synth/platform_design_axi_uartlite_0_0.vhd:86]
+INFO: [Synth 8-638] synthesizing module 'platform_design_axi_uartlite_0_0' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/synth/platform_design_axi_uartlite_0_0.vhd:86]
 	Parameter C_FAMILY bound to: artix7 - type: string 
 	Parameter C_S_AXI_ACLK_FREQ_HZ bound to: 100000000 - type: integer 
 	Parameter C_S_AXI_ADDR_WIDTH bound to: 4 - type: integer 
@@ -43,44 +43,44 @@ INFO: [Synth 8-638] synthesizing module 'platform_design_axi_uartlite_0_0' [f:/P
 	Parameter C_DATA_BITS bound to: 8 - type: integer 
 	Parameter C_USE_PARITY bound to: 0 - type: integer 
 	Parameter C_ODD_PARITY bound to: 0 - type: integer 
-INFO: [Synth 8-3491] module 'axi_uartlite' declared at 'f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:1951' bound to instance 'U0' of component 'axi_uartlite' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/synth/platform_design_axi_uartlite_0_0.vhd:168]
-INFO: [Synth 8-638] synthesizing module 'axi_uartlite' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:2013]
-INFO: [Synth 8-638] synthesizing module 'uartlite_core' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:1479]
-INFO: [Synth 8-638] synthesizing module 'baudrate' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:1288]
-INFO: [Synth 8-256] done synthesizing module 'baudrate' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:1288]
-INFO: [Synth 8-638] synthesizing module 'uartlite_rx' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:794]
+INFO: [Synth 8-3491] module 'axi_uartlite' declared at 'f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:1951' bound to instance 'U0' of component 'axi_uartlite' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/synth/platform_design_axi_uartlite_0_0.vhd:168]
+INFO: [Synth 8-638] synthesizing module 'axi_uartlite' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:2013]
+INFO: [Synth 8-638] synthesizing module 'uartlite_core' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:1479]
+INFO: [Synth 8-638] synthesizing module 'baudrate' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:1288]
+INFO: [Synth 8-256] done synthesizing module 'baudrate' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:1288]
+INFO: [Synth 8-638] synthesizing module 'uartlite_rx' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:794]
 	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
 	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
 	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
 	Parameter SRC_INPUT_REG bound to: 0 - type: integer 
-INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at 'F:/Program/Vivado/2025.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'INPUT_DOUBLE_REGS3' of component 'xpm_cdc_single' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:854]
+INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at 'F:/Program/Vivado/2025.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'INPUT_DOUBLE_REGS3' of component 'xpm_cdc_single' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:854]
 INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_single' [F:/Program/Vivado/2025.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
 INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_single' (0#1) [F:/Program/Vivado/2025.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
-INFO: [Synth 8-638] synthesizing module 'srl_fifo' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:68]
-INFO: [Synth 8-256] done synthesizing module 'srl_fifo' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:68]
-INFO: [Synth 8-256] done synthesizing module 'uartlite_rx' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:794]
-INFO: [Synth 8-638] synthesizing module 'uartlite_tx' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:306]
-INFO: [Synth 8-256] done synthesizing module 'uartlite_tx' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:306]
-INFO: [Synth 8-256] done synthesizing module 'uartlite_core' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:1479]
-INFO: [Synth 8-638] synthesizing module 'axi_lite_ipif' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2948]
-INFO: [Synth 8-638] synthesizing module 'slave_attachment' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2341]
-INFO: [Synth 8-638] synthesizing module 'address_decoder' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1775]
-INFO: [Synth 8-638] synthesizing module 'pselect_f' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized0' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized0' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized1' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized1' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized2' [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized2' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
-INFO: [Synth 8-256] done synthesizing module 'address_decoder' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1775]
-INFO: [Synth 8-226] default block is never used [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2550]
-INFO: [Synth 8-256] done synthesizing module 'slave_attachment' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2341]
-INFO: [Synth 8-256] done synthesizing module 'axi_lite_ipif' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2948]
-INFO: [Synth 8-256] done synthesizing module 'axi_uartlite' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:2013]
-INFO: [Synth 8-256] done synthesizing module 'platform_design_axi_uartlite_0_0' (0#1) [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/synth/platform_design_axi_uartlite_0_0.vhd:86]
-INFO: [Synth 8-6014] Unused sequential element is_read_reg was removed.  [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2447]
-INFO: [Synth 8-6014] Unused sequential element is_write_reg was removed.  [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2448]
+INFO: [Synth 8-638] synthesizing module 'srl_fifo' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:68]
+INFO: [Synth 8-256] done synthesizing module 'srl_fifo' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:68]
+INFO: [Synth 8-256] done synthesizing module 'uartlite_rx' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:794]
+INFO: [Synth 8-638] synthesizing module 'uartlite_tx' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:306]
+INFO: [Synth 8-256] done synthesizing module 'uartlite_tx' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:306]
+INFO: [Synth 8-256] done synthesizing module 'uartlite_core' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:1479]
+INFO: [Synth 8-638] synthesizing module 'axi_lite_ipif' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2948]
+INFO: [Synth 8-638] synthesizing module 'slave_attachment' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2341]
+INFO: [Synth 8-638] synthesizing module 'address_decoder' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1775]
+INFO: [Synth 8-638] synthesizing module 'pselect_f' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized0' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized0' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized1' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized1' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-638] synthesizing module 'pselect_f__parameterized2' [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'pselect_f__parameterized2' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1534]
+INFO: [Synth 8-256] done synthesizing module 'address_decoder' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:1775]
+INFO: [Synth 8-226] default block is never used [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2550]
+INFO: [Synth 8-256] done synthesizing module 'slave_attachment' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2341]
+INFO: [Synth 8-256] done synthesizing module 'axi_lite_ipif' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2948]
+INFO: [Synth 8-256] done synthesizing module 'axi_uartlite' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd:2013]
+INFO: [Synth 8-256] done synthesizing module 'platform_design_axi_uartlite_0_0' (0#1) [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/synth/platform_design_axi_uartlite_0_0.vhd:86]
+INFO: [Synth 8-6014] Unused sequential element is_read_reg was removed.  [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2447]
+INFO: [Synth 8-6014] Unused sequential element is_write_reg was removed.  [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ipshared/66ea/hdl/axi_lite_ipif_v3_0_vh_rfs.vhd:2448]
 INFO: [Synth 8-7129] Port Address_In_Erly[2] in module address_decoder is either unconnected or has no load
 INFO: [Synth 8-7129] Port Address_In_Erly[3] in module address_decoder is either unconnected or has no load
 INFO: [Synth 8-7129] Port Bus_RNW in module address_decoder is either unconnected or has no load
@@ -91,54 +91,54 @@ INFO: [Synth 8-7129] Port S_AXI_WSTRB[0] in module slave_attachment is either un
 INFO: [Synth 8-7129] Port src_clk in module xpm_cdc_single is either unconnected or has no load
 INFO: [Synth 8-7129] Port bus2ip_cs in module uartlite_core is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:25 . Memory (MB): peak = 1451.633 ; gain = 671.949
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1439.289 ; gain = 671.465
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:25 . Memory (MB): peak = 1451.633 ; gain = 671.949
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1439.289 ; gain = 671.465
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:25 . Memory (MB): peak = 1451.633 ; gain = 671.949
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1439.289 ; gain = 671.465
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 1451.633 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1439.289 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0_ooc.xdc] for cell 'U0'
-Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0_ooc.xdc] for cell 'U0'
-Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0_board.xdc] for cell 'U0'
-Finished Parsing XDC File [f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0_board.xdc] for cell 'U0'
-Parsing XDC File [F:/Project/AES-128 - IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1/dont_touch.xdc]
-Finished Parsing XDC File [F:/Project/AES-128 - IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1/dont_touch.xdc]
+Parsing XDC File [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0_ooc.xdc] for cell 'U0'
+Finished Parsing XDC File [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0_ooc.xdc] for cell 'U0'
+Parsing XDC File [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0_board.xdc] for cell 'U0'
+Finished Parsing XDC File [f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0_board.xdc] for cell 'U0'
+Parsing XDC File [F:/Project/AES-128-IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [F:/Project/AES-128-IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1/dont_touch.xdc]
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [F:/Program/Vivado/2025.2/Vivado/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/platform_design_axi_uartlite_0_0_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/platform_design_axi_uartlite_0_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 INFO: [Project 1-1714] 1 XPM XDC files have been applied to the design.
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1493.434 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1516.945 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:01 . Memory (MB): peak = 1493.434 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.034 . Memory (MB): peak = 1516.945 ; gain = 0.000
 INFO: [Designutils 20-5008] Incremental synthesis strategy off
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:21 ; elapsed = 00:00:42 . Memory (MB): peak = 1493.434 ; gain = 713.750
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1516.945 ; gain = 749.121
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
-Loading part: xc7a100tcsg324-1
+Loading part: xc7a35ticsg324-1L
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:21 ; elapsed = 00:00:42 . Memory (MB): peak = 1493.434 ; gain = 713.750
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1516.945 ; gain = 749.121
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:42 . Memory (MB): peak = 1493.434 ; gain = 713.750
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1516.945 ; gain = 749.121
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'slave_attachment'
 ---------------------------------------------------------------------------------------------------
@@ -151,7 +151,7 @@ INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'slave
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'slave_attachment'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:43 . Memory (MB): peak = 1493.434 ; gain = 713.750
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1516.945 ; gain = 749.121
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -184,8 +184,8 @@ Finished RTL Component Statistics
 Start Part Resource Summary
 ---------------------------------------------------------------------------------
 Part Resources:
-DSPs: 240 (col length:80)
-BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
 ---------------------------------------------------------------------------------
 Finished Part Resource Summary
 ---------------------------------------------------------------------------------
@@ -222,25 +222,25 @@ INFO: [Synth 8-7129] Port s_axi_wstrb[2] in module axi_uartlite is either unconn
 INFO: [Synth 8-7129] Port s_axi_wstrb[1] in module axi_uartlite is either unconnected or has no load
 INFO: [Synth 8-7129] Port s_axi_wstrb[0] in module axi_uartlite is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:47 . Memory (MB): peak = 1500.859 ; gain = 721.176
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1516.945 ; gain = 749.121
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:55 . Memory (MB): peak = 1638.762 ; gain = 859.078
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1626.887 ; gain = 859.062
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:56 . Memory (MB): peak = 1671.176 ; gain = 891.492
+Finished Timing Optimization : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1658.957 ; gain = 891.133
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:32 ; elapsed = 00:00:56 . Memory (MB): peak = 1671.176 ; gain = 891.492
+Finished Technology Mapping : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1658.957 ; gain = 891.133
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -258,37 +258,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:40 ; elapsed = 00:01:10 . Memory (MB): peak = 1899.578 ; gain = 1119.895
+Finished IO Insertion : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 1887.070 ; gain = 1119.246
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:40 ; elapsed = 00:01:10 . Memory (MB): peak = 1899.578 ; gain = 1119.895
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 1887.070 ; gain = 1119.246
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:40 ; elapsed = 00:01:10 . Memory (MB): peak = 1899.578 ; gain = 1119.895
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 1887.070 ; gain = 1119.246
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:40 ; elapsed = 00:01:10 . Memory (MB): peak = 1899.578 ; gain = 1119.895
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 1887.070 ; gain = 1119.246
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:40 ; elapsed = 00:01:10 . Memory (MB): peak = 1899.578 ; gain = 1119.895
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 1887.070 ; gain = 1119.246
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:40 ; elapsed = 00:01:10 . Memory (MB): peak = 1899.578 ; gain = 1119.895
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 1887.070 ; gain = 1119.246
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP, Shift Register and Retiming Reporting
@@ -339,18 +339,18 @@ Report Cell Usage:
 |10    |FDSE   |    18|
 +------+-------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:40 ; elapsed = 00:01:10 . Memory (MB): peak = 1899.578 ; gain = 1119.895
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 1887.070 ; gain = 1119.246
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:27 ; elapsed = 00:01:03 . Memory (MB): peak = 1899.578 ; gain = 1078.094
-Synthesis Optimization Complete : Time (s): cpu = 00:00:40 ; elapsed = 00:01:11 . Memory (MB): peak = 1899.578 ; gain = 1119.895
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:21 ; elapsed = 00:00:32 . Memory (MB): peak = 1887.070 ; gain = 1041.590
+Synthesis Optimization Complete : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 1887.070 ; gain = 1119.246
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1908.770 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1896.297 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1912.512 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1899.953 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
@@ -358,12 +358,12 @@ Synth Design complete | Checksum: 71900fc1
 INFO: [Common 17-83] Releasing license: Synthesis
 92 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:46 ; elapsed = 00:01:25 . Memory (MB): peak = 1912.512 ; gain = 1333.891
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1912.512 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'F:/Project/AES-128 - IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1/platform_design_axi_uartlite_0_0.dcp' has been generated.
-INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP platform_design_axi_uartlite_0_0, cache-ID = f0cf332f623a0ace
+synth_design: Time (s): cpu = 00:00:35 ; elapsed = 00:00:39 . Memory (MB): peak = 1899.953 ; gain = 1318.336
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1899.953 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'F:/Project/AES-128-IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1/platform_design_axi_uartlite_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP platform_design_axi_uartlite_0_0, cache-ID = bb57f50a49043a69
 INFO: [Coretcl 2-1174] Renamed 13 cell refs.
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1912.512 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'F:/Project/AES-128 - IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1/platform_design_axi_uartlite_0_0.dcp' has been generated.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1899.953 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'F:/Project/AES-128-IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1/platform_design_axi_uartlite_0_0.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file platform_design_axi_uartlite_0_0_utilization_synth.rpt -pb platform_design_axi_uartlite_0_0_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Thu Dec 17 23:17:33 2026...
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 27 15:23:06 2026...

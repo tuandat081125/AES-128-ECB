@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1797524130" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/aes128.dcp">
+<GenRun Id="synth_1" LaunchPart="xc7a35ticsg324-1L" LaunchTime="1798360046" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/aes128.dcp">
   <File Type="PA-TCL" Name="platform_design_wrapper.tcl"/>
   <File Type="REPORTS-TCL" Name="platform_design_wrapper_reports.tcl"/>
   <File Type="RDS-RDS" Name="platform_design_wrapper.vds"/>
@@ -171,20 +171,23 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
+      <Desc>Vivado Synthesis Defaults</Desc>
+    </StratHandle>
     <Step Id="synth_design"/>
   </Strategy>
-  <BlockFileSet Type="BlockSrcs" Name="platform_design_ilmb_bram_if_cntlr_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="platform_design_microblaze_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="platform_design_microblaze_0_axi_periph_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="platform_design_axi_uartlite_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="platform_design_clk_wiz_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="platform_design_dlmb_v10_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="platform_design_dlmb_bram_if_cntlr_0"/>
   <BlockFileSet Type="BlockSrcs" Name="platform_design_ilmb_v10_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="platform_design_ilmb_bram_if_cntlr_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="platform_design_axi_uartlite_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="platform_design_lmb_bram_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="platform_design_clk_wiz_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="platform_design_microblaze_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="platform_design_dlmb_bram_if_cntlr_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="platform_design_mdm_1_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="platform_design_microblaze_0_axi_periph_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="platform_design_microblaze_0_axi_intc_0"/>
   <BlockFileSet Type="BlockSrcs" Name="platform_design_rst_clk_wiz_0_100M_0"/>
   <BlockFileSet Type="BlockSrcs" Name="platform_design_aes128_ip_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="platform_design_mdm_1_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="platform_design_microblaze_0_axi_intc_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="platform_design_axi_timer_0_0"/>
 </GenRun>

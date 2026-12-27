@@ -1,131 +1,73 @@
-#include <stdio.h>
-#include "platform.h"
+#include <string.h>
 #include "xil_printf.h"
-#include "xintc.h"
-#include "xuartlite.h"
+#include "xtmrctr.h"
 #include "xparameters.h"
 #include "aes128.h"
 
+#define TIMER_BASEADDR  XPAR_XTMRCTR_0_BASEADDR
 
-#define INTC_BASE     XPAR_XINTC_0_BASEADDR       // base intc
-#define UART_BASE     XPAR_XUARTLITE_0_BASEADDR   // base uart
-#define AES_BASE      0x44A00000                  // SỬA: xem Address Editor
+static XTmrCtr timer;
 
-#define UART_INTR_ID  0     // chân In0 trên Concat
-#define AES_INTR_ID   1     // chân In1 trên Concat
+/* Vector kiem tra FIPS-197 */
+static const u8 key[16] = {
+    0x00, 0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07,
+    0x08, 0x09, 0x0a, 0x0b, 0x0c, 0x0d, 0x0e, 0x0f
+};
+static const u8 plain[16] = {
+    0x00, 0x11, 0x22, 0x33, 0x44, 0x55, 0x66, 0x77,
+    0x88, 0x99, 0xaa, 0xbb, 0xcc, 0xdd, 0xee, 0xff
+};
+static const u8 cipher[16] = {
+    0x69, 0xc4, 0xe0, 0xd8, 0x6a, 0x7b, 0x04, 0x30,
+    0xd8, 0xcd, 0xb7, 0x80, 0x70, 0xb4, 0xc5, 0x5a
+};
 
-#define RX_NOEMPTY    XUL_SR_RX_FIFO_VALID_DATA
-
-XIntc         intc;
-XUartLite     uart;
-XUartLite_Config *uart_config;
-
-volatile int aes_done = 0;
-volatile int start_req = 0;
-
-void uart_handler(void *CallbackRef)
+static void print_block(const char *name, const u8 data[16])
 {
-    XUartLite *InstancePtr = (XUartLite*)CallbackRef;
-    u8 c;
-
-    // đọc hết RX FIFO, mỗi lần 1 byte
-    while (XUartLite_Recv(InstancePtr, &c, 1) == 1) {
-        if (c == 's')
-            start_req = 1;
+    int i;
+    xil_printf("%s: ", name);
+    for (i = 0; i < 16; i++) {
+        xil_printf("%02x", data[i]);
     }
+    xil_printf("\r\n");
 }
 
-void aes_handler(void *CallbackRef)
+static void test(const char *name, int (*func)(const u8 *, u8 *),
+                 const u8 in[16], const u8 expected[16])
 {
-    (void)CallbackRef;
-    AES_SetCTRL(AES_BASE, CTRL_IRQ_RST);
-    aes_done = 1;
+    u8 out[16];
+    u32 cycles;
+    int status;
+
+    XTmrCtr_Reset(&timer, 0);
+    XTmrCtr_Start(&timer, 0);
+    status = func(in, out);
+    XTmrCtr_Stop(&timer, 0);
+    cycles = XTmrCtr_GetValue(&timer, 0);
+
+    xil_printf("\r\n--- %s ---\r\n", name);
+    if (status != 0) {
+        xil_printf("TIMEOUT\r\n");
+        return;
+    }
+    print_block("Input ", in);
+    print_block("Output", out);
+    xil_printf("Cycles: %d\r\n", (int)cycles);
+    xil_printf("%s\r\n", memcmp(out, expected, 16) == 0 ? "PASS" : "FAIL");
 }
-
-void uart_init()
-{
-    uart_config = XUartLite_LookupConfig(UART_BASE);
-    int status = XUartLite_CfgInitialize(&uart, uart_config, uart_config->RegBaseAddr);
-    if (status == XST_SUCCESS)
-        xil_printf("UART INIT SUCCESSFUL\r\n");
-    else
-        xil_printf("UART INIT FAILED\r\n");
-
-    while (XUartLite_IsSending(&uart));
-    XUartLite_ResetFifos(&uart);
-}
-
-void intc_init()
-{
-    int status = XIntc_Initialize(&intc, INTC_BASE);
-    if (status == XST_SUCCESS)
-        xil_printf("INTC INIT SUCCESSFUL\r\n");
-    else
-        xil_printf("INTC INIT FAILED\r\n");
-
-    status = XIntc_SelfTest(&intc);
-    if (status == XST_SUCCESS)
-        xil_printf("INTC SELF TEST SUCCESSFUL\r\n");
-    else
-        xil_printf("INTC SELF TEST FAILED\r\n");
-
-    // Exception handler
-    Xil_ExceptionInit();
-    Xil_ExceptionRegisterHandler(XIL_EXCEPTION_ID_INT,
-        (Xil_ExceptionHandler)XIntc_InterruptHandler, &intc);
-    Xil_ExceptionEnable();
-
-    // ID ngắt -> handler
-    XIntc_Connect(&intc, UART_INTR_ID, (XInterruptHandler)uart_handler, &uart);
-    XIntc_Connect(&intc, AES_INTR_ID,  (XInterruptHandler)aes_handler, NULL);
-
-    // Bật ngắt ở phía UART
-    XUartLite_EnableInterrupt(&uart);
-
-    // Start intc, rồi enable từng ID
-    XIntc_Start(&intc, XIN_REAL_MODE);
-    XIntc_Enable(&intc, UART_INTR_ID);
-    XIntc_Enable(&intc, AES_INTR_ID);
-}
-
-void aes_test(const u32 key[4], const u32 din[4], const u32 expect[4], int inv)
-{
-    u32 dout[4];
-    int ok = 1;
-
-    u32 aes_mode = inv ? CTRL_INV : 0;
-
-    AES_LoadKey(AES_BASE, key);
-    AES_LoadDIN(AES_BASE, din);
-
-    aes_done = 0;
-    AES_WriteCTRL(AES_BASE, aes_mode | CTRL_IRQ_EN | CTRL_START);
-    while (!aes_done);
-
-    AES_ReadDOUT(AES_BASE, dout);
-
-    xil_printf("Cipher: %08x%08x%08x%08x\r\n", dout[0], dout[1], dout[2], dout[3]);
-    for (int i = 0; i < 4; i++)
-        if (dout[i] != expect[i]) ok = 0;
-    xil_printf(ok ? "PASS\r\n" : "FAIL\r\n");
-}
-
-// FIPS-197 Appendix C.1
-u32 test_key[4] = {0x00010203, 0x04050607, 0x08090a0b, 0x0c0d0e0f};
-u32 test_pt[4]  = {0x00112233, 0x44556677, 0x8899aabb, 0xccddeeff};  // bản rõ
-u32 test_ct[4]  = {0x69c4e0d8, 0x6a7b0430, 0xd8cdb780, 0x70b4c55a};  // bản mã
 
 int main(void)
 {
-    uart_init();
-    intc_init();
-
-    while (1) {
-        if (start_req) {                                  
-            start_req = 0;
-            aes_test(test_key, test_pt, test_ct, 0);      // Encrpyt
-            aes_test(test_key, test_ct, test_pt, 1);      // Decrypt
-        }
+    if (XTmrCtr_Initialize(&timer, TIMER_BASEADDR) != XST_SUCCESS) {
+        xil_printf("Timer init failed\r\n");
+        return -1;
     }
+
+    xil_printf("\r\nAES-128 test\r\n");
+    aes128_set_key(key);
+
+    test("Encrypt", aes128_encrypt, plain, cipher);
+    test("Decrypt", aes128_decrypt, cipher, plain);
+
     return 0;
 }

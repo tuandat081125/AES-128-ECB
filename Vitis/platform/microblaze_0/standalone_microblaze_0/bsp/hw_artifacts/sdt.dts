@@ -1,18 +1,18 @@
 /dts-v1/;
 / {
-        board = "arty-a7-100";
-        compatible = "xlnx,arty-a7-100";
-        device_id = "7a100t";
+        board = "arty-a7-35";
+        compatible = "xlnx,arty-a7-35";
+        device_id = "7a35ti";
         #address-cells = <0x1>;
         variant = "artix7";
         model = "Microblaze";
         #size-cells = <0x1>;
         slrcount = <0x1>;
         family = "microblaze";
-        speed_grade = "1";
+        speed_grade = "1L";
 
         cpus_microblaze_0: cpus_microblaze@0 {
-                phandle = <0x8>;
+                phandle = <0x9>;
                 #cpu-mask-cells = <0x1>;
                 compatible = "cpus,cluster";
                 #address-cells = <0x1>;
@@ -21,12 +21,13 @@
                  <0x0 &microblaze_0_local_memory_dlmb_bram_if_cntlr 0x0 0x8000>,
                  <0x10000 &aes128_ip_0 0x10000 0x1000>,
                  <0x40600000 &axi_uartlite_0 0x40600000 0x10000>,
-                 <0x41200000 &microblaze_0_axi_intc 0x41200000 0x10000>;
+                 <0x41200000 &microblaze_0_axi_intc 0x41200000 0x10000>,
+                 <0x41c00000 &axi_timer_0 0x41c00000 0x10000>;
                 #ranges-address-cells = <0x1>;
                 #ranges-size-cells = <0x1>;
 
                 microblaze_0: cpu@0 {
-                        phandle = <0x9>;
+                        phandle = <0xa>;
                         xlnx,reset-msr-dce = <0x0>;
                         model = "microblaze,11.0";
                         xlnx,addr-tag-bits = <0x0>;
@@ -58,7 +59,7 @@
                         xlnx,dc-axi-mon = <0x0>;
                         xlnx,debug-trace-async-reset = <0x0>;
                         xlnx,trace = <0x0>;
-                        xlnx,part = "xc7a100tcsg324-1";
+                        xlnx,part = "xc7a35ticsg324-1l";
                         i-cache-baseaddr = <0x0>;
                         xlnx,use-config-reset = <0x0>;
                         xlnx,pvr = <0x0>;
@@ -177,12 +178,12 @@
         };
 
         clock: clocks {
-                phandle = <0xa>;
+                phandle = <0xb>;
                 #address-cells = <0x1>;
                 #size-cells = <0x0>;
 
                 clk_cpu_0: clk_cpu@0 {
-                        phandle = <0xb>;
+                        phandle = <0xc>;
                         compatible = "fixed-clock";
                         reg = <0x0>;
                         clock-frequency = <0x5f5e100>;
@@ -191,7 +192,7 @@
                 };
 
                 clk_bus_0: clk_bus_0@1 {
-                        phandle = <0x7>;
+                        phandle = <0x8>;
                         compatible = "fixed-clock";
                         reg = <0x1>;
                         clock-frequency = <0x5f5e100>;
@@ -201,7 +202,7 @@
         };
 
         amba_pl: amba_pl {
-                phandle = <0x6>;
+                phandle = <0x7>;
                 ranges;
                 compatible = "simple-bus";
                 #address-cells = <0x1>;
@@ -251,17 +252,37 @@
 
                 aes128_ip_0: aes128_ip@10000 {
                         phandle = <0x3>;
-                        interrupt-parent = <&microblaze_0_axi_intc>;
-                        interrupts = <0x1 0x2>;
                         xlnx,s00-axi-data-width = <0x20>;
                         compatible = "xlnx,aes128-ip-1.0";
                         status = "okay";
                         xlnx,s00-axi-addr-width = <0x6>;
                         xlnx,ip-name = "aes128_ip";
-                        interrupt-names = "interrupt";
                         xlnx,edk-iptype = "PERIPHERAL";
                         reg = <0x10000 0x1000>;
                         xlnx,name = "aes128_ip_0";
+                };
+
+                axi_timer_0: timer@41c00000 {
+                        phandle = <0x6>;
+                        interrupts = <0x1 0x2>;
+                        compatible = "xlnx,axi-timer-2.0", "xlnx,xps-timer-1.00.a";
+                        xlnx,gen1-assert = <0x1>;
+                        clock-frequency = <0x5f5e100>;
+                        xlnx,trig0-assert = <0x1>;
+                        interrupt-parent = <&microblaze_0_axi_intc>;
+                        xlnx,count-width = <0x20>;
+                        xlnx,ip-name = "axi_timer";
+                        xlnx,one-timer-only = <0x1>;
+                        reg = <0x41c00000 0x10000>;
+                        clocks = <&clk_bus_0>;
+                        xlnx,gen0-assert = <0x1>;
+                        xlnx,mode-64bit = <0x0>;
+                        xlnx,edk-iptype = "PERIPHERAL";
+                        status = "okay";
+                        xlnx,trig1-assert = <0x1>;
+                        xlnx,enable-timer2 = <0x0>;
+                        interrupt-names = "interrupt";
+                        xlnx,name = "axi_timer_0";
                 };
 
                 axi_uartlite_0: serial@40600000 {
@@ -296,7 +317,7 @@
                         xlnx,ecc-onoff-register = <0x0>;
                         xlnx,ecc-onoff-reset-value = <0x1>;
                         xlnx,s-axi-ctrl-protocol = "AXI4LITE";
-                        xlnx,mask = <0x210000>;
+                        xlnx,mask = <0x40010000>;
                         xlnx,mask1 = <0x800000>;
                         xlnx,mask2 = <0x800000>;
                         xlnx,fault-inject = <0x0>;
@@ -337,7 +358,7 @@
                 };
 
                 microblaze_0_local_memory_ilmb_bram_if_cntlr: microblaze_0_local_memory_ilmb_bram_if_cntlr@0 {
-                        phandle = <0xc>;
+                        phandle = <0xd>;
                         xlnx,edk-special = "BRAM_CTRL";
                         xlnx,write-access = <0x2>;
                         compatible = "xlnx,lmb-bram-if-cntlr-4.0", "xlnx,axi-bram-ctrl";
@@ -410,6 +431,7 @@
                 amba_pl = "/amba_pl";
                 microblaze_0_axi_intc = "/amba_pl/interrupt-controller@41200000";
                 aes128_ip_0 = "/amba_pl/aes128_ip@10000";
+                axi_timer_0 = "/amba_pl/timer@41c00000";
                 axi_uartlite_0 = "/amba_pl/serial@40600000";
                 microblaze_0_local_memory_dlmb_bram_if_cntlr = "/amba_pl/lmb_bram_if_cntlr@0";
                 microblaze_0_local_memory_ilmb_bram_if_cntlr = "/amba_pl/microblaze_0_local_memory_ilmb_bram_if_cntlr@0";

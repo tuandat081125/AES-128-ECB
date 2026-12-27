@@ -36,7 +36,7 @@
 			xlnx,dc-axi-mon = <0>;
 			xlnx,debug-trace-async-reset = <0>;
 			xlnx,trace = <0>;
-			xlnx,part = "xc7a100tcsg324-1";
+			xlnx,part = "xc7a35ticsg324-1l";
 			i-cache-baseaddr = <0x0>;
 			xlnx,use-config-reset = <0>;
 			xlnx,pvr = <0>;
@@ -217,17 +217,35 @@
 			xlnx,name = "microblaze_0_axi_intc";
 		};
 		aes128_ip_0: aes128_ip@10000 {
-			interrupt-parent = <&microblaze_0_axi_intc>;
-			interrupts = < 1 2 >;
 			xlnx,s00-axi-data-width = <32>;
 			compatible = "xlnx,aes128-ip-1.0";
 			status = "okay";
 			xlnx,s00-axi-addr-width = <6>;
 			xlnx,ip-name = "aes128_ip";
-			interrupt-names = "interrupt";
 			xlnx,edk-iptype = "PERIPHERAL";
 			reg = <0x00010000 0x1000>;
 			xlnx,name = "aes128_ip_0";
+		};
+		axi_timer_0: timer@41c00000 {
+			interrupts = < 1 2 >;
+			compatible = "xlnx,axi-timer-2.0" , "xlnx,xps-timer-1.00.a";
+			xlnx,gen1-assert = <1>;
+			clock-frequency = <100000000>;
+			xlnx,trig0-assert = <1>;
+			interrupt-parent = <&microblaze_0_axi_intc>;
+			xlnx,count-width = <32>;
+			xlnx,ip-name = "axi_timer";
+			xlnx,one-timer-only = <1>;
+			reg = <0x41c00000 0x10000>;
+			clocks = <&clk_bus_0>;
+			xlnx,gen0-assert = <1>;
+			xlnx,mode-64bit = <0>;
+			xlnx,edk-iptype = "PERIPHERAL";
+			status = "okay";
+			xlnx,trig1-assert = <1>;
+			xlnx,enable-timer2 = <0>;
+			interrupt-names = "interrupt";
+			xlnx,name = "axi_timer_0";
 		};
 		axi_uartlite_0: serial@40600000 {
 			interrupts = < 0 0 >;
@@ -258,7 +276,7 @@
 			xlnx,ecc-onoff-register = <0>;
 			xlnx,ecc-onoff-reset-value = <1>;
 			xlnx,s-axi-ctrl-protocol = "AXI4LITE";
-			xlnx,mask = <0x210000>;
+			xlnx,mask = <0x40010000>;
 			xlnx,mask1 = <0x800000>;
 			xlnx,mask2 = <0x800000>;
 			xlnx,fault-inject = <0>;

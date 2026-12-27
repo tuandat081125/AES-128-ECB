@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='F:/Project/AES-128 - IP/AES-128.runs/impl_1'
+HD_PWD='F:/Project/AES-128-IP/AES-128.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

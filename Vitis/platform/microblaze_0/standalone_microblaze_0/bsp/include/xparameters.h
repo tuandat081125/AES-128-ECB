@@ -61,6 +61,26 @@
 #define XPAR_XINTC_0_NUM_INTR_INPUTS 0x2
 #define XPAR_XINTC_0_NUM_SW_INTR 0x0
 
+#define XPAR_XTMRCTR_NUM_INSTANCES 1
+
+/* Definitions for peripheral AXI_TIMER_0 */
+#define XPAR_AXI_TIMER_0_COMPATIBLE "xlnx,axi-timer-2.0"
+#define XPAR_AXI_TIMER_0_BASEADDR 0x41c00000
+#define XPAR_AXI_TIMER_0_HIGHADDR 0x41c0ffff
+#define XPAR_AXI_TIMER_0_CLOCK_FREQUENCY 0x5f5e100
+#define XPAR_AXI_TIMER_0_INTERRUPTS 0x2001
+#define XPAR_FABRIC_AXI_TIMER_0_INTR 1
+#define XPAR_AXI_TIMER_0_INTERRUPT_PARENT 0x41200001
+
+/* Canonical definitions for peripheral AXI_TIMER_0 */
+#define XPAR_XTMRCTR_0_BASEADDR 0x41c00000
+#define XPAR_FABRIC_XTMRCTR_0_INTR 1
+#define XPAR_XTMRCTR_0_HIGHADDR 0x41c0ffff
+#define XPAR_XTMRCTR_0_COMPATIBLE "xlnx,axi-timer-2.0"
+#define XPAR_XTMRCTR_0_CLOCK_FREQUENCY 0x5f5e100
+#define XPAR_XTMRCTR_0_INTERRUPTS 0x2001
+#define XPAR_XTMRCTR_0_INTERRUPT_PARENT 0x41200001
+
 #define XPAR_XUARTLITE_NUM_INSTANCES 1
 
 /* Definitions for peripheral AXI_UARTLITE_0 */
@@ -92,7 +112,7 @@
 #define XPAR_AES128_IP_0_HIGHADDR 0x10fff
 
 /*  BOARD definition */
-#define XPS_BOARD_ARTY-A7-100
+#define XPS_BOARD_ARTY-A7-35
 
 #define XPAR_LMB_BRAM_0_BASEADDRESS 0x0
 #define XPAR_LMB_BRAM_0_HIGHADDRESS 0x7fff
@@ -174,6 +194,6 @@
 #define NUMBER_OF_SLRS 0x1
 
 /* Device ID */
-#define XPAR_DEVICE_ID "7a100t"
+#define XPAR_DEVICE_ID "7a35ti"
 
 #endif  /* end of protection macro */

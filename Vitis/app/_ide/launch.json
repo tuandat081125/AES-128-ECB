@@ -27,7 +27,7 @@
           "plDevice": "Auto Detect",
           "psDevice": "Auto Detect"
         },
-        "bitstreamFile": "${workspaceFolder}\\app\\_ide\\bitstream\\platform_design_wrapper.bit",
+        "bitstreamFile": "${workspaceFolder}\\app\\_ide\\bitstream\\platform.bit",
         "downloadElf": [
           {
             "core": "microblaze_0",

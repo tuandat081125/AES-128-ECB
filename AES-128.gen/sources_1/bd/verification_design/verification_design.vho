@@ -53,7 +53,6 @@
 -- COMP_TAG     ------ Begin cut for COMPONENT Declaration ------
 COMPONENT verification_design
   PORT (
-    interrupt_0 : OUT STD_LOGIC;
     aclk_0 : IN STD_LOGIC;
     aresetn_0 : IN STD_LOGIC
   );
@@ -66,7 +65,6 @@ END COMPONENT;
 -- INST_TAG     ------ Begin cut for INSTANTIATION Template ------
 your_instance_name : verification_design
   PORT MAP (
-    interrupt_0 => interrupt_0,
     aclk_0 => aclk_0,
     aresetn_0 => aresetn_0
   );

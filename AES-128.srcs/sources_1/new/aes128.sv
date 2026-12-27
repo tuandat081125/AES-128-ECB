@@ -165,16 +165,14 @@ module aes128(
   
   //SubBytes Mux
   always_comb begin
+    data_in_subbytes = state_reg;
     if(key_expansion_running) begin
       data_in_subbytes[0:31] = ktemp_after_rotword;
-      ktemp_after_subword = state_after_subbytes[0:31];
-      //có thể có Latch ở đây, xem xét sửa sau
-    end
-    else if(round_running) begin
-      data_in_subbytes = state_reg;
-      state_in_shiftrows = state_after_subbytes;
     end
   end
+  
+  assign ktemp_after_subword = state_after_subbytes[0:31];
+  assign state_in_shiftrows  = state_after_subbytes;
   
   logic mode_round0;
   logic mode_round10;
@@ -183,43 +181,24 @@ module aes128(
   
   //AddRoundKey Mux
   always_comb begin
-    if(mode_round0) begin
+    if(mode_round0)
       state_in_addroundkey = state_reg;
-      //có thể có Latch ở đây, xem xét sửa sau
-    end
-    else if(mode_round10) begin
+    else if(mode_round10)
       state_in_addroundkey = state_after_shiftrows;
-    end
-    else if(mode_normal) begin
+    else
       state_in_addroundkey = state_after_mixcolumns;
-    end
-    state_after_round = state_after_addroundkey;
   end
   
-  logic mode_inv_round0;
-  logic mode_inv_round10;
-  logic mode_inv_normal;
+  assign state_after_round = state_after_addroundkey;
+  
   logic [0:127] state_after_round_inv;
   
   //InvAddRoundKey Mux
-  always_comb begin
-    if(mode_round0) begin
-      state_in_inv_addroundkey = state_reg;
-      state_after_round_inv = state_after_inv_addroundkey;
-      //có thể có Latch ở đây, xem xét sửa sau
-    end
-    else if(mode_round10) begin
-      state_in_inv_shiftrows = state_reg;
-      state_in_inv_addroundkey = state_after_inv_subbytes; 
-      state_after_round_inv = state_after_inv_addroundkey;
-    end
-    else if(mode_normal) begin
-      state_in_inv_shiftrows = state_reg;
-      state_in_inv_addroundkey = state_after_inv_subbytes;
-      state_in_inv_mixcolumns = state_after_inv_addroundkey;
-      state_after_round_inv = state_after_inv_mixcolumns;
-    end
-  end
+  assign state_in_inv_shiftrows   = state_reg;
+  assign state_in_inv_addroundkey = mode_round0 ? state_reg : state_after_inv_subbytes;
+  assign state_in_inv_mixcolumns  = state_after_inv_addroundkey;
+  assign state_after_round_inv    = mode_normal ? state_after_inv_mixcolumns
+                                                : state_after_inv_addroundkey;
   
   //Load Key
   logic [4:0] round_count;

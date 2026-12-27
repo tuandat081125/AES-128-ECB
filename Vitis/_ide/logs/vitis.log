@@ -1,0 +1,244 @@
+15:37:30 INFO  : updated workspace path: F:\Project\AES-128-IP\Vitis
+15:37:30 INFO  : Platform platform creation started.
+15:37:30 INFO  : Using sdt generation script from F:\Program\Vivado\2025.2\Vitis\vitis-server\scripts\platformutil.tcl
+15:37:30 INFO  : cmd.exe, /C, sdtgen.bat F:\Program\Vivado\2025.2\Vitis\vitis-server\scripts\platformutil.tcl F:\Project\AES-128-IP\platform.xsa F:\Project\AES-128-IP\Vitis\platform\hw\sdt
+15:37:32 INFO  : [INFO]: Initializing repositories
+15:37:32 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+15:37:32 INFO  : Successfully created repository data at C:\Users\Dat\AppData\Local\Temp\rigel_lopper_Dat9867720684989336292
+15:37:32 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\Dat\AppData\Local\Temp\rigel_lopper_Dat10750884080884676111 -r C:\Users\Dat\AppData\Local\Temp\rigel_lopper_Dat9867720684989336292\.repo.yaml
+15:37:32 INFO  : Embedded Template List generated successfully
+15:37:32 INFO  : cmd.exe, /C, empyro.bat repo -st   F:\Program\Vivado\2025.2\Vitis\data\embeddedsw
+15:37:34 INFO  : [INFO]: Initializing repositories
+15:37:34 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+15:37:34 INFO  : Successfully created repository data at F:\Project\AES-128-IP\Vitis/_ide\.wsdata
+15:37:34 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\Dat\AppData\Local\Temp\rigel_lopper_Dat10700261781702323889 -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:37:34 INFO  : INFO: F:\Project\AES-128-IP\Vitis\platform\hw\sdt exists. Files will be overwritten
+15:37:34 INFO  : -xsa F:\Project\AES-128-IP\platform.xsa
+15:37:34 INFO  : -dir F:\Project\AES-128-IP\Vitis\platform\hw\sdt
+15:37:34 INFO  : -board_dts 
+15:37:34 INFO  : -include_dts 
+15:37:34 INFO  : -repo F:/Program/Vivado/2025.2/Vitis/data/system-device-tree-xlnx
+15:37:34 INFO  : -zocl disable
+15:37:34 INFO  : INFO: [Hsi 55-2053] elapsed time for repository (F:/Program/Vivado/2025.2/Vitis/data/embeddedsw) loading 0 seconds
+15:37:34 INFO  : SDT generated successfully
+15:37:34 INFO  : Lopper command for cpu List generation: lopper.bat --enhanced --werror -f -O F:\Project\AES-128-IP\Vitis\.rigel_lopper -i lop-cpu-oslist.dts F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts
+15:37:34 INFO  : cmd.exe, /C, lopper.bat --enhanced --werror -f -O F:\Project\AES-128-IP\Vitis\.rigel_lopper -i lop-cpu-oslist.dts F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts
+15:37:34 INFO  : Embedded Template List generated successfully
+15:37:35 INFO  : CPU List generated successfully
+15:37:35 INFO  : SDT generated successfully.
+15:37:35 INFO  : lopper command to generate BSP :empyro.bat create_bsp -w F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp -p microblaze_0 -o standalone -s F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts -t empty_application -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:37:35 INFO  : cmd.exe, /C, empyro.bat create_bsp -w F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp -p microblaze_0 -o standalone -s F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts -t empty_application -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:37:47 INFO  : [INFO]: Starting domain creation
+15:37:47 INFO  : [INFO]: Generating Domain-specific DTS for microblaze_0
+15:37:47 INFO  : [INFO]: Generating required metadata from domain specific DT
+15:37:47 INFO  : [INFO]: Successfully created Domain at F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:37:47 INFO  : Successfully Generated Domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:37:47 INFO  : Domain standalone_microblaze_0 added successfully.
+15:37:47 INFO  : created .gitignore file for the project F:\Project\AES-128-IP\Vitis\platform
+15:37:47 INFO  : Platform creation finished successfully.
+15:37:47 INFO  : Platform Quick Build initiated.
+15:37:47 INFO  : Generating Export directory
+15:37:47 INFO  : Generated platform metadata for creating application(s) based on platform platform.
+15:37:57 INFO  : cmd.exe, /C, empyro.bat validate_bsp -t hello_world -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:37:58 INFO  : Successfully validated template hello_world
+15:39:00 INFO  : Using sdt generation script from F:\Program\Vivado\2025.2\Vitis\vitis-server\scripts\platformutil.tcl
+15:39:00 INFO  : cmd.exe, /C, sdtgen.bat F:\Program\Vivado\2025.2\Vitis\vitis-server\scripts\platformutil.tcl F:\Project\AES-128-IP\platform.xsa F:\Project\AES-128-IP\Vitis\.rigel_lopper_temp_platform\platform\hw\sdt
+15:39:03 INFO  : INFO: F:\Project\AES-128-IP\Vitis\.rigel_lopper_temp_platform\platform\hw\sdt exists. Files will be overwritten
+15:39:03 INFO  : -xsa F:\Project\AES-128-IP\platform.xsa
+15:39:03 INFO  : -dir F:\Project\AES-128-IP\Vitis\.rigel_lopper_temp_platform\platform\hw\sdt
+15:39:03 INFO  : -board_dts 
+15:39:03 INFO  : -include_dts 
+15:39:03 INFO  : -repo F:/Program/Vivado/2025.2/Vitis/data/system-device-tree-xlnx
+15:39:03 INFO  : -zocl disable
+15:39:03 INFO  : INFO: [Hsi 55-2053] elapsed time for repository (F:/Program/Vivado/2025.2/Vitis/data/embeddedsw) loading 0 seconds
+15:39:03 INFO  : SDT generated successfully
+15:39:03 INFO  : Lopper command for cpu List generation: lopper.bat --enhanced --werror -f -O F:\Project\AES-128-IP\Vitis\.rigel_lopper -i lop-cpu-oslist.dts F:\Project\AES-128-IP\Vitis\.rigel_lopper_temp_platform\platform\hw\sdt\system-top.dts
+15:39:03 INFO  : cmd.exe, /C, lopper.bat --enhanced --werror -f -O F:\Project\AES-128-IP\Vitis\.rigel_lopper -i lop-cpu-oslist.dts F:\Project\AES-128-IP\Vitis\.rigel_lopper_temp_platform\platform\hw\sdt\system-top.dts
+15:39:04 INFO  : CPU List generated successfully
+15:39:16 INFO  : Platform platform creation started.
+15:39:16 INFO  : Lopper command for cpu List generation: lopper.bat --enhanced --werror -f -O F:\Project\AES-128-IP\Vitis\.rigel_lopper -i lop-cpu-oslist.dts F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts
+15:39:16 INFO  : cmd.exe, /C, lopper.bat --enhanced --werror -f -O F:\Project\AES-128-IP\Vitis\.rigel_lopper -i lop-cpu-oslist.dts F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts
+15:39:17 INFO  : CPU List generated successfully
+15:39:17 INFO  : SDT generated successfully.
+15:39:17 INFO  : lopper command to generate BSP :empyro.bat create_bsp -w F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp -p microblaze_0 -o standalone -s F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts -t empty_application -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:39:17 INFO  : cmd.exe, /C, empyro.bat create_bsp -w F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp -p microblaze_0 -o standalone -s F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts -t empty_application -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:39:29 INFO  : [INFO]: Starting domain creation
+15:39:29 INFO  : [INFO]: Generating Domain-specific DTS for microblaze_0
+15:39:29 INFO  : [INFO]: Generating required metadata from domain specific DT
+15:39:29 INFO  : [INFO]: Successfully created Domain at F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:39:29 INFO  : Successfully Generated Domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:39:29 INFO  : Domain standalone_microblaze_0 added successfully.
+15:39:29 INFO  : created .gitignore file for the project F:\Project\AES-128-IP\Vitis\platform
+15:39:29 INFO  : Platform creation finished successfully.
+15:39:29 INFO  : Platform Quick Build initiated.
+15:39:29 INFO  : Generating Export directory
+15:39:29 INFO  : Generated platform metadata for creating application(s) based on platform platform.
+15:39:37 INFO  : cmd.exe, /C, lopper.bat -O  . F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts -- baremetal_getsupported_comp_xlnx microblaze_0 F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:39:38 INFO  : Supported Library List generated.
+15:39:54 INFO  : cmd.exe, /C, empyro.bat validate_bsp -t hello_world -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:39:56 INFO  : Successfully validated template hello_world
+15:42:04 INFO  : HW XSA update started
+15:42:04 INFO  : Using sdt generation script from F:\Program\Vivado\2025.2\Vitis\vitis-server\scripts\platformutil.tcl
+15:42:04 INFO  : cmd.exe, /C, sdtgen.bat F:\Program\Vivado\2025.2\Vitis\vitis-server\scripts\platformutil.tcl F:\Project\AES-128-IP\platform.xsa F:\Project\AES-128-IP\Vitis\platform\hw\sdt
+15:42:08 INFO  : INFO: F:\Project\AES-128-IP\Vitis\platform\hw\sdt exists. Files will be overwritten
+15:42:08 INFO  : -xsa F:\Project\AES-128-IP\platform.xsa
+15:42:08 INFO  : -dir F:\Project\AES-128-IP\Vitis\platform\hw\sdt
+15:42:08 INFO  : -board_dts 
+15:42:08 INFO  : -include_dts 
+15:42:08 INFO  : -repo F:/Program/Vivado/2025.2/Vitis/data/system-device-tree-xlnx
+15:42:08 INFO  : -zocl disable
+15:42:08 INFO  : INFO: [Hsi 55-2053] elapsed time for repository (F:/Program/Vivado/2025.2/Vitis/data/embeddedsw) loading 0 seconds
+15:42:08 INFO  : SDT generated successfully
+15:42:08 INFO  : Generating BSP for the domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:42:08 INFO  : lopper command to reconfigure BSP :empyro.bat reconfig_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:42:08 INFO  : cmd.exe, /C, empyro.bat reconfig_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:42:08 INFO  : Domain reconfigured successfully
+15:42:08 INFO  : lopper command to regenerate BSP :empyro.bat regen_bsp -s F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:42:08 INFO  : cmd.exe, /C, empyro.bat regen_bsp -s F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:42:16 INFO  : [INFO]: Regenerating bsp
+15:42:16 INFO  : [INFO]: Starting domain creation
+15:42:16 INFO  : [INFO]: Generating Domain-specific DTS for microblaze_0
+15:42:16 INFO  : [INFO]: Generating required metadata from domain specific DT
+15:42:16 INFO  : [INFO]: Successfully created Domain at F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:42:16 INFO  : -- Configuring done
+15:42:16 INFO  : -- Generating done
+15:42:16 INFO  : CMake Warning:
+15:42:16 INFO  :   Manually-specified variables were not used by the project:
+15:42:16 INFO  : 
+15:42:16 INFO  :     CMAKE_TOOLCHAIN_FILE
+15:42:16 INFO  : 
+15:42:16 INFO  : 
+15:42:16 INFO  : -- Build files have been written to: F:/Project/AES-128-IP/Vitis/platform/microblaze_0/standalone_microblaze_0/bsp/libsrc/build_configs/gen_bsp
+15:42:16 INFO  : [INFO]: Regenerated BSP successfully.
+15:42:16 INFO  : BSP regenerated successfully
+15:42:16 INFO  : Lopper command for cpu List generation: lopper.bat --enhanced --werror -f -O F:\Project\AES-128-IP\Vitis\.rigel_lopper -i lop-cpu-oslist.dts F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts
+15:42:16 INFO  : cmd.exe, /C, lopper.bat --enhanced --werror -f -O F:\Project\AES-128-IP\Vitis\.rigel_lopper -i lop-cpu-oslist.dts F:\Project\AES-128-IP\Vitis\platform\hw\sdt\system-top.dts
+15:42:17 INFO  : CPU List generated successfully
+15:42:17 INFO  : Hardware XSA update finished successfully
+15:42:21 INFO  : BSP build will be initiated for Domain standalone_microblaze_0
+15:42:21 INFO  : Generating BSP for the domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:42:21 INFO  : lopper command to reconfigure BSP :empyro.bat reconfig_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:42:21 INFO  : cmd.exe, /C, empyro.bat reconfig_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:42:21 INFO  : Domain reconfigured successfully
+15:42:21 INFO  : Generating BSP for the domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:42:21 INFO  : lopper command to build BSP :empyro.bat build_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:42:21 INFO  : cmd.exe, /C, empyro.bat build_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:42:24 INFO  : Domain build successfully
+15:42:24 INFO  : Generating Export directory
+15:42:24 INFO  : Platform Build Finished successfully.
+15:42:53 INFO  : cmd.exe, /C, empyro.bat validate_bsp -t hello_world -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:42:55 INFO  : Successfully validated template hello_world
+15:42:55 INFO  : lopper command to create baremetal application :empyro.bat create_app --src_dir F:\Project\AES-128-IP\Vitis\app\src -t hello_world -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -n app -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:42:55 INFO  : cmd.exe, /C, empyro.bat validate_bsp -t hello_world -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:42:57 INFO  : Successfully validated template hello_world
+15:42:57 INFO  : cmd.exe, /C, empyro.bat create_app --src_dir F:\Project\AES-128-IP\Vitis\app\src -t hello_world -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -n app -r F:\Project\AES-128-IP\Vitis\_ide\.wsdata\.repo.yaml
+15:43:00 INFO  : [INFO]: Generating Hardware Metadata for hello_world
+15:43:00 INFO  : [INFO]: Generating Linker script for hello_world
+15:43:00 INFO  : [INFO]: Successfully Created Application sources at F:/Project/AES-128-IP/Vitis/app/src
+15:43:00 INFO  : Successfully created Application F:\Project\AES-128-IP\Vitis\app\src
+15:43:00 INFO  : The hardware specification used by project 'F:\Project\AES-128-IP\Vitis\app' is out of sync with the platform. Resource files extracted from the hardware specification will be updated.
+15:43:00 INFO  : The updated bitstream files are copied from platform to folder 'F:\Project\AES-128-IP\Vitis\app\_ide\bitstream' in project 'F:\Project\AES-128-IP\Vitis\app'.
+15:43:00 INFO  : created .gitignore file for the project F:\Project\AES-128-IP\Vitis\app
+15:47:04 INFO  : BSP build will be initiated for Domain standalone_microblaze_0
+15:47:04 INFO  : Generating BSP for the domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:47:04 INFO  : lopper command to reconfigure BSP :empyro.bat reconfig_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:47:04 INFO  : cmd.exe, /C, empyro.bat reconfig_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:47:04 INFO  : Domain reconfigured successfully
+15:47:04 INFO  : Generating BSP for the domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:47:04 INFO  : lopper command to build BSP :empyro.bat build_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:47:04 INFO  : cmd.exe, /C, empyro.bat build_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:47:05 INFO  : Domain build successfully
+15:47:05 INFO  : Generating Export directory
+15:47:05 INFO  : Platform Build Finished successfully.
+15:47:05 INFO  : lopper command to retarget baremetal application :empyro.bat retarget_app -s f:\Project\AES-128-IP\Vitis\app\src -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -b f:\Project\AES-128-IP\Vitis\app\build
+15:47:05 INFO  : cmd.exe, /C, empyro.bat retarget_app -s f:\Project\AES-128-IP\Vitis\app\src -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -b f:\Project\AES-128-IP\Vitis\app\build
+15:47:06 INFO  : [INFO]: Retargeting app
+15:47:06 INFO  : [INFO]: Updating link libraries based on new domain
+15:47:06 INFO  : Successfully retargeted Application f:\Project\AES-128-IP\Vitis\app\src
+15:47:06 INFO  : Initiating build for the app component.
+15:47:06 INFO  : cmd.exe, /C, empyro.bat build_app -s f:\Project\AES-128-IP\Vitis\app\src -b f:\Project\AES-128-IP\Vitis\app\build
+15:47:06 INFO  : Command: cmd.exe /C set CC= && set CXX= && empyro.bat build_app -s f:\Project\AES-128-IP\Vitis\app\src -b f:\Project\AES-128-IP\Vitis\app\build
+15:47:10 ERROR : app build failed. 
+15:47:43 INFO  : BSP build will be initiated for Domain standalone_microblaze_0
+15:47:43 INFO  : Generating BSP for the domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:47:43 INFO  : lopper command to reconfigure BSP :empyro.bat reconfig_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:47:43 INFO  : cmd.exe, /C, empyro.bat reconfig_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:47:43 INFO  : Domain reconfigured successfully
+15:47:43 INFO  : Generating BSP for the domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:47:43 INFO  : lopper command to build BSP :empyro.bat build_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:47:43 INFO  : cmd.exe, /C, empyro.bat build_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:47:44 INFO  : Domain build successfully
+15:47:44 INFO  : Generating Export directory
+15:47:44 INFO  : Platform Build Finished successfully.
+15:47:44 INFO  : lopper command to retarget baremetal application :empyro.bat retarget_app -s f:\Project\AES-128-IP\Vitis\app\src -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -b f:\Project\AES-128-IP\Vitis\app\build
+15:47:44 INFO  : cmd.exe, /C, empyro.bat retarget_app -s f:\Project\AES-128-IP\Vitis\app\src -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -b f:\Project\AES-128-IP\Vitis\app\build
+15:47:44 INFO  : [INFO]: Retargeting app
+15:47:44 INFO  : [INFO]: Updating link libraries based on new domain
+15:47:44 INFO  : Successfully retargeted Application f:\Project\AES-128-IP\Vitis\app\src
+15:47:44 INFO  : Initiating build for the app component.
+15:47:44 INFO  : cmd.exe, /C, empyro.bat build_app -s f:\Project\AES-128-IP\Vitis\app\src -b f:\Project\AES-128-IP\Vitis\app\build
+15:47:44 INFO  : Command: cmd.exe /C set CC= && set CXX= && empyro.bat build_app -s f:\Project\AES-128-IP\Vitis\app\src -b f:\Project\AES-128-IP\Vitis\app\build
+15:47:47 ERROR : app build failed. 
+15:49:01 INFO  : BSP build will be initiated for Domain standalone_microblaze_0
+15:49:01 INFO  : Generating BSP for the domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:49:01 INFO  : lopper command to reconfigure BSP :empyro.bat reconfig_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:49:01 INFO  : cmd.exe, /C, empyro.bat reconfig_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:49:01 INFO  : Domain reconfigured successfully
+15:49:01 INFO  : Generating BSP for the domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:49:01 INFO  : lopper command to build BSP :empyro.bat build_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:49:01 INFO  : cmd.exe, /C, empyro.bat build_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:49:02 INFO  : Domain build successfully
+15:49:02 INFO  : Generating Export directory
+15:49:02 INFO  : Platform Build Finished successfully.
+15:49:02 INFO  : lopper command to retarget baremetal application :empyro.bat retarget_app -s f:\Project\AES-128-IP\Vitis\app\src -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -b f:\Project\AES-128-IP\Vitis\app\build
+15:49:02 INFO  : cmd.exe, /C, empyro.bat retarget_app -s f:\Project\AES-128-IP\Vitis\app\src -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -b f:\Project\AES-128-IP\Vitis\app\build
+15:49:02 INFO  : [INFO]: Retargeting app
+15:49:02 INFO  : [INFO]: Updating link libraries based on new domain
+15:49:02 INFO  : Successfully retargeted Application f:\Project\AES-128-IP\Vitis\app\src
+15:49:02 INFO  : Initiating build for the app component.
+15:49:02 INFO  : cmd.exe, /C, empyro.bat build_app -s f:\Project\AES-128-IP\Vitis\app\src -b f:\Project\AES-128-IP\Vitis\app\build
+15:49:02 INFO  : Command: cmd.exe /C set CC= && set CXX= && empyro.bat build_app -s f:\Project\AES-128-IP\Vitis\app\src -b f:\Project\AES-128-IP\Vitis\app\build
+15:49:06 INFO  : BSP build will be initiated for Domain standalone_microblaze_0
+15:49:06 INFO  : Generating BSP for the domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:49:06 INFO  : lopper command to reconfigure BSP :empyro.bat reconfig_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:49:06 INFO  : cmd.exe, /C, empyro.bat reconfig_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:49:06 INFO  : Domain reconfigured successfully
+15:49:06 INFO  : Generating BSP for the domain F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:49:06 INFO  : lopper command to build BSP :empyro.bat build_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:49:06 INFO  : cmd.exe, /C, empyro.bat build_bsp -d F:\Project\AES-128-IP\Vitis\platform\microblaze_0\standalone_microblaze_0\bsp
+15:49:07 INFO  : Domain build successfully
+15:49:07 INFO  : Generating Export directory
+15:49:07 INFO  : Platform Build Finished successfully.
+15:49:07 INFO  : lopper command to retarget baremetal application :empyro.bat retarget_app -s f:\Project\AES-128-IP\Vitis\app\src -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -b f:\Project\AES-128-IP\Vitis\app\build
+15:49:07 INFO  : cmd.exe, /C, empyro.bat retarget_app -s f:\Project\AES-128-IP\Vitis\app\src -d F:\Project\AES-128-IP\Vitis\platform\export\platform\sw\standalone_microblaze_0 -b f:\Project\AES-128-IP\Vitis\app\build
+15:49:08 INFO  : [INFO]: Retargeting app
+15:49:08 INFO  : [INFO]: Updating link libraries based on new domain
+15:49:08 INFO  : Successfully retargeted Application f:\Project\AES-128-IP\Vitis\app\src
+15:49:08 INFO  : Initiating build for the app component.
+15:49:08 INFO  : cmd.exe, /C, empyro.bat build_app -s f:\Project\AES-128-IP\Vitis\app\src -b f:\Project\AES-128-IP\Vitis\app\build
+15:49:08 INFO  : Command: cmd.exe /C set CC= && set CXX= && empyro.bat build_app -s f:\Project\AES-128-IP\Vitis\app\src -b f:\Project\AES-128-IP\Vitis\app\build
+15:49:49 INFO  : XSDB server has started successfully from frontend.
+15:49:49 INFO  : It has taken  2secs.
+15:49:50 INFO  : Connection to XSDB Server established.
+15:49:50 INFO  : It has taken  1secs.
+15:49:50 INFO  : Done
+15:49:52 INFO  : connect -url tcp:127.0.0.1:3121
+15:49:52 INFO  : bpremove -all
+15:49:53 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty A7-35T 210319B4A283A" && level==0 && jtag_device_ctx=="jsn-Arty A7-35T-210319B4A283A-0362d093-0"}' command is executed.
+15:49:55 INFO  : Device configured successfully with "F:/Project/AES-128-IP/Vitis/app/_ide/bitstream/platform.bit"
+15:49:55 INFO  : configparams mdm-detect-bscan-mask 2
+15:49:55 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Arty A7-35T 210319B4A283A" && jtag_device_ctx=="jsn-Arty A7-35T-210319B4A283A-0362d093-0"}
+15:49:55 INFO  : loadhw -hw F:/Project/AES-128-IP/Vitis/platform/export/platform/hw/platform.xsa  -regs
+15:49:55 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Arty A7-35T 210319B4A283A" && jtag_device_ctx=="jsn-Arty A7-35T-210319B4A283A-0362d093-0"}
+15:49:55 INFO  : rst -system
+15:49:58 INFO  : after 3000
+15:49:58 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent Arty A7-35T 210319B4A283A" && jtag_device_ctx=="jsn-Arty A7-35T-210319B4A283A-0362d093-0"}
+15:49:58 INFO  : rst -processor
+15:49:58 INFO  : dow F:/Project/AES-128-IP/Vitis/app/build/app.elf
+15:49:58 INFO  : con
+15:49:59 INFO  : Testing the connection for 127.0.0.1
+15:50:53 INFO  : connection terminated
+15:50:53 INFO  : connection terminated
+15:50:53 INFO  : scheduling shutdown timer for 2 seconds ...
+15:50:55 INFO  : Terminating Vitis C++ Server
+15:50:55 INFO  : Vitis C++ Server terminated

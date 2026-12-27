@@ -1,0 +1,923 @@
+[
+  {
+    "uri": "file:///f%3A/Project/AES-128-IP/Vitis/app/src/app.c",
+    "owner": "_generated_diagnostic_collection_name_#72e91bce-a868-4faa-9573-173cd9bd8863",
+    "data": [
+      {
+        "code": "pp_file_not_found",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 1,
+            "character": 9
+          },
+          "end": {
+            "line": 1,
+            "character": 23
+          }
+        },
+        "message": "'xil_printf.h' file not found",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 8,
+            "character": 7
+          },
+          "end": {
+            "line": 8,
+            "character": 14
+          }
+        },
+        "message": "Unknown type name 'XTmrCtr'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 13
+          },
+          "end": {
+            "line": 11,
+            "character": 15
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 13
+          },
+          "end": {
+            "line": 15,
+            "character": 15
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 19,
+            "character": 13
+          },
+          "end": {
+            "line": 19,
+            "character": 15
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 24,
+            "character": 48
+          },
+          "end": {
+            "line": 24,
+            "character": 50
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "-Wimplicit-function-declaration",
+        "severity": 2,
+        "range": {
+          "start": {
+            "line": 27,
+            "character": 4
+          },
+          "end": {
+            "line": 27,
+            "character": 14
+          }
+        },
+        "message": "Implicit declaration of function 'xil_printf' is invalid in C99",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 34,
+            "character": 53
+          },
+          "end": {
+            "line": 34,
+            "character": 55
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 34,
+            "character": 59
+          },
+          "end": {
+            "line": 34,
+            "character": 61
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 35,
+            "character": 23
+          },
+          "end": {
+            "line": 35,
+            "character": 25
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 35,
+            "character": 40
+          },
+          "end": {
+            "line": 35,
+            "character": 42
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 37,
+            "character": 4
+          },
+          "end": {
+            "line": 37,
+            "character": 6
+          }
+        },
+        "message": "Use of undeclared identifier 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 38,
+            "character": 4
+          },
+          "end": {
+            "line": 38,
+            "character": 7
+          }
+        },
+        "message": "Use of undeclared identifier 'u32'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "-Wimplicit-function-declaration",
+        "severity": 2,
+        "range": {
+          "start": {
+            "line": 41,
+            "character": 4
+          },
+          "end": {
+            "line": 41,
+            "character": 17
+          }
+        },
+        "message": "Implicit declaration of function 'XTmrCtr_Reset' is invalid in C99",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "-Wimplicit-function-declaration",
+        "severity": 2,
+        "range": {
+          "start": {
+            "line": 42,
+            "character": 4
+          },
+          "end": {
+            "line": 42,
+            "character": 17
+          }
+        },
+        "message": "Implicit declaration of function 'XTmrCtr_Start' is invalid in C99 (fix available)",
+        "source": "clang",
+        "relatedInformation": [
+          {
+            "message": "Did you mean 'XTmrCtr_Reset'?",
+            "location": {
+              "uri": "file:///f%3A/Project/AES-128-IP/Vitis/app/src/app.c",
+              "range": {
+                "start": {
+                  "line": 42,
+                  "character": 4
+                },
+                "end": {
+                  "line": 42,
+                  "character": 17
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "code": "undeclared_var_use",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 43,
+            "character": 22
+          },
+          "end": {
+            "line": 43,
+            "character": 25
+          }
+        },
+        "message": "Use of undeclared identifier 'out'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "-Wimplicit-function-declaration",
+        "severity": 2,
+        "range": {
+          "start": {
+            "line": 44,
+            "character": 4
+          },
+          "end": {
+            "line": 44,
+            "character": 16
+          }
+        },
+        "message": "Implicit declaration of function 'XTmrCtr_Stop' is invalid in C99 (fix available)",
+        "source": "clang",
+        "relatedInformation": [
+          {
+            "message": "Did you mean 'XTmrCtr_Start'?",
+            "location": {
+              "uri": "file:///f%3A/Project/AES-128-IP/Vitis/app/src/app.c",
+              "range": {
+                "start": {
+                  "line": 44,
+                  "character": 4
+                },
+                "end": {
+                  "line": 44,
+                  "character": 16
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "code": "undeclared_var_use",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 45,
+            "character": 4
+          },
+          "end": {
+            "line": 45,
+            "character": 10
+          }
+        },
+        "message": "Use of undeclared identifier 'cycles'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "-Wimplicit-function-declaration",
+        "severity": 2,
+        "range": {
+          "start": {
+            "line": 45,
+            "character": 13
+          },
+          "end": {
+            "line": 45,
+            "character": 29
+          }
+        },
+        "message": "Implicit declaration of function 'XTmrCtr_GetValue' is invalid in C99",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "-Wimplicit-function-declaration",
+        "severity": 2,
+        "range": {
+          "start": {
+            "line": 47,
+            "character": 4
+          },
+          "end": {
+            "line": 47,
+            "character": 14
+          }
+        },
+        "message": "Implicit declaration of function 'xil_printf' is invalid in C99",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "fatal_too_many_errors",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 0,
+            "character": 0
+          },
+          "end": {
+            "line": 0,
+            "character": 0
+          }
+        },
+        "message": "Too many errors emitted, stopping now",
+        "source": "clang",
+        "relatedInformation": []
+      }
+    ]
+  },
+  {
+    "uri": "file:///f%3A/Project/AES-128-IP/Vitis/app/src/aes128.c",
+    "owner": "_generated_diagnostic_collection_name_#72e91bce-a868-4faa-9573-173cd9bd8863",
+    "data": [
+      {
+        "code": "pp_file_not_found",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 0,
+            "character": 9
+          },
+          "end": {
+            "line": 0,
+            "character": 19
+          }
+        },
+        "message": "In included file: 'xil_types.h' file not found",
+        "source": "clang",
+        "relatedInformation": [
+          {
+            "message": "Error occurred here",
+            "location": {
+              "uri": "file:///f%3A/Project/AES-128-IP/Vitis/app/src/aes128.h",
+              "range": {
+                "start": {
+                  "line": 3,
+                  "character": 9
+                },
+                "end": {
+                  "line": 3,
+                  "character": 22
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 6,
+            "character": 21
+          },
+          "end": {
+            "line": 6,
+            "character": 24
+          }
+        },
+        "message": "Unknown type name 'u32'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 6,
+            "character": 39
+          },
+          "end": {
+            "line": 6,
+            "character": 41
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 8
+          },
+          "end": {
+            "line": 10,
+            "character": 11
+          }
+        },
+        "message": "Use of undeclared identifier 'u32'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "-Wimplicit-function-declaration",
+        "severity": 2,
+        "range": {
+          "start": {
+            "line": 14,
+            "character": 8
+          },
+          "end": {
+            "line": 14,
+            "character": 17
+          }
+        },
+        "message": "Implicit declaration of function 'Xil_Out32' is invalid in C99",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 14,
+            "character": 18
+          },
+          "end": {
+            "line": 14,
+            "character": 33
+          }
+        },
+        "message": "Use of undeclared identifier 'XPAR_AES128_IP_0_BASEADDR'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 14,
+            "character": 52
+          },
+          "end": {
+            "line": 14,
+            "character": 56
+          }
+        },
+        "message": "Use of undeclared identifier 'word'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 20
+          },
+          "end": {
+            "line": 18,
+            "character": 23
+          }
+        },
+        "message": "Unknown type name 'u32'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 32
+          },
+          "end": {
+            "line": 18,
+            "character": 34
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 22,
+            "character": 8
+          },
+          "end": {
+            "line": 22,
+            "character": 11
+          }
+        },
+        "message": "Use of undeclared identifier 'u32'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 23,
+            "character": 27
+          },
+          "end": {
+            "line": 23,
+            "character": 29
+          }
+        },
+        "message": "Use of undeclared identifier 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use_suggest",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 23,
+            "character": 31
+          },
+          "end": {
+            "line": 23,
+            "character": 35
+          }
+        },
+        "message": "Use of undeclared identifier 'word'; did you mean 'for'? (fix available)",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "expected_expression",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 23,
+            "character": 31
+          },
+          "end": {
+            "line": 23,
+            "character": 35
+          }
+        },
+        "message": "Expected expression",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 24,
+            "character": 27
+          },
+          "end": {
+            "line": 24,
+            "character": 29
+          }
+        },
+        "message": "Use of undeclared identifier 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use_suggest",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 24,
+            "character": 31
+          },
+          "end": {
+            "line": 24,
+            "character": 35
+          }
+        },
+        "message": "Use of undeclared identifier 'word'; did you mean 'for'? (fix available)",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "expected_expression",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 24,
+            "character": 31
+          },
+          "end": {
+            "line": 24,
+            "character": 35
+          }
+        },
+        "message": "Expected expression",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 25,
+            "character": 27
+          },
+          "end": {
+            "line": 25,
+            "character": 29
+          }
+        },
+        "message": "Use of undeclared identifier 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use_suggest",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 25,
+            "character": 31
+          },
+          "end": {
+            "line": 25,
+            "character": 35
+          }
+        },
+        "message": "Use of undeclared identifier 'word'; did you mean 'for'? (fix available)",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "expected_expression",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 25,
+            "character": 31
+          },
+          "end": {
+            "line": 25,
+            "character": 35
+          }
+        },
+        "message": "Expected expression",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "undeclared_var_use",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 26,
+            "character": 27
+          },
+          "end": {
+            "line": 26,
+            "character": 29
+          }
+        },
+        "message": "Use of undeclared identifier 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "fatal_too_many_errors",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 0,
+            "character": 0
+          },
+          "end": {
+            "line": 0,
+            "character": 0
+          }
+        },
+        "message": "Too many errors emitted, stopping now",
+        "source": "clang",
+        "relatedInformation": []
+      }
+    ]
+  },
+  {
+    "uri": "file:///errors_without_file",
+    "owner": "app::build",
+    "data": [
+      {
+        "message": "[ERROR] app build failed. ",
+        "range": {
+          "start": {
+            "line": 0,
+            "character": 0
+          },
+          "end": {
+            "line": 0,
+            "character": 0
+          }
+        },
+        "severity": 1,
+        "source": "app::build"
+      },
+      {
+        "message": "[ERROR] collect2.exe: error: ld returned 1 exit status",
+        "range": {
+          "start": {
+            "line": 0,
+            "character": 0
+          },
+          "end": {
+            "line": 0,
+            "character": 0
+          }
+        },
+        "severity": 1,
+        "source": "app::build"
+      }
+    ]
+  },
+  {
+    "uri": "file:///f%3A/Project/AES-128-IP/Vitis/app/src/aes128.h",
+    "owner": "_generated_diagnostic_collection_name_#72e91bce-a868-4faa-9573-173cd9bd8863",
+    "data": [
+      {
+        "code": "pp_file_not_found",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 3,
+            "character": 9
+          },
+          "end": {
+            "line": 3,
+            "character": 22
+          }
+        },
+        "message": "'xil_types.h' file not found",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 22,
+            "character": 26
+          },
+          "end": {
+            "line": 22,
+            "character": 28
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 23,
+            "character": 26
+          },
+          "end": {
+            "line": 23,
+            "character": 28
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 23,
+            "character": 37
+          },
+          "end": {
+            "line": 23,
+            "character": 39
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 24,
+            "character": 26
+          },
+          "end": {
+            "line": 24,
+            "character": 28
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      },
+      {
+        "code": "unknown_typename",
+        "severity": 1,
+        "range": {
+          "start": {
+            "line": 24,
+            "character": 37
+          },
+          "end": {
+            "line": 24,
+            "character": 39
+          }
+        },
+        "message": "Unknown type name 'u8'",
+        "source": "clang",
+        "relatedInformation": []
+      }
+    ]
+  }
+]

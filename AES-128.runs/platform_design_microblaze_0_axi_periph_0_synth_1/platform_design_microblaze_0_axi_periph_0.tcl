@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0.tcl"
+  variable script "F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0.tcl"
   variable category "vivado_synth"
 }
 
@@ -57,69 +57,75 @@ if {$::dispatch::connected} {
 
 OPTRACE "platform_design_microblaze_0_axi_periph_0_synth_1" START { ROLLUP_AUTO }
 set_param general.usePosixSpawnForFork 1
-set_param bd.open.in_stealth_mode 1
+set_param chipscope.maxJobs 3
 set_param project.vivado.isBlockSynthRun true
 set_msg_config -msgmgr_mode ooc_run
 OPTRACE "Creating in-memory project" START { }
-create_project -in_memory -part xc7a100tcsg324-1
+create_project -in_memory -part xc7a35ticsg324-1L
 
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
-set_property webtalk.parent_dir {F:/Project/AES-128 - IP/AES-128.cache/wt} [current_project]
-set_property parent.project_path {F:/Project/AES-128 - IP/AES-128.xpr} [current_project]
+set_property webtalk.parent_dir F:/Project/AES-128-IP/AES-128.cache/wt [current_project]
+set_property parent.project_path F:/Project/AES-128-IP/AES-128.xpr [current_project]
 set_property XPM_LIBRARIES {XPM_CDC XPM_FIFO XPM_MEMORY} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
-set_property board_part digilentinc.com:arty-a7-100:part0:1.1 [current_project]
-set_property ip_output_repo {f:/Project/AES-128 - IP/AES-128.cache/ip} [current_project]
+set_property board_part digilentinc.com:arty-a7-35:part0:1.0 [current_project]
+set_property ip_output_repo f:/Project/AES-128-IP/AES-128.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_ip -quiet {{F:/Project/AES-128 - IP/AES-128.srcs/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0.xci}}
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_1/bd_1f42_psr_aclk_0_board.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_2/bd_1f42_arinsw_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_3/bd_1f42_rinsw_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_4/bd_1f42_awinsw_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_5/bd_1f42_winsw_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_6/bd_1f42_binsw_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_7/bd_1f42_aroutsw_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_8/bd_1f42_routsw_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_9/bd_1f42_awoutsw_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_10/bd_1f42_woutsw_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_11/bd_1f42_boutsw_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_12/bd_1f42_arni_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_13/bd_1f42_rni_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_14/bd_1f42_awni_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_15/bd_1f42_wni_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_16/bd_1f42_bni_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_20/bd_1f42_s00a2s_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_21/bd_1f42_sarn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_22/bd_1f42_srn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_23/bd_1f42_sawn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_24/bd_1f42_swn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_25/bd_1f42_sbn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_26/bd_1f42_m00s2a_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_27/bd_1f42_m00arn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_28/bd_1f42_m00rn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_29/bd_1f42_m00awn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_30/bd_1f42_m00wn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_31/bd_1f42_m00bn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_33/bd_1f42_m01s2a_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_34/bd_1f42_m01arn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_35/bd_1f42_m01rn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_36/bd_1f42_m01awn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_37/bd_1f42_m01wn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_38/bd_1f42_m01bn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_40/bd_1f42_m02s2a_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_41/bd_1f42_m02arn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_42/bd_1f42_m02rn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_43/bd_1f42_m02awn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_44/bd_1f42_m02wn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_45/bd_1f42_m02bn_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/smartconnect.xdc}}]
+read_ip -quiet F:/Project/AES-128-IP/AES-128.srcs/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0.xci
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_1/bd_1f42_psr_aclk_0_board.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_2/bd_1f42_arinsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_3/bd_1f42_rinsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_4/bd_1f42_awinsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_5/bd_1f42_winsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_6/bd_1f42_binsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_7/bd_1f42_aroutsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_8/bd_1f42_routsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_9/bd_1f42_awoutsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_10/bd_1f42_woutsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_11/bd_1f42_boutsw_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_12/bd_1f42_arni_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_13/bd_1f42_rni_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_14/bd_1f42_awni_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_15/bd_1f42_wni_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_16/bd_1f42_bni_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_20/bd_1f42_s00a2s_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_21/bd_1f42_sarn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_22/bd_1f42_srn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_23/bd_1f42_sawn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_24/bd_1f42_swn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_25/bd_1f42_sbn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_26/bd_1f42_m00s2a_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_27/bd_1f42_m00arn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_28/bd_1f42_m00rn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_29/bd_1f42_m00awn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_30/bd_1f42_m00wn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_31/bd_1f42_m00bn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_33/bd_1f42_m01s2a_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_34/bd_1f42_m01arn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_35/bd_1f42_m01rn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_36/bd_1f42_m01awn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_37/bd_1f42_m01wn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_38/bd_1f42_m01bn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_40/bd_1f42_m02s2a_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_41/bd_1f42_m02arn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_42/bd_1f42_m02rn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_43/bd_1f42_m02awn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_44/bd_1f42_m02wn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_45/bd_1f42_m02bn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_47/bd_1f42_m03s2a_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_48/bd_1f42_m03arn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_49/bd_1f42_m03rn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_50/bd_1f42_m03awn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_51/bd_1f42_m03wn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/ip/ip_52/bd_1f42_m03bn_0_ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/ooc.xdc]
+set_property used_in_implementation false [get_files -all f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/smartconnect.xdc]
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -135,14 +141,14 @@ set_property used_in_implementation false [get_files dont_touch.xdc]
 set_param ips.enableIPCacheLiteLoad 1
 OPTRACE "Configure IP Cache" START { }
 
-set cacheID [config_ip_cache -export -no_bom  -dir {F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1} -new_name platform_design_microblaze_0_axi_periph_0 -ip [get_ips platform_design_microblaze_0_axi_periph_0]]
+set cacheID [config_ip_cache -export -no_bom  -dir F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1 -new_name platform_design_microblaze_0_axi_periph_0 -ip [get_ips platform_design_microblaze_0_axi_periph_0]]
 
 OPTRACE "Configure IP Cache" END { }
 if { $cacheID == "" } {
 close [open __synthesis_is_running__ w]
 
 OPTRACE "synth_design" START { }
-synth_design -top platform_design_microblaze_0_axi_periph_0 -part xc7a100tcsg324-1 -incremental_mode off -mode out_of_context
+synth_design -top platform_design_microblaze_0_axi_periph_0 -part xc7a35ticsg324-1L -incremental_mode off -mode out_of_context
 OPTRACE "synth_design" END { }
 OPTRACE "Write IP Cache" START { }
 
@@ -190,32 +196,32 @@ generate_parallel_reports -reports { "report_utilization -file platform_design_m
 OPTRACE "synth reports" END { }
 
 if { [catch {
-  file copy -force {F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0.dcp} {f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0.dcp}
+  file copy -force F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0.dcp f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0.dcp
 } _RESULT ] } { 
   send_msg_id runtcl-3 status "ERROR: Unable to successfully create or copy the sub-design checkpoint file."
   error "ERROR: Unable to successfully create or copy the sub-design checkpoint file."
 }
 
 if { [catch {
-  write_verilog -force -mode synth_stub {f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.v}
+  write_verilog -force -mode synth_stub f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.v
 } _RESULT ] } { 
   puts "CRITICAL WARNING: Unable to successfully create a Verilog synthesis stub for the sub-design. This may lead to errors in top level synthesis of the design. Error reported: $_RESULT"
 }
 
 if { [catch {
-  write_vhdl -force -mode synth_stub {f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.vhdl}
+  write_vhdl -force -mode synth_stub f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.vhdl
 } _RESULT ] } { 
   puts "CRITICAL WARNING: Unable to successfully create a VHDL synthesis stub for the sub-design. This may lead to errors in top level synthesis of the design. Error reported: $_RESULT"
 }
 
 if { [catch {
-  write_verilog -force -mode funcsim {f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_sim_netlist.v}
+  write_verilog -force -mode funcsim f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_sim_netlist.v
 } _RESULT ] } { 
   puts "CRITICAL WARNING: Unable to successfully create the Verilog functional simulation sub-design file. Post-Synthesis Functional Simulation with this file may not be possible or may give incorrect results. Error reported: $_RESULT"
 }
 
 if { [catch {
-  write_vhdl -force -mode funcsim {f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_sim_netlist.vhdl}
+  write_vhdl -force -mode funcsim f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_sim_netlist.vhdl
 } _RESULT ] } { 
   puts "CRITICAL WARNING: Unable to successfully create the VHDL functional simulation sub-design file. Post-Synthesis Functional Simulation with this file may not be possible or may give incorrect results. Error reported: $_RESULT"
 }
@@ -225,32 +231,32 @@ if { [catch {
 
 
 if { [catch {
-  file copy -force {F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0.dcp} {f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0.dcp}
+  file copy -force F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0.dcp f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0.dcp
 } _RESULT ] } { 
   send_msg_id runtcl-3 status "ERROR: Unable to successfully create or copy the sub-design checkpoint file."
   error "ERROR: Unable to successfully create or copy the sub-design checkpoint file."
 }
 
 if { [catch {
-  file rename -force {F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0_stub.v} {f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.v}
+  file rename -force F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0_stub.v f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.v
 } _RESULT ] } { 
   puts "CRITICAL WARNING: Unable to successfully create a Verilog synthesis stub for the sub-design. This may lead to errors in top level synthesis of the design. Error reported: $_RESULT"
 }
 
 if { [catch {
-  file rename -force {F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0_stub.vhdl} {f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.vhdl}
+  file rename -force F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0_stub.vhdl f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.vhdl
 } _RESULT ] } { 
   puts "CRITICAL WARNING: Unable to successfully create a VHDL synthesis stub for the sub-design. This may lead to errors in top level synthesis of the design. Error reported: $_RESULT"
 }
 
 if { [catch {
-  file rename -force {F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0_sim_netlist.v} {f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_sim_netlist.v}
+  file rename -force F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0_sim_netlist.v f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_sim_netlist.v
 } _RESULT ] } { 
   puts "CRITICAL WARNING: Unable to successfully create the Verilog functional simulation sub-design file. Post-Synthesis Functional Simulation with this file may not be possible or may give incorrect results. Error reported: $_RESULT"
 }
 
 if { [catch {
-  file rename -force {F:/Project/AES-128 - IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0_sim_netlist.vhdl} {f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_sim_netlist.vhdl}
+  file rename -force F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/platform_design_microblaze_0_axi_periph_0_sim_netlist.vhdl f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_sim_netlist.vhdl
 } _RESULT ] } { 
   puts "CRITICAL WARNING: Unable to successfully create the VHDL functional simulation sub-design file. Post-Synthesis Functional Simulation with this file may not be possible or may give incorrect results. Error reported: $_RESULT"
 }
@@ -258,15 +264,15 @@ if { [catch {
 close [open .end.used_ip_cache.rst w]
 }; # end if cacheID 
 
-if {[file isdir {F:/Project/AES-128 - IP/AES-128.ip_user_files/ip/platform_design_microblaze_0_axi_periph_0}]} {
+if {[file isdir F:/Project/AES-128-IP/AES-128.ip_user_files/ip/platform_design_microblaze_0_axi_periph_0]} {
   catch { 
-    file copy -force {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.v}} {F:/Project/AES-128 - IP/AES-128.ip_user_files/ip/platform_design_microblaze_0_axi_periph_0}
+    file copy -force f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.v F:/Project/AES-128-IP/AES-128.ip_user_files/ip/platform_design_microblaze_0_axi_periph_0
   }
 }
 
-if {[file isdir {F:/Project/AES-128 - IP/AES-128.ip_user_files/ip/platform_design_microblaze_0_axi_periph_0}]} {
+if {[file isdir F:/Project/AES-128-IP/AES-128.ip_user_files/ip/platform_design_microblaze_0_axi_periph_0]} {
   catch { 
-    file copy -force {{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.vhdl}} {F:/Project/AES-128 - IP/AES-128.ip_user_files/ip/platform_design_microblaze_0_axi_periph_0}
+    file copy -force f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.vhdl F:/Project/AES-128-IP/AES-128.ip_user_files/ip/platform_design_microblaze_0_axi_periph_0
   }
 }
 file delete __synthesis_is_running__

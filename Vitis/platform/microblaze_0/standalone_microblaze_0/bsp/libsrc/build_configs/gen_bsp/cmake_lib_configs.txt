@@ -17,7 +17,7 @@
 -- Build files have been written to: F:/Project/AES-128-IP/Vitis/platform/microblaze_0/standalone_microblaze_0/bsp/libsrc/build_configs/gen_bsp
 -- Cache values
 // BOARD
-BOARD:STRING=arty-a7-100
+BOARD:STRING=arty-a7-35
 
 // Choose the type of build, options are: None Debug Release RelWithDebInfo MinSizeRel ...
 CMAKE_BUILD_TYPE:STRING=
@@ -44,7 +44,7 @@ CMAKE_SPECS_FILE:STRING=F:/Project/AES-128-IP/Vitis/platform/microblaze_0/standa
 CMAKE_TOOLCHAIN_FILE:FILEPATH=F:/Project/AES-128-IP/Vitis/platform/microblaze_0/standalone_microblaze_0/bsp/microblaze_toolchain.cmake
 
 // Device Id
-DEVICE_ID:STRING=7a100t
+DEVICE_ID:STRING=7a35ti
 
 // Number of slrs
 NUMBER_OF_SLRS:STRING=0x1
@@ -53,7 +53,7 @@ NUMBER_OF_SLRS:STRING=0x1
 SCUGIC_DIR:PATH=SCUGIC_DIR-NOTFOUND
 
 // Speed Grade
-SPEED_GRADE:STRING=1
+SPEED_GRADE:STRING=1L
 
 // sub dir list
 SUBDIR_LIST:STRING=ALL
@@ -77,7 +77,7 @@ TOOLCHAIN_EXTRA_C_FLAGS:STRING= -O2 -g -ffunction-sections -fdata-sections -Wall
 XILTIMER_en_interval_timer:BOOL=OFF
 
 // This parameter is used to select specific timer for sleep functionality
-XILTIMER_sleep_timer:STRING=Default
+XILTIMER_sleep_timer:STRING=Default;
 
 // This parameter is used to select specific timer for tick functionality
 XILTIMER_tick_timer:STRING=None

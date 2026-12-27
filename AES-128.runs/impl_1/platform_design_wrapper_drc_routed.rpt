@@ -1,12 +1,12 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-| Date         : Thu Dec 17 23:25:14 2026
+| Date         : Sun Dec 27 15:31:24 2026
 | Host         : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
 | Command      : report_drc -file platform_design_wrapper_drc_routed.rpt -pb platform_design_wrapper_drc_routed.pb -rpx platform_design_wrapper_drc_routed.rpx
 | Design       : platform_design_wrapper
-| Device       : xc7a100tcsg324-1
-| Speed File   : -1
+| Device       : xc7a35ticsg324-1L
+| Speed File   : -1L
 | Design State : Fully Routed
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -49,22 +49,22 @@ Related violations: <none>
 
 RTSTAT-10#1 Warning
 No routable loads  
-20 net(s) have no routable loads. The problem bus(es) and/or net(s) are platform_design_i/microblaze_0_axi_periph/inst/m00_nodes/m00_ar_node/inst/mi_handler_m_sc_areset_pipe,
+25 net(s) have no routable loads. The problem bus(es) and/or net(s) are platform_design_i/microblaze_0_axi_periph/inst/m00_nodes/m00_ar_node/inst/mi_handler_m_sc_areset_pipe,
 platform_design_i/microblaze_0_axi_periph/inst/m00_nodes/m00_aw_node/inst/mi_handler_m_sc_areset_pipe,
+platform_design_i/microblaze_0_axi_periph/inst/m00_nodes/m00_b_node/inst/mi_handler_m_sc_areset_pipe,
 platform_design_i/microblaze_0_axi_periph/inst/m00_nodes/m00_r_node/inst/mi_handler_m_sc_areset_pipe,
-platform_design_i/microblaze_0_axi_periph/inst/m01_nodes/m01_ar_node/inst/mi_handler_m_sc_areset_pipe,
-platform_design_i/microblaze_0_axi_periph/inst/m01_nodes/m01_aw_node/inst/mi_handler_m_sc_areset_pipe,
-platform_design_i/microblaze_0_axi_periph/inst/m01_nodes/m01_b_node/inst/mi_handler_m_sc_areset_pipe,
-platform_design_i/microblaze_0_axi_periph/inst/m01_nodes/m01_r_node/inst/mi_handler_m_sc_areset_pipe,
+platform_design_i/microblaze_0_axi_periph/inst/m00_nodes/m00_w_node/inst/mi_handler_m_sc_areset_pipe,
 platform_design_i/microblaze_0_axi_periph/inst/m01_nodes/m01_w_node/inst/mi_handler_m_sc_areset_pipe,
 platform_design_i/microblaze_0_axi_periph/inst/m02_nodes/m02_aw_node/inst/mi_handler_m_sc_areset_pipe,
 platform_design_i/microblaze_0_axi_periph/inst/m02_nodes/m02_b_node/inst/mi_handler_m_sc_areset_pipe,
+platform_design_i/microblaze_0_axi_periph/inst/m02_nodes/m02_r_node/inst/mi_handler_m_sc_areset_pipe,
 platform_design_i/microblaze_0_axi_periph/inst/m02_nodes/m02_w_node/inst/mi_handler_m_sc_areset_pipe,
-platform_design_i/microblaze_0_axi_periph/inst/s00_nodes/s00_ar_node/inst/mi_handler_m_sc_areset_pipe,
+platform_design_i/microblaze_0_axi_periph/inst/m03_nodes/m03_ar_node/inst/mi_handler_m_sc_areset_pipe,
+platform_design_i/microblaze_0_axi_periph/inst/m03_nodes/m03_aw_node/inst/mi_handler_m_sc_areset_pipe,
 platform_design_i/microblaze_0_axi_periph/inst/s00_nodes/s00_aw_node/inst/mi_handler_m_sc_areset_pipe,
 platform_design_i/microblaze_0_axi_periph/inst/s00_nodes/s00_b_node/inst/mi_handler_m_sc_areset_pipe,
-platform_design_i/microblaze_0_axi_periph/inst/s00_nodes/s00_r_node/inst/mi_handler_m_sc_areset_pipe
- (the first 15 of 20 listed nets/buses).
+platform_design_i/microblaze_0_axi_periph/inst/s00_nodes/s00_w_node/inst/mi_handler_m_sc_areset_pipe
+ (the first 15 of 25 listed nets/buses).
 Related violations: <none>
 
 

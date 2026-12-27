@@ -1,4 +1,4 @@
-set_property SRC_FILE_INFO {cfile:{f:/Project/AES-128 - IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_mdm_1_0/platform_design_mdm_1_0.xdc} rfile:../../../AES-128.gen/sources_1/bd/platform_design/ip/platform_design_mdm_1_0/platform_design_mdm_1_0.xdc id:1 order:LATE scoped_inst:U0} [current_design]
+set_property SRC_FILE_INFO {cfile:f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_mdm_1_0/platform_design_mdm_1_0.xdc rfile:../../../AES-128.gen/sources_1/bd/platform_design/ip/platform_design_mdm_1_0/platform_design_mdm_1_0.xdc id:1 order:LATE scoped_inst:U0} [current_design]
 current_instance U0
 set_property src_info {type:SCOPED_XDC file:1 line:12 export:INPUT save:INPUT read:READ} [current_design]
 create_waiver -internal -scoped -user mdm -tags 12436 -type CDC -id CDC-10 -description "Debug protocol ensures stable signals" -from [get_pins -quiet MDM_Core_I1/JTAG_CONTROL_I/Debug_SYS_Rst_i_reg/C]
