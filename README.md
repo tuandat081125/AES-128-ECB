@@ -1,13 +1,13 @@
 # AES-128 ECB IP Core (Vivado + MicroBlaze/Vitis)
 
-Lõi mã hóa/giải mã **AES-128 (chế độ ECB)** viết bằng SystemVerilog, đóng gói thành IP có giao diện **AXI4-Lite slave** kèm ngắt. Dự án gồm:
+Lõi mã hóa/giải mã **AES-128 (chế độ ECB)** viết bằng SystemVerilog, đóng gói thành IP có giao diện **AXI4-Lite slave**. Dự án gồm:
 
 - **RTL** của lõi AES-128 (mã hóa + giải mã, tự mở rộng khóa).
 - **Wrapper AXI4-Lite** (`aes128_ip`) để gắn vào Block Design.
 - **Testbench SystemVerilog** (kiểu UVM-lite: generator, driver, monitor, scoreboard) và testbench dùng **AXI VIP**.
-- **Ứng dụng Vitis (C)** chạy trên MicroBlaze, điều khiển IP qua UART + ngắt và kiểm tra bằng vector chuẩn FIPS-197.
+- **Ứng dụng Vitis (C)** chạy trên MicroBlaze, điều khiển IP qua AXI4-Lite, đo số chu kỳ bằng AXI Timer và in kết quả kiểm tra vector chuẩn FIPS-197 qua UART.
 
-> Công cụ: Vivado / Vitis **2025.2**. Part mục tiêu: **xc7a100tcsg324-1** (Artix-7) (Board Arty A7-35). Clock hệ thống: **100 MHz**.
+> Công cụ: Vivado / Vitis **2025.2**. Part mục tiêu: **xc7a35ticsg324-1L** (Artix-7). Board: **Arty A7-35T**. Clock hệ thống: **100 MHz**.
 
 ---
 
@@ -16,9 +16,9 @@ Lõi mã hóa/giải mã **AES-128 (chế độ ECB)** viết bằng SystemVeril
 - AES-128, khối 128 bit, khóa 128 bit, chế độ ECB.
 - Mã hóa và giải mã chọn bằng bit `inv`.
 - Mở rộng khóa (Key Expansion) tích hợp sẵn, thực hiện lại ở mỗi lần `start`.
-- Datapath lặp theo vòng (round-iterative): dùng chung một bộ SubBytes/ShiftRows/MixColumns cho cả 10 vòng, điều khiển bằng FSM.
+- Datapath lặp theo vòng (round-iterative): tái sử dụng phần cứng qua các vòng, điều khiển bằng FSM.
 - Handshake `start` / `busy` / `data_out_ready`.
-- Giao diện AXI4-Lite 32 bit, có ngắt `interrupt` (bật/tắt và xóa bằng thanh ghi).
+- Giao diện AXI4-Lite 32 bit, phần mềm thăm dò cờ `done` trong thanh ghi `STATUS`.
 
 ---
 
@@ -32,7 +32,7 @@ Chỉ liệt kê các thư mục/tệp quan trọng (đã bỏ qua file sinh t�
 │   ├── sources_1/
 │   │   ├── new/                      # RTL
 │   │   │   ├── aes128.sv             # Lõi AES-128 (datapath + FSM)
-│   │   │   ├── aes128_axi_slave.sv   # AXI4-Lite slave + thanh ghi + ngắt
+│   │   │   ├── aes128_axi_slave.sv   # AXI4-Lite slave + thanh ghi điều khiển và trạng thái
 │   │   │   ├── aes128_ip.v           # Top wrapper của IP (đóng gói IP)
 │   │   │   ├── sbox.sv / inv_sbox.sv         # S-box / Inverse S-box (ROM)
 │   │   │   ├── sub_bytes.sv / inv_sub_bytes.sv
@@ -42,7 +42,7 @@ Chỉ liệt kê các thư mục/tệp quan trọng (đã bỏ qua file sinh t�
 │   │   │   ├── rot_word.sv           # RotWord cho Key Expansion
 │   │   │   └── add_rcon.sv           # Cộng Rcon cho Key Expansion
 │   │   └── bd/
-│   │       ├── platform_design/      # BD hệ thống: MicroBlaze + AES IP + UARTLite + INTC
+│   │       ├── platform_design/      # BD hệ thống: MicroBlaze + AES IP + UARTLite + Timer + INTC
 │   │       └── verification_design/  # BD mô phỏng: AXI VIP master + AES IP
 │   ├── sim_1/new/                    # Testbench
 │   │   ├── tb_aes128.sv              # Testbench theo lớp, so sánh cả trạng thái nội bộ từng vòng
@@ -54,7 +54,7 @@ Chỉ liệt kê các thư mục/tệp quan trọng (đã bỏ qua file sinh t�
 ├── Vitis/
 │   ├── platform/                     # Platform xuất từ XSA (standalone, MicroBlaze)
 │   └── app/src/                      # Ứng dụng C
-│       ├── app.c                     # Main: UART + INTC + test AES
+│       ├── app.c                     # Main: kiểm tra AES, đo chu kỳ và in kết quả qua UART
 │       ├── aes128.c / aes128.h       # Driver mức thanh ghi cho AES IP
 │       └── platform.c / platform.h
 └── Backup/sources_1/                 # Bản sao lưu RTL và verification BD
@@ -69,7 +69,7 @@ Chỉ liệt kê các thư mục/tệp quan trọng (đã bỏ qua file sinh t�
 | Cổng | Hướng | Mô tả |
 |---|---|---|
 | `clk` | in | Clock |
-| `rst` | in | Reset **tích cực mức thấp** |
+| `rst` | in | Reset đồng bộ, **tích cực mức thấp** |
 | `inv` | in | `0` = mã hóa, `1` = giải mã |
 | `data_in[0:127]` | in | Bản rõ / bản mã đầu vào |
 | `key[0:127]` | in | Khóa 128 bit |
@@ -87,7 +87,7 @@ Lưu ý: các bus dùng thứ tự bit `[0:127]` (bit 0 là MSB), khác với th
    - `ROUND0`: AddRoundKey ban đầu.
    - `ROUND1TO9`: SubBytes → ShiftRows → MixColumns → AddRoundKey.
    - `ROUND10`: SubBytes → ShiftRows → AddRoundKey (không MixColumns).
-   - Giải mã dùng đường nghịch đảo (InvShiftRows → InvSubBytes → AddRoundKey → InvMixColumns) với round key lấy theo thứ tự ngược.
+   - Giải mã dùng đường nghịch đảo (InvShiftRows → InvSubBytes → AddRoundKey → InvMixColumns) với round key lấy theo thứ tự ngược. Vòng cuối bỏ InvMixColumns.
 
 ### Wrapper `aes128_axi_slave` / `aes128_ip`
 
@@ -103,39 +103,32 @@ Offset tính theo byte so với địa chỉ cơ sở của IP.
 
 | Offset | Tên | Quyền | Mô tả |
 |---|---|---|---|
-| `0x00` | `CTRL` | RW | `[0]` start (tự xóa, dạng xung) · `[1]` inv (0: mã hóa, 1: giải mã) · `[2]` irq_en · `[3]` irq_rst |
+| `0x00` | `CTRL` | RW | `[0]` start (dạng xung) · `[1]` inv (0: mã hóa, 1: giải mã) · `[31:2]` dự phòng |
 | `0x04` | `STATUS` | RO | `[0]` done · `[1]` busy |
 | `0x10 – 0x1C` | `KEY` | WO | Khóa 128 bit. `0x10` = bit `[127:96]`, `0x1C` = bit `[31:0]` |
 | `0x20 – 0x2C` | `DATA_IN` | RW | Dữ liệu vào. `0x20` = bit `[127:96]` |
 | `0x30 – 0x3C` | `DATA_OUT` | RO | Dữ liệu ra. `0x30` = bit `[127:96]` |
 
-Ngắt:
-
-```
-interrupt = done & irq_en & ~irq_rst & ~start
-```
-
-Ghi `CTRL[3]` (irq_rst) để hạ ngắt sau khi đã xử lý.
+Ghi `CTRL = 0x1` để mã hóa hoặc `CTRL = 0x3` để giải mã. Phần mềm đọc `STATUS` đến khi `done = 1` hoặc hết số lần chờ cho phép. Khi hoàn thành, đọc bốn từ `DATA_OUT`.
 
 ### Địa chỉ cơ sở
 
 | Môi trường | Base address |
 |---|---|
 | `verification_design` (AXI VIP) | `0xC0000000` |
-| `platform_design` (MicroBlaze) | `0x44A00000` (hằng số `AES_BASE` trong `app.c`; **hãy đối chiếu với Address Editor**) |
+| `platform_design` (MicroBlaze) | Theo **Address Editor** của `platform_design` và cấu hình phần cứng xuất sang Vitis |
 
 ---
 
 ## Hệ thống nhúng (`platform_design`)
 
-Block Design gồm: MicroBlaze + LMB BRAM (local memory), MDM (debug), `aes128_ip`, AXI UARTLite, AXI Interrupt Controller, AXI Interconnect, Processor System Reset, clock 100 MHz.
+Block Design gồm: MicroBlaze + LMB BRAM (local memory), MDM (debug), `aes128_ip`, AXI UARTLite, AXI Timer, AXI Interrupt Controller, AXI SmartConnect, Processor System Reset và Clocking Wizard (100 MHz).
 
-Ngắt vào INTC (qua Concat):
-
-| ID | Nguồn |
+| Ngoại vi | Cơ chế xử lý |
 |---|---|
-| 0 | UARTLite (nhận ký tự) |
-| 1 | AES IP |
+| AXI UARTLite | Kết nối ngắt tới INTC, truyền kết quả qua UART |
+| AXI Timer | Kết nối ngắt tới INTC, đo số chu kỳ |
+| AES IP | Không có chân ngắt, MicroBlaze thăm dò `STATUS.done` |
 
 ---
 
@@ -143,15 +136,15 @@ Ngắt vào INTC (qua Concat):
 
 Luồng chạy của `app.c`:
 
-1. Khởi tạo UARTLite và INTC, đăng ký handler cho UART (ID 0) và AES (ID 1).
-2. Chờ ký tự `s` từ UART (đặt cờ `start_req`).
-3. Khi nhận `s`: chạy `aes_test` mã hóa rồi giải mã với vector **FIPS-197 Appendix C.1**:
+1. Khởi tạo hệ thống và các ngoại vi phục vụ kiểm thử.
+2. Nạp khóa bằng `aes128_set_key`.
+3. Gọi `aes128_encrypt` rồi `aes128_decrypt` với vector **FIPS-197 Appendix C.1**:
    - Key: `000102030405060708090a0b0c0d0e0f`
    - Plaintext: `00112233445566778899aabbccddeeff`
    - Ciphertext: `69c4e0d86a7b0430d8cdb78070b4c55a`
-4. In ra UART kết quả và `PASS` / `FAIL`.
+4. Đo số chu kỳ bằng AXI Timer, đối chiếu kết quả và in `PASS` / `FAIL` qua UART.
 
-Driver (`aes128.h/.c`): `AES_LoadKey`, `AES_LoadDIN`, `AES_ReadDOUT`, `AES_ReadSTATUS`, `AES_WriteCTRL`, `AES_SetCTRL`, `AES_ReadCTRL`.
+Driver (`aes128.h/.c`) điều khiển IP qua các thanh ghi `KEY`, `DATA_IN`, `CTRL`, `STATUS` và `DATA_OUT`.
 
 ---
 
@@ -169,27 +162,24 @@ Trong **Simulation Sources**, chọn top module rồi **Run Behavioral Simulatio
 | Top | Mục đích | Kết quả mong đợi |
 |---|---|---|
 | `tb_aes128_raw` | Chạy nhanh một vector mã hóa | In `data_out` khi xong |
-| `tb_aes128` | Kiểm tra theo lớp: so sánh `data_out` và từng bước nội bộ (SubBytes, ShiftRows, MixColumns, AddRoundKey, round key) với mô hình tham chiếu | Báo `PASS=… FAIL=…` của hai scoreboard |
-| `aes128_vip_sim` | Kiểm tra end-to-end qua AXI4-Lite (ghi key/data, start, chờ ngắt, đọc kết quả, giải mã lại) | `Data encryption match` / `Data decryption match` |
+| `tb_aes128` | So sánh `data_out` với mô hình tham chiếu và từng bước nội bộ với FIPS-197 | 16 giao dịch và 104 phép kiểm tra nội bộ đều đạt |
+| `aes128_vip_sim` | Kiểm tra qua AXI4-Lite (ghi key/data, start, đọc `STATUS.done`, đọc kết quả, giải mã lại) | 2 phép thử đạt, 0 lỗi |
 
-`tb_aes128` dùng `bind` để gắn `aes_probe_if` vào lõi `aes128`, giúp theo dõi tín hiệu nội bộ từng vòng mà không sửa RTL. Testbench có watchdog thời gian.
+`tb_aes128` dùng `bind` để gắn `aes_probe_if` vào lõi `aes128`, giúp theo dõi tín hiệu nội bộ từng vòng mà không sửa RTL. Testbench AXI VIP có watchdog 100 µs.
 
 ### 3. Chạy trên phần cứng
 
-1. Synthesis → Implementation → Generate Bitstream.
+1. Chọn top `platform_design_wrapper`, chạy Synthesis → Implementation → Generate Bitstream.
 2. **File → Export → Export Hardware** (kèm bitstream) để có XSA.
 3. Mở Vitis, dùng workspace `Vitis/`, build platform và application.
-4. Nạp bitstream, chạy ứng dụng, mở terminal UART (baud rate theo cấu hình AXI UARTLite trong Block Design) và gửi ký tự `s`.
+4. Mở terminal UART theo cấu hình AXI UARTLite, nạp bitstream và chạy tệp ELF trên MicroBlaze.
 
-Kết quả mong đợi trên UART:
+Giá trị mong đợi trên UART:
 
 ```
-UART INIT SUCCESSFUL
-INTC INIT SUCCESSFUL
-INTC SELF TEST SUCCESSFUL
-Cipher: 69c4e0d86a7b0430d8cdb78070b4c55a
+Mã hóa:  69c4e0d86a7b0430d8cdb78070b4c55a
 PASS
-Cipher: 00112233445566778899aabbccddeeff
+Giải mã: 00112233445566778899aabbccddeeff
 PASS
 ```
 
@@ -197,28 +187,38 @@ PASS
 
 ## Ví dụ lập trình nhanh
 
+Ví dụ truy cập trực tiếp thanh ghi với `base` là địa chỉ IP trong hệ thống MicroBlaze.
+
 ```c
-#include "aes128.h"
+#include "xil_io.h"
 
-#define AES_BASE 0x44A00000
+int aes_example(UINTPTR base, u32 ct[4], u32 max_polls)
+{
+    const u32 key[4] = {0x00010203, 0x04050607, 0x08090a0b, 0x0c0d0e0f};
+    const u32 pt[4]  = {0x00112233, 0x44556677, 0x8899aabb, 0xccddeeff};
 
-u32 key[4] = {0x00010203, 0x04050607, 0x08090a0b, 0x0c0d0e0f};
-u32 pt[4]  = {0x00112233, 0x44556677, 0x8899aabb, 0xccddeeff};
-u32 ct[4];
-
-AES_LoadKey(AES_BASE, key);
-AES_LoadDIN(AES_BASE, pt);
-AES_WriteCTRL(AES_BASE, CTRL_START);            // mã hóa (inv = 0)
-while (!(AES_ReadSTATUS(AES_BASE) & STATUS_DONE));
-AES_ReadDOUT(AES_BASE, ct);                     // ct = 69c4e0d8 6a7b0430 d8cdb780 70b4c55a
+    if (!max_polls || (Xil_In32(base + 0x04) & 2U)) return -1;
+    for (int i = 0; i < 4; ++i) {
+        Xil_Out32(base + 0x10 + 4*i, key[i]);
+        Xil_Out32(base + 0x20 + 4*i, pt[i]);
+    }
+    Xil_Out32(base, 0x1U);
+    while (max_polls--) {
+        if (Xil_In32(base + 0x04) & 1U) {
+            for (int i = 0; i < 4; ++i)
+                ct[i] = Xil_In32(base + 0x30 + 4*i);
+            return 0;
+        }
+    }
+    return -2;  // Hết số lần chờ
+}
 ```
 
-Giải mã: thêm `CTRL_INV` vào giá trị ghi `CTRL`.
+Giải mã: nạp bản mã vào `DATA_IN` và ghi `CTRL = 0x3`.
 
 ---
-
 
 ## Tài liệu tham khảo
 
 - FIPS-197: *Advanced Encryption Standard (AES)*.
-- Xilinx/AMD: AXI4-Lite, AXI VIP, MicroBlaze, AXI UARTLite, AXI INTC.
+- Xilinx/AMD: AXI4-Lite, AXI VIP, MicroBlaze, AXI UARTLite, AXI Timer, AXI INTC.
