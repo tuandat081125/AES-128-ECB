@@ -1,0 +1,4 @@
+Vivado: 2025.2
+Part: xc7a35ticsg324-1L
+Top: platform_design_wrapper
+Design: impl_1

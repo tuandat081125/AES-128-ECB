@@ -3,10 +3,10 @@
 # SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Sun Dec 27 15:20:47 2026
-# Process ID         : 23336
+# Start of session at: Tue Dec 29 18:50:41 2026
+# Process ID         : 24760
 # Current directory  : F:/Project/AES-128-IP
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent22920 F:\Project\AES-128-IP\AES-128.xpr
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent26480 F:\Project\AES-128-IP\AES-128.xpr
 # Log file           : F:/Project/AES-128-IP/vivado.log
 # Journal file       : F:/Project/AES-128-IP\vivado.jou
 # Running On         : LAPTOP-3O671DBN
@@ -19,7 +19,7 @@
 # Host memory        : 16873 MB
 # Swap memory        : 11274 MB
 # Total Virtual      : 28147 MB
-# Available Virtual  : 13453 MB
+# Available Virtual  : 12561 MB
 #-----------------------------------------------------------
 start_gui
 open_project F:/Project/AES-128-IP/AES-128.xpr
@@ -124,279 +124,121 @@ WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 availab
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu670ld\1.0\board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
 Scanning sources...
 Finished scanning sources
-CRITICAL WARNING: [Runs 36-271] Incremental checkpoint part, xc7a100tcsg324-1, does not match run part, xc7a35ticsg324-1L.
 WARNING: [Board 49-26] cannot add Board Part digilentinc.com:genesys2:part0:1.1 available at F:/Program/Vivado/2025.2/data/boards/board_files\genesys2\H\board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
 INFO: [Common 17-14] Message 'Board 49-26' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'F:/Program/Vivado/2025.2/Vivado/data/ip'.
-open_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:07 . Memory (MB): peak = 1718.953 ; gain = 234.422
+open_project: Time (s): cpu = 00:00:34 ; elapsed = 00:00:19 . Memory (MB): peak = 1801.137 ; gain = 374.195
 update_compile_order -fileset sources_1
-WARNING: [Board 49-26] cannot add Board Part digilentinc.com:genesys2:part0:1.1 available at F:/Program/Vivado/2025.2/data/boards/board_files\genesys2\H\board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part digilentinc.com:gzu_3eg:part0:1.0 available at F:/Program/Vivado/2025.2/data/boards/board_files\genesys-zu-3eg\B.0\board.xml as part xczu3eg-sfvc784-1-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part digilentinc.com:gzu_3eg:part0:1.1 available at F:/Program/Vivado/2025.2/data/boards/board_files\genesys-zu-3eg\D.0\board.xml as part xczu3eg-sfvc784-1-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part digilentinc.com:gzu_5ev:part0:1.1 available at F:/Program/Vivado/2025.2/data/boards/board_files\genesys-zu-5ev\C.0\board.xml as part xczu5ev-sfvc784-1-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part digilentinc.com:sword:part0:1.0 available at F:/Program/Vivado/2025.2/data/boards/board_files\sword\C.0\board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\emb-plus-vpr-4616\1.0\board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:emb-plus-vpr-4616:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\emb-plus-vpr-4616\1.1\board.xml as part xcve2302-sfva784-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:k24c:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\k24c\1.0\board.xml as part xck24-ubva530-2lv-c specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:k24c:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\k24c\1.1\board.xml as part xck24-ubva530-2lv-c specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:k24i:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\k24i\1.0\board.xml as part xck24-ubva530-2lvi-i specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:k26c:part0:1.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\k26c\1.2\board.xml as part xck26-sfvc784-2lv-c specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:k26c:part0:1.3 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\k26c\1.3\board.xml as part xck26-sfvc784-2lv-c specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:k26c:part0:1.4 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\k26c\1.4\board.xml as part xck26-sfvc784-2lv-c specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:k26i:part0:1.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\k26i\1.2\board.xml as part xck26-sfvc784-2lvi-i specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:k26i:part0:1.3 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\k26i\1.3\board.xml as part xck26-sfvc784-2lvi-i specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:k26i:part0:1.4 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\k26i\1.4\board.xml as part xck26-sfvc784-2lvi-i specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kc705:part0:1.6 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kc705\1.6\board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kc705:part0:1.7 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kc705\1.7\board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu105\1.6\board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu105\1.7\board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.4 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu116\1.4\board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.5 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu116\1.5\board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu1500:part0:1.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kcu1500\1.2\board.xml as part xcku115-flvb2104-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kd240_som:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kd240_som\1.0\board.xml as part xck24-ubva530-2lv-c specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kd240_som:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kd240_som\1.1\board.xml as part xck24-ubva530-2lv-c specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kr260_som:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kr260_som\1.0\board.xml as part xck26-sfvc784-2lv-c specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kr260_som:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kr260_som\1.1\board.xml as part xck26-sfvc784-2lv-c specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kv260_som:part0:1.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kv260_som\1.2\board.xml as part xck26-sfvc784-2lv-c specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kv260_som:part0:1.3 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kv260_som\1.3\board.xml as part xck26-sfvc784-2lv-c specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:kv260_som:part0:1.4 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\kv260_som\1.4\board.xml as part xck26-sfvc784-2lv-c specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:scu35:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\scu35\1.0\board.xml as part xcsu35p-sbvb625-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:v80:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\v80\1.0\board.xml as part xcv80-lsva4737-2mhp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc707:part0:1.4 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vc707\1.4\board.xml as part xc7vx485tffg1761-2 specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc707:part0:1.5 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vc707\1.5\board.xml as part xc7vx485tffg1761-2 specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc709:part0:1.8 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vc709\1.8\board.xml as part xc7vx690tffg1761-2 specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:2.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\2.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.0\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.1\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.3 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.3\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:3.4 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190\production\3.4\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.0\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.1\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.2\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_newl:part0:1.3 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vck190_newl\production\1.3\board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.6 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu108\1.6\board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.7 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu108\1.7\board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu110:part0:1.4 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu110\1.4\board.xml as part xcvu190-flgc2104-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.0\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.3 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.3\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.4 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu118\2.4\board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu128:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu128\production\1.0\board.xml as part xcvu37p-fsvh2892-2l-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu129:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu129\production\1.0\board.xml as part xcvu29p-fsga2577-2l-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu1525:part0:1.3 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vcu1525\1.3\board.xml as part xcvu9p-fsgd2104-2l-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.0\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.1\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280:part0:1.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek280\production\1.2\board.xml as part xcve2802-vsvh1760-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek385:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek385\1.0\board.xml as part xc2ve3858-ssva2112-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek385:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek385\1.1\board.xml as part xc2ve3858-ssva2112-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek385_1:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vek385_2\1.0\board.xml as part xc2ve3858-ssva2112-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_mpsoc:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vermeo_t1_mpsoc\1.0\board.xml as part xczu19eg-ffvd1760-2l-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_rfsoc:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vermeo_t1_rfsoc\1.0\board.xml as part xczu21dr-ffvd1156-2l-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.0\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.1\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158:part0:1.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vhk158\production\1.2\board.xml as part xcvh1582-vsva3697-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:2.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\2.2\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.0\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.1\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.2\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:3.3 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180\production\3.3\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180_newl\production\1.0\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_newl:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vmk180_newl\production\1.1\board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk120\production\1.0\board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk120\production\1.1\board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120:part0:1.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk120\production\1.2\board.xml as part xcvp1202-vsva2785-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk180\production\1.0\board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk180\production\1.1\board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180:part0:1.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vpk180\production\1.2\board.xml as part xcvp1802-lsvc4072-2mp-e-s specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vrk160:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vrk160\1.0\board.xml as part xcvr1602-vsva2488-2mp-e-s-es1 specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:vrk160:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vrk160\1.1\board.xml as part xcvr1602-vsva2488-2mp-e-s-es1 specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zc706:part0:1.4 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zc706\1.4\board.xml as part xc7z045ffg900-2 specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zc706:part0:1.5 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zc706\1.5\board.xml as part xc7z045ffg900-2 specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu102:part0:3.3 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu102\3.3\board.xml as part xczu9eg-ffvb1156-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu102:part0:3.4 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu102\3.4\board.xml as part xczu9eg-ffvb1156-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu104:part0:1.1 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu104\1.1\board.xml as part xczu7ev-ffvc1156-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu106:part0:2.4 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu106\2.4\board.xml as part xczu7ev-ffvc1156-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu106:part0:2.5 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu106\2.5\board.xml as part xczu7ev-ffvc1156-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu106:part0:2.6 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu106\2.6\board.xml as part xczu7ev-ffvc1156-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.2 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu111\1.2\board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.3 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu111\1.3\board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.4 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu111\1.4\board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1275:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu1275\1.0\board.xml as part xczu29dr-ffvf1760-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1285:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu1285\1.0\board.xml as part xczu39dr-ffvf1760-2-i specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208:part0:2.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu208\production\2.0\board.xml as part xczu48dr-fsvg1517-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu208ld\production\2.0\board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216:part0:2.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu216\production\2.0\board.xml as part xczu49dr-ffvf1760-2-e specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu216ld\production\2.0\board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu670\2.0\board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at F:/Program/Vivado/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu670ld\1.0\board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
-WARNING: [Board 49-26] cannot add Board Part digilentinc.com:genesys2:part0:1.1 available at F:/Program/Vivado/2025.2/data/boards/board_files\genesys2\H\board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
-INFO: [Common 17-14] Message 'Board 49-26' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
-launch_runs impl_1 -to_step write_bitstream -jobs 6
-INFO: [BD 5-943] Reserving offset range <0x4120_0000 [ 64K ]> from slave interface '/microblaze_0_axi_periph/S00_AXI' to master interface '/microblaze_0_axi_periph/M00_AXI'. This will be used by smartconnect on path for routing.
-INFO: [BD 5-943] Reserving offset range <0x4060_0000 [ 64K ]> from slave interface '/microblaze_0_axi_periph/S00_AXI' to master interface '/microblaze_0_axi_periph/M01_AXI'. This will be used by smartconnect on path for routing.
-INFO: [BD 5-943] Reserving offset range <0x0001_0000 [ 4K ]> from slave interface '/microblaze_0_axi_periph/S00_AXI' to master interface '/microblaze_0_axi_periph/M02_AXI'. This will be used by smartconnect on path for routing.
-INFO: [BD 5-943] Reserving offset range <0x4120_0000 [ 64K ]> from slave interface '/microblaze_0_axi_periph/S00_AXI' to master interface '/microblaze_0_axi_periph/M00_AXI'. This will be used by smartconnect on path for routing.
-INFO: [BD 5-943] Reserving offset range <0x4060_0000 [ 64K ]> from slave interface '/microblaze_0_axi_periph/S00_AXI' to master interface '/microblaze_0_axi_periph/M01_AXI'. This will be used by smartconnect on path for routing.
-INFO: [BD 5-943] Reserving offset range <0x0001_0000 [ 4K ]> from slave interface '/microblaze_0_axi_periph/S00_AXI' to master interface '/microblaze_0_axi_periph/M02_AXI'. This will be used by smartconnect on path for routing.
-INFO: [xilinx.com:ip:smartconnect:1.0-1] platform_design_microblaze_0_axi_periph_0: SmartConnect platform_design_microblaze_0_axi_periph_0 is in Low-Area Mode.
-WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
-WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
-INFO: [xilinx.com:ip:microblaze:11.0-9] /microblaze_0: Setting C_BASE_VECTORS to 0x00000000.
-INFO: [xilinx.com:ip:axi_intc:4.1-1] /microblaze_0_axi_intc: The AXI INTC core has been configured to operate with synchronous clocks.
-WARNING: [xilinx.com:ip:axi_intc:4.1-6] /microblaze_0_axi_intc: Property SENSITIVITY = "NULL" for interrupt input 1 not recognized - using default interrupt type Rising Edge. Please change this manually if necessary.
-INFO: [xilinx.com:ip:axi_intc:4.1-1] /microblaze_0_axi_intc: The AXI INTC core has been configured to operate with synchronous clocks.
-INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
-CRITICAL WARNING: [BD 41-759] The input pins (listed below) are either not connected or do not have a source port, and they don't have a tie-off specified. These pins are tied-off to all 0's to avoid error in Implementation flow.
-Please check your design and connect them as needed: 
-/microblaze_0_xlconcat/In1
+open_run impl_1
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.485 . Memory (MB): peak = 2025.250 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1051 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 2135.391 ; gain = 2.414
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2751.949 ; gain = 0.000
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2751.949 ; gain = 0.000
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2751.949 ; gain = 0.000
+Read placeStorage: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.194 . Memory (MB): peak = 2751.949 ; gain = 0.000
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2751.949 ; gain = 0.000
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.088 . Memory (MB): peak = 2751.949 ; gain = 0.000
+Read Physdb Files: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.311 . Memory (MB): peak = 2751.949 ; gain = 0.000
+Restored from archive | CPU: 1.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.312 . Memory (MB): peak = 2751.949 ; gain = 0.000
+Generating merged BMM file for the design top 'platform_design_wrapper'...
+INFO: [Memdata 28-144] Successfully populated the BRAM INIT strings from the following elf files: f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_0/data/mb_bootloop_le.elf 
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2751.949 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 128 instances were transformed.
+  LUT6_2 => LUT6_2 (LUT5, LUT6): 79 instances
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 32 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 16 instances
+  SRLC16E => SRL16E: 1 instance 
 
-WARNING: [BD 41-597] NET <aes128_ip_0_interrupt> has no source
-Wrote  : <F:\Project\AES-128-IP\AES-128.srcs\sources_1\bd\platform_design\platform_design.bd> 
-WARNING: [BD 41-166] Source port for the net:aes128_ip_0_interrupt is NULL! Connection will be grounded!
-Verilog Output written to : f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v
-WARNING: [BD 41-166] Source port for the net:aes128_ip_0_interrupt is NULL! Connection will be grounded!
-Verilog Output written to : f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/sim/platform_design.v
-Verilog Output written to : f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/hdl/platform_design_wrapper.v
-INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0 .
-INFO: [BD 41-1029] Generation completed for the IP Integrator block clk_wiz_0 .
-WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_uartlite_0_0/platform_design_axi_uartlite_0_0_ooc.xdc'
-INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_uartlite_0 .
-INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_local_memory/dlmb_v10 .
-INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_local_memory/ilmb_v10 .
-INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_local_memory/dlmb_bram_if_cntlr .
-INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_local_memory/ilmb_bram_if_cntlr .
-INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_local_memory/lmb_bram .
-Exporting to file f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/hw_handoff/platform_design_microblaze_0_axi_periph_0.hwh
-Generated Hardware Definition File f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/synth/platform_design_microblaze_0_axi_periph_0.hwdef
-INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph .
-INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_intc .
-INFO: [BD 41-1029] Generation completed for the IP Integrator block mdm_1 .
-INFO: [BD 41-1029] Generation completed for the IP Integrator block rst_clk_wiz_0_100M .
-INFO: [BD 41-1029] Generation completed for the IP Integrator block aes128_ip_0 .
-Exporting to file f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/hw_handoff/platform_design.hwh
-Generated Hardware Definition File f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.hwdef
-INFO: [BD 41-3262] Generated VHDL Instantiation Template file f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/platform_design.vho
-INFO: [BD 41-3262] Generated Verilog Instantiation Template file f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/platform_design.veo
-INFO: [BD 41-3262] Generated System Verilog Instantiation Template file f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/platform_design_sv.sveo
-[Sun Dec 27 15:22:12 2026] Launched platform_design_dlmb_v10_0_synth_1, platform_design_ilmb_v10_0_synth_1, platform_design_ilmb_bram_if_cntlr_0_synth_1, platform_design_axi_uartlite_0_0_synth_1, platform_design_lmb_bram_0_synth_1, platform_design_clk_wiz_0_0_synth_1, platform_design_microblaze_0_0_synth_1, platform_design_dlmb_bram_if_cntlr_0_synth_1, platform_design_mdm_1_0_synth_1, platform_design_microblaze_0_axi_periph_0_synth_1, platform_design_microblaze_0_axi_intc_0_synth_1, platform_design_rst_clk_wiz_0_100M_0_synth_1, platform_design_aes128_ip_0_0_synth_1, synth_1...
-Run output will be captured here:
-platform_design_dlmb_v10_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_dlmb_v10_0_synth_1/runme.log
-platform_design_ilmb_v10_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_ilmb_v10_0_synth_1/runme.log
-platform_design_ilmb_bram_if_cntlr_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_ilmb_bram_if_cntlr_0_synth_1/runme.log
-platform_design_axi_uartlite_0_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_axi_uartlite_0_0_synth_1/runme.log
-platform_design_lmb_bram_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_lmb_bram_0_synth_1/runme.log
-platform_design_clk_wiz_0_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_clk_wiz_0_0_synth_1/runme.log
-platform_design_microblaze_0_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_0_synth_1/runme.log
-platform_design_dlmb_bram_if_cntlr_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_dlmb_bram_if_cntlr_0_synth_1/runme.log
-platform_design_mdm_1_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_mdm_1_0_synth_1/runme.log
-platform_design_microblaze_0_axi_periph_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/runme.log
-platform_design_microblaze_0_axi_intc_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_intc_0_synth_1/runme.log
-platform_design_rst_clk_wiz_0_100M_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_rst_clk_wiz_0_100M_0_synth_1/runme.log
-platform_design_aes128_ip_0_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_aes128_ip_0_0_synth_1/runme.log
-synth_1: F:/Project/AES-128-IP/AES-128.runs/synth_1/runme.log
-[Sun Dec 27 15:22:14 2026] Launched impl_1...
-Run output will be captured here: F:/Project/AES-128-IP/AES-128.runs/impl_1/runme.log
-launch_runs: Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1942.961 ; gain = 27.648
-open_bd_design {F:/Project/AES-128-IP/AES-128.srcs/sources_1/bd/platform_design/platform_design.bd}
-Reading block design file <F:/Project/AES-128-IP/AES-128.srcs/sources_1/bd/platform_design/platform_design.bd>...
-Adding component instance block -- xilinx.com:ip:microblaze:11.0 - microblaze_0
-Adding component instance block -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_0
-Adding component instance block -- xilinx.com:ip:axi_uartlite:2.0 - axi_uartlite_0
-Adding component instance block -- xilinx.com:ip:lmb_v10:3.0 - dlmb_v10
-Adding component instance block -- xilinx.com:ip:lmb_v10:3.0 - ilmb_v10
-Adding component instance block -- xilinx.com:ip:lmb_bram_if_cntlr:4.0 - dlmb_bram_if_cntlr
-Adding component instance block -- xilinx.com:ip:lmb_bram_if_cntlr:4.0 - ilmb_bram_if_cntlr
-Adding component instance block -- xilinx.com:ip:blk_mem_gen:8.4 - lmb_bram
-Adding component instance block -- xilinx.com:ip:smartconnect:1.0 - microblaze_0_axi_periph
-Adding component instance block -- xilinx.com:ip:axi_intc:4.1 - microblaze_0_axi_intc
-Adding component instance block -- xilinx.com:inline_hdl:ilconcat:1.0 - microblaze_0_xlconcat
-Adding component instance block -- xilinx.com:ip:mdm:3.2 - mdm_1
-Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_clk_wiz_0_100M
-Adding component instance block -- xilinx.com:module_ref:aes128_ip:1.0 - aes128_ip_0
-Successfully read diagram <platform_design> from block design file <F:/Project/AES-128-IP/AES-128.srcs/sources_1/bd/platform_design/platform_design.bd>
-open_bd_design: Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 2060.344 ; gain = 114.945
-delete_bd_objs [get_bd_nets axi_uartlite_0_interrupt] [get_bd_nets aes128_ip_0_interrupt] [get_bd_nets microblaze_0_intr] [get_bd_cells microblaze_0_xlconcat]
-undo
-INFO: [Common 17-17] undo 'delete_bd_objs [get_bd_nets axi_uartlite_0_interrupt] [get_bd_nets aes128_ip_0_interrupt] [get_bd_nets microblaze_0_intr] [get_bd_cells microblaze_0_xlconcat]'
-delete_bd_objs [get_bd_nets axi_uartlite_0_interrupt] [get_bd_nets aes128_ip_0_interrupt] [get_bd_nets microblaze_0_intr] [get_bd_cells microblaze_0_xlconcat]
-connect_bd_net [get_bd_pins axi_uartlite_0/interrupt] [get_bd_pins microblaze_0_axi_intc/intr]
-WARNING: [IP_Flow 19-474] Invalid Parameter 'Component_Name'
-undo
-INFO: [Common 17-17] undo 'connect_bd_net [get_bd_pins axi_uartlite_0/interrupt] [get_bd_pins microblaze_0_axi_intc/intr]'
-undo
-INFO: [Common 17-17] undo 'delete_bd_objs [get_bd_nets axi_uartlite_0_interrupt] [get_bd_nets aes128_ip_0_interrupt] [get_bd_nets microblaze_0_intr] [get_bd_cells microblaze_0_xlconcat]'
-startgroup
-create_bd_cell -type ip -vlnv xilinx.com:ip:axi_timer:2.0 axi_timer_0
-endgroup
-apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/clk_wiz_0/clk_out1 (100 MHz)} Clk_slave {Auto} Clk_xbar {/clk_wiz_0/clk_out1 (100 MHz)} Master {/microblaze_0 (Periph)} Slave {/axi_timer_0/S_AXI} ddr_seg {Auto} intc_ip {/microblaze_0_axi_periph} master_apm {0}}  [get_bd_intf_pins axi_timer_0/S_AXI]
-Slave segment '/axi_timer_0/S_AXI/Reg' is being assigned into address space '/microblaze_0/Data' at <0x41C0_0000 [ 64K ]>.
-connect_bd_net [get_bd_pins axi_timer_0/interrupt] [get_bd_pins microblaze_0_xlconcat/In1]
-startgroup
-set_property CONFIG.enable_timer2 {0} [get_bd_cells axi_timer_0]
-endgroup
-regenerate_bd_layout
-validate_bd_design
-INFO: [BD 5-943] Reserving offset range <0x4120_0000 [ 64K ]> from slave interface '/microblaze_0_axi_periph/S00_AXI' to master interface '/microblaze_0_axi_periph/M00_AXI'. This will be used by smartconnect on path for routing.
-INFO: [BD 5-943] Reserving offset range <0x4060_0000 [ 64K ]> from slave interface '/microblaze_0_axi_periph/S00_AXI' to master interface '/microblaze_0_axi_periph/M01_AXI'. This will be used by smartconnect on path for routing.
-INFO: [BD 5-943] Reserving offset range <0x0001_0000 [ 4K ]> from slave interface '/microblaze_0_axi_periph/S00_AXI' to master interface '/microblaze_0_axi_periph/M02_AXI'. This will be used by smartconnect on path for routing.
-INFO: [BD 5-943] Reserving offset range <0x41C0_0000 [ 64K ]> from slave interface '/microblaze_0_axi_periph/S00_AXI' to master interface '/microblaze_0_axi_periph/M03_AXI'. This will be used by smartconnect on path for routing.
-INFO: [xilinx.com:ip:smartconnect:1.0-1] platform_design_microblaze_0_axi_periph_0: SmartConnect platform_design_microblaze_0_axi_periph_0 is in Low-Area Mode.
-WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
-INFO: [xilinx.com:ip:microblaze:11.0-9] /microblaze_0: Setting C_BASE_VECTORS to 0x00000000.
-INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
-INFO: [xilinx.com:ip:axi_intc:4.1-1] /microblaze_0_axi_intc: The AXI INTC core has been configured to operate with synchronous clocks.
-validate_bd_design: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2100.594 ; gain = 16.258
-regenerate_bd_layout
-reset_run impl_1
-save_bd_design
-Wrote  : <F:\Project\AES-128-IP\AES-128.srcs\sources_1\bd\platform_design\platform_design.bd> 
-Wrote  : <F:/Project/AES-128-IP/AES-128.srcs/sources_1/bd/platform_design/ui/bd_8f6d348a.ui> 
-reset_run synth_1
-INFO: [Project 1-1161] Replacing file F:/Project/AES-128-IP/AES-128.srcs/utils_1/imports/synth_1/aes128.dcp with file F:/Project/AES-128-IP/AES-128.runs/synth_1/platform_design_wrapper.dcp
-reset_run platform_design_dlmb_bram_if_cntlr_0_synth_1
-reset_run platform_design_microblaze_0_axi_periph_0_synth_1
-reset_run platform_design_microblaze_0_axi_intc_0_synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 6
-INFO: [BD 41-1662] The design 'platform_design.bd' is already validated. Therefore parameter propagation will not be re-run.
-WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
-WARNING: [filemgmt 56-443] The ECC Algorithm string is empty. Setting the Memory Map to default ECC value to ECC_NONE.
-Verilog Output written to : f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.v
-Verilog Output written to : f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/sim/platform_design.v
-Verilog Output written to : f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/hdl/platform_design_wrapper.v
-INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_local_memory/dlmb_bram_if_cntlr .
-Exporting to file f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/hw_handoff/platform_design_microblaze_0_axi_periph_0.hwh
-Generated Hardware Definition File f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/bd_0/synth/platform_design_microblaze_0_axi_periph_0.hwdef
-INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_periph .
-INFO: [BD 41-1029] Generation completed for the IP Integrator block microblaze_0_axi_intc .
-WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_axi_timer_0_0/platform_design_axi_timer_0_0_ooc.xdc'
-INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_timer_0 .
-Exporting to file f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/hw_handoff/platform_design.hwh
-Generated Hardware Definition File f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/synth/platform_design.hwdef
-INFO: [BD 41-3262] Generated VHDL Instantiation Template file f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/platform_design.vho
-INFO: [BD 41-3262] Generated Verilog Instantiation Template file f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/platform_design.veo
-INFO: [BD 41-3262] Generated System Verilog Instantiation Template file f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/platform_design_sv.sveo
-[Sun Dec 27 15:27:28 2026] Launched platform_design_dlmb_bram_if_cntlr_0_synth_1, platform_design_microblaze_0_axi_periph_0_synth_1, platform_design_microblaze_0_axi_intc_0_synth_1, platform_design_axi_timer_0_0_synth_1, synth_1...
-Run output will be captured here:
-platform_design_dlmb_bram_if_cntlr_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_dlmb_bram_if_cntlr_0_synth_1/runme.log
-platform_design_microblaze_0_axi_periph_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_periph_0_synth_1/runme.log
-platform_design_microblaze_0_axi_intc_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_microblaze_0_axi_intc_0_synth_1/runme.log
-platform_design_axi_timer_0_0_synth_1: F:/Project/AES-128-IP/AES-128.runs/platform_design_axi_timer_0_0_synth_1/runme.log
-synth_1: F:/Project/AES-128-IP/AES-128.runs/synth_1/runme.log
-[Sun Dec 27 15:27:28 2026] Launched impl_1...
-Run output will be captured here: F:/Project/AES-128-IP/AES-128.runs/impl_1/runme.log
-launch_runs: Time (s): cpu = 00:00:06 ; elapsed = 00:00:10 . Memory (MB): peak = 2172.211 ; gain = 42.277
-write_hw_platform -fixed -include_bit -force -file F:/Project/AES-128-IP/platform.xsa
-INFO: [Projectvivado 1-1918] Creating Hardware Platform: F:/Project/AES-128-IP/platform.xsa ...
-WARNING: [Projectvivado 1-645] Board images not set in Hardware Platform.
-INFO: [Projectvivado 1-1943] The Hardware Platform can be used for Hardware
-INFO: [Projectvivado 1-1941] Successfully created Hardware Platform: F:/Project/AES-128-IP/platform.xsa
-INFO: [Hsi 55-2053] elapsed time for repository (F:/Program/Vivado/2025.2/Vivado/data/embeddedsw) loading 4 seconds
-write_hw_platform -fixed -include_bit -force -file F:/Project/AES-128-IP/platform.xsa
-INFO: [Projectvivado 1-1918] Creating Hardware Platform: F:/Project/AES-128-IP/platform.xsa ...
-WARNING: [Projectvivado 1-645] Board images not set in Hardware Platform.
-INFO: [Projectvivado 1-1943] The Hardware Platform can be used for Hardware
-INFO: [Projectvivado 1-1941] Successfully created Hardware Platform: F:/Project/AES-128-IP/platform.xsa
-exit
-INFO: [Common 17-206] Exiting Vivado at Sun Dec 27 15:50:57 2026...
+open_run: Time (s): cpu = 00:00:40 ; elapsed = 00:00:35 . Memory (MB): peak = 3140.297 ; gain = 1322.902
+open_report: Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 3188.277 ; gain = 47.980
+report_utilization -hierarchical_min_primitive_count 50 -name utilization_1
+# Tao thu muc luu bao cao
+set rpt_dir [file join [get_property DIRECTORY [current_project]] AES_REPORT]
+F:/Project/AES-128-IP/AES_REPORT
+file mkdir $rpt_dir
+# 1. Bao cao tai nguyen tong the
+report_utilization \
+    -file [file join $rpt_dir 01_utilization.rpt]
+F:/Project/AES-128-IP/AES_REPORT/01_utilization.rpt
+# 2. Bao cao tai nguyen theo tung module
+report_utilization \
+    -hierarchical \
+    -hierarchical_depth 20 \
+    -hierarchical_min_primitive_count 0 \
+    -file [file join $rpt_dir 02_utilization_hierarchical.rpt]
+F:/Project/AES-128-IP/AES_REPORT/02_utilization_hierarchical.rpt
+# 3. Bao cao timing
+report_timing_summary \
+    -delay_type min_max \
+    -report_unconstrained \
+    -max_paths 10 \
+    -file [file join $rpt_dir 03_timing_summary.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+# 4. Bao cao cong suat
+report_power \
+    -file [file join $rpt_dir 04_power.rpt]
+Command: report_power -file F:/Project/AES-128-IP/AES_REPORT/04_power.rpt
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+WARNING: [Power 33-332] Found switching activity that implies high-fanout reset nets being asserted for excessive periods of time which may result in inaccurate power analysis.
+Resolution: To review and fix problems, please run Power Constraints Advisor in the GUI from Tools > Power Constraints Advisor or run report_power with the -advisory option to generate a text report.
+0 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+# 5. Bao cao clock
+report_clocks \
+    -file [file join $rpt_dir 05_clocks.rpt]
+F:/Project/AES-128-IP/AES_REPORT/05_clocks.rpt
+# 6. Bao cao duong timing setup
+report_timing \
+    -delay_type max \
+    -max_paths 10 \
+    -file [file join $rpt_dir 06_timing_setup.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type max -sort_by slack.
+# 7. Bao cao duong timing hold
+report_timing \
+    -delay_type min \
+    -max_paths 10 \
+    -file [file join $rpt_dir 07_timing_hold.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: min.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type min -sort_by slack.
+# 8. Kiem tra trang thai routing
+report_route_status \
+    -file [file join $rpt_dir 08_route_status.rpt]
+# 9. Luu thong tin project
+set fp [open [file join $rpt_dir 09_project_info.txt] w]
+file1ce3f338160
+puts $fp "Vivado: [version -short]"
+puts $fp "Part: [get_property PART [current_project]]"
+puts $fp "Top: [get_property TOP [current_fileset]]"
+puts $fp "Design: [current_design]"
+close $fp
+puts "======================================"
+======================================
+puts "HOAN THANH XUAT BAO CAO"
+HOAN THANH XUAT BAO CAO
+puts "Thu muc: $rpt_dir"
+Thu muc: F:/Project/AES-128-IP/AES_REPORT
+puts "======================================"
+======================================

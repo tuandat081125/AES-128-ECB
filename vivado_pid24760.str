@@ -1,0 +1,539 @@
+/*
+
+AMD Vivado v2025.2 (64-bit) [Major: 2025, Minor: 2]
+SW Build: 6299465 on Fri Nov 14 19:35:11 GMT 2025
+IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
+IP Build: 6300035 on Fri Nov 14 10:48:45 MST 2025
+
+Process ID (PID): 24760
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Tue Dec 29 18:51:08 ICT 2026
+Time zone: 	Indochina Time (Asia/Saigon)
+
+OS: Windows 11
+OS Version: 10.0
+OS Architecture: amd64
+Available processors (cores): 12
+
+Screen size: 1920x1080
+Local screen bounds: x = 0, y = 0, width = 1920, height = 1020
+Screen resolution (DPI): 125
+Available screens: 1
+Default font: family=Segoe UI,name=Segoe UI,style=plain,size=15
+Scale size: 19
+OS font scaling: 125%
+Anti-Alias Enabled: false
+
+Java version: 	21.0.5 64-bit
+
+Java home: 	F:/Program/Vivado/2025.2/Vivado/tps/win64/jre21.0.5_11
+Java executable: 	F:/Program/Vivado/2025.2/Vivado/tps/win64/jre21.0.5_11/bin/java.exe
+Java arguments: 	[-Dsun.java2d.pmoffscreen=false, -Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2, -Dsun.java2d.xrender=false, -Dsun.java2d.d3d=false, -Dsun.awt.nopixfmt=true, -Dsun.java2d.dpiaware=true, -Dsun.java2d.uiScale.enabled=false, -Dswing.aatext=true, -XX:-UsePerfData, -Djdk.map.althashing.threshold=512, -XX:StringTableSize=4072, -XX:+UseStringDeduplication, -XX:MaxGCPauseMillis=200, -XX:ParallelGCThreads=4, -XX:+ParallelRefProcEnabled, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/java.awt.event=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.base/java.nio=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-exports=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-exports=java.desktop/sun.swing=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.table=ALL-UNNAMED, --add-exports=java.desktop/sun.swing.plaf.synth=ALL-UNNAMED, --add-exports=java.desktop/sun.awt.shell=ALL-UNNAMED, --add-exports=java.base/sun.security.action=ALL-UNNAMED, --add-exports=java.desktop/sun.font=ALL-UNNAMED, -XX:NewSize=80m, -XX:MaxNewSize=80m, -Xms812m, -Xmx6144m, -Xss10m]
+Java initial memory (-Xms): 	812 MB
+Java maximum memory (-Xmx):	 6 GB
+
+User name: 	Dat
+User home directory: C:/Users/Dat
+User working directory: F:/Project/AES-128-IP
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: F:/Program/Vivado/2025.2
+HDI_APPROOT: F:/Program/Vivado/2025.2/Vivado
+RDI_DATADIR: F:/Program/Vivado/2025.2/Vivado/data
+RDI_BINDIR: F:/Program/Vivado/2025.2/Vivado/bin
+
+Vivado preferences file: C:/Users/Dat/AppData/Roaming/Xilinx/Vivado/2025.2/vivado.xml
+Vivado preferences directory: C:/Users/Dat/AppData/Roaming/Xilinx/Vivado/2025.2/
+Vivado layouts directory: C:/Users/Dat/AppData/Roaming/Xilinx/Vivado/2025.2/data/layouts
+PlanAhead jar file: 	F:/Program/Vivado/2025.2/Vivado/lib/classes/planAhead.jar
+Vivado log file: 	F:/Project/AES-128-IP/vivado.log
+Vivado journal file: 	F:/Project/AES-128-IP/vivado.jou
+Engine tmp dir: 	F:/Project/AES-128-IP/.Xil/Vivado-24760-LAPTOP-3O671DBN
+Non-Default Parameters:	[]
+
+Xilinx & AMD Environment Variables
+--------------------------------------------------------------------------------------------
+JAVA_HOME: C:\Program Files\Java\jdk-25
+RDI_APPROOT: F:/Program/Vivado/2025.2/Vivado
+RDI_ARGS:  -gui_launcher_event rodinguilauncherevent26480 "F:\Project\AES-128-IP\AES-128.xpr"
+RDI_ARGS_FUNCTION: RDI_EXEC_DEFAULT
+RDI_BASEROOT: F:/Program/Vivado/2025.2
+RDI_BINDIR: F:/Program/Vivado/2025.2/Vivado/bin
+RDI_BINROOT: F:/Program/Vivado/2025.2/Vivado/bin
+RDI_BUILD: yes
+RDI_CHECK_PROG: True
+RDI_DATADIR: F:/Program/Vivado/2025.2/Vivado/data
+RDI_INSTALLROOT: F:/Program/Vivado
+RDI_INSTALLVER: Vivado
+RDI_INSTALLVERSION: 2025.2
+RDI_ISE_PLATFORM: nt64
+RDI_JAVACEFROOT: F:/Program/Vivado/2025.2/Vivado/tps/win64/java-cef-95.0.4638.69
+RDI_JAVAFXROOT: F:/Program/Vivado/2025.2/Vivado/tps/win64/javafx-sdk-21.0.5
+RDI_JAVAROOT: F:/Program/Vivado/2025.2/Vivado/tps/win64/jre21.0.5_11
+RDI_JAVA_VERSION: 21.0.5_11
+RDI_LIBDIR: F:/Program/Vivado/2025.2/Vivado/lib/win64.o
+RDI_MINGW_LIB: F:/Program/Vivado/2025.2/Vivado\tps\mingw\6.2.0\win64.o\nt\bin;F:/Program/Vivado/2025.2/Vivado\tps\mingw\6.2.0\win64.o\nt\libexec\gcc\x86_64-w64-mingw32\6.2.0
+RDI_OPT_EXT: .o
+RDI_PLATFORM: win64
+RDI_PREPEND_PATH: F:/Program/Vivado/2025.2/Vitis/bin;F:/Program/Vivado/2025.2/Vivado/ids_lite/ISE/bin/nt64;F:/Program/Vivado/2025.2/Vivado/ids_lite/ISE/lib/nt64
+RDI_PROG: F:/Program/Vivado/2025.2/Vivado/bin/unwrapped/win64.o/vivado.exe
+RDI_PROGNAME: vivado.exe
+RDI_PYTHON3: F:/Program/Vivado/2025.2/Vivado\tps\win64\python-3.13.0
+RDI_PYTHON3_VERSION: 3.13.0
+RDI_PYTHONHOME: F:/Program/Vivado/2025.2/Vivado\tps\win64\python-3.13.0
+RDI_PYTHONPATH: F:/Program/Vivado/2025.2/Vivado\tps\win64\python-3.13.0;F:/Program/Vivado/2025.2/Vivado\tps\win64\python-3.13.0\bin;F:/Program/Vivado/2025.2/Vivado\tps\win64\python-3.13.0\lib;F:/Program/Vivado/2025.2/Vivado\tps\win64\python-3.13.0\lib\site-packages
+RDI_PYTHON_LD_LIBPATH: F:/Program/Vivado/2025.2/Vivado\tps\win64\python-3.13.0\lib
+RDI_SESSION_INFO: F:\Project\AES-128-IP:LAPTOP-3O671DBN-Tue12-29-2026_18-50-39.75
+RDI_SHARED_DATA: F:/Program/Vivado/SharedData/2025.2/data
+RDI_TPS_ROOT: F:/Program/Vivado/2025.2/Vivado/tps/win64
+RDI_USE_JDK21: True
+RDI_VERBOSE: False
+XILINX: F:/Program/Vivado/2025.2/Vivado/ids_lite/ISE
+XILINX_DSP: F:/Program/Vivado/2025.2/Vivado/ids_lite/ISE
+XILINX_HLS: F:/Program/Vivado/2025.2/Vitis
+XILINX_PLANAHEAD: F:/Program/Vivado/2025.2/Vivado
+XILINX_SDK: F:/Program/Vivado/2025.2/Vitis
+XILINX_VITIS: F:/Program/Vivado/2025.2/Vitis
+XILINX_VIVADO: F:/Program/Vivado/2025.2/Vivado
+_RDI_BINROOT: F:\Program\Vivado\2025.2\Vivado\bin
+_RDI_CWD: F:\Project\AES-128-IP
+
+
+GUI allocated memory:	812 MB
+GUI max memory:		6,144 MB
+Engine allocated memory: 935 MB
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// Opening Vivado Project: F:\Project\AES-128-IP\AES-128.xpr. Version: Vivado v2025.2 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: FLOW_ADDED
+// Tcl Message: open_project F:/Project/AES-128-IP/AES-128.xpr 
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_CURRENT
+// TclEventType: MSGMGR_REFRESH_MSG
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 992 MB. GUI used memory: 66 MB. Current time: 12/29/26, 6:51:09 PM ICT
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 114 MB (+116955kb) [00:00:25]
+// [Engine Memory]: 1,090 MB (+991795kb) [00:00:25]
+// [GUI Memory]: 141 MB (+22717kb) [00:00:27]
+// [Engine Memory]: 1,154 MB (+10037kb) [00:00:28]
+// WARNING: HEventQueue.dispatchEvent() is taking  4789 ms.
+// Tcl Message: open_project F:/Project/AES-128-IP/AES-128.xpr 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [Common 17-14] Message 'Board 49-26' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'F:/Program/Vivado/2025.2/Vivado/data/ip'. 
+// WARNING: HEventQueue.dispatchEvent() is taking  1859 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 1519 ms. Increasing delay to 3000 ms.
+// Project name: AES-128; location: F:/Project/AES-128-IP; part: xc7a35ticsg324-1L
+// Tcl Message: open_project: Time (s): cpu = 00:00:34 ; elapsed = 00:00:19 . Memory (MB): peak = 1801.137 ; gain = 374.195 
+dismissDialog("Open Project"); // bk (Open Project Progress)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 0); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: DG_GRAPH_GENERATED
+// TclEventType: DG_GRAPH_STALE
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 0); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+// TclEventType: DG_GRAPH_GENERATED
+// Tcl Message: update_compile_order -fileset sources_1 
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, platform_design_wrapper (platform_design_wrapper.v)]", 1, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Node
+// [GUI Memory]: 157 MB (+9295kb) [00:00:42]
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, aes128_ip (aes128_ip.v)]", 2, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, aes128_ip (aes128_ip.v)]", 2, true, false, false, false, false, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Double Click - Node
+// HMemoryUtils.trashcanNow. Engine heap size: 1,194 MB. GUI used memory: 83 MB. Current time: 12/29/26, 6:51:34 PM ICT
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, aes128_ip (aes128_ip.v), aes128_axi_slave_inst : aes128_axi_slave (aes128_axi_slave.sv), aes128_inst : aes128 (aes128.sv)]", 4, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, aes128_ip (aes128_ip.v), aes128_axi_slave_inst : aes128_axi_slave (aes128_axi_slave.sv), aes128_inst : aes128 (aes128.sv), u_sub_bytes : sub_bytes (sub_bytes.sv)]", 5, true, false, false, false, false, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Double Click - Node
+// Elapsed time: 16 seconds
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, aes128_ip (aes128_ip.v), aes128_axi_slave_inst : aes128_axi_slave (aes128_axi_slave.sv), aes128_inst : aes128 (aes128.sv)]", 4); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, aes128_ip (aes128_ip.v), aes128_axi_slave_inst : aes128_axi_slave (aes128_axi_slave.sv), aes128_inst : aes128 (aes128.sv)]", 4); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, aes128_ip (aes128_ip.v), aes128_axi_slave_inst : aes128_axi_slave (aes128_axi_slave.sv), aes128_inst : aes128 (aes128.sv)]", 4); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, aes128_ip (aes128_ip.v), aes128_axi_slave_inst : aes128_axi_slave (aes128_axi_slave.sv), aes128_inst : aes128 (aes128.sv)]", 4); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "aes128_ip.v", 1); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "aes128.sv", 2); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "aes128_ip.v", 1); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "aes128.sv", 2); // m (PlanAheadTabBaseWorkspace_JideTabbedPane)
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, aes128_ip (aes128_ip.v)]", 2); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
+// HMemoryUtils.trashcanNow. Engine heap size: 1,209 MB. GUI used memory: 85 MB. Current time: 12/29/26, 6:52:09 PM ICT
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Open Implemented Design]", 19, true); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree) - Node
+// Run Command: PAResourceCommand.PACommandNames_GOTO_IMPLEMENTED_DESIGN
+// [Engine Memory]: 1,226 MB (+14688kb) [00:01:21]
+// Tcl Message: open_run impl_1 
+// HMemoryUtils.trashcanNow. Engine heap size: 1,313 MB. GUI used memory: 84 MB. Current time: 12/29/26, 6:52:14 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 1,877 MB. GUI used memory: 84 MB. Current time: 12/29/26, 6:52:34 PM ICT
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: POWER_CNS_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: POWER_REPORT_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: POWER_REPORT_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: FLOORPLAN_MODIFY
+// TclEventType: DESIGN_NEW
+// HMemoryUtils.trashcanNow. Engine heap size: 2,103 MB. GUI used memory: 84 MB. Current time: 12/29/26, 6:52:36 PM ICT
+// [Engine Memory]: 2,103 MB (+855267kb) [00:01:45]
+// Xgd.load filename: F:/Project/AES-128-IP/.Xil/Vivado-24760-LAPTOP-3O671DBN/xc7a35t_detail.xgd_51D4 elapsed time: 2.4s
+// DeviceModel: Load Xgds SwingWorker Join Forever elapsed time: 2.7s
+// TclEventType: DESIGN_NEW
+// [Engine Memory]: 2,449 MB (+252474kb) [00:01:51]
+// TclEventType: HFED_INIT_ROUTE_STORAGE_COMPLETED
+// RouteApi::loadEngineXgdAndInitRouteStorage elapsed time: 3.8s
+// DeviceView Instantiated
+// [GUI Memory]: 177 MB (+12831kb) [00:01:56]
+// WARNING: HEventQueue.dispatchEvent() is taking  5561 ms.
+// TclEventType: CURR_DESIGN_SET
+// Tcl Message: INFO: [Device 21-403] Loading part xc7a35ticsg324-1L 
+// Tcl Message: Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.485 . Memory (MB): peak = 2025.250 ; gain = 0.000 
+// Tcl Message: INFO: [Netlist 29-17] Analyzing 1051 Unisim elements for replacement INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds INFO: [Project 1-479] Netlist was created with Vivado 2025.2 INFO: [Project 1-570] Preparing netlist for logic optimization 
+// Tcl Message: Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 2135.391 ; gain = 2.414 
+// Tcl Message: INFO: [Timing 38-478] Restoring timing data from binary archive. INFO: [Timing 38-479] Binary timing data restore complete. INFO: [Project 1-856] Restoring constraints from binary archive. INFO: [Project 1-853] Binary constraint restore complete. INFO: [Designutils 20-5722] Start Reading Physical Databases. 
+// Tcl Message: Reading placement. 
+// Tcl Message: Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2751.949 ; gain = 0.000 
+// Tcl Message: Reading placer database... 
+// Tcl Message: Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2751.949 ; gain = 0.000 Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2751.949 ; gain = 0.000 Read placeStorage: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.194 . Memory (MB): peak = 2751.949 ; gain = 0.000 Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2751.949 ; gain = 0.000 
+// Tcl Message: Reading routing. 
+// Tcl Message: Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.088 . Memory (MB): peak = 2751.949 ; gain = 0.000 Read Physdb Files: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.311 . Memory (MB): peak = 2751.949 ; gain = 0.000 
+// Tcl Message: Restored from archive | CPU: 1.000000 secs | Memory: 0.000000 MB | 
+// Tcl Message: Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.312 . Memory (MB): peak = 2751.949 ; gain = 0.000 
+// Tcl Message: Generating merged BMM file for the design top 'platform_design_wrapper'... 
+// Tcl Message: INFO: [Memdata 28-144] Successfully populated the BRAM INIT strings from the following elf files: f:/Project/AES-128-IP/AES-128.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_0/data/mb_bootloop_le.elf  
+// Tcl Message: Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2751.949 ; gain = 0.000 
+// Tcl Message: INFO: [Project 1-111] Unisim Transformation Summary:   A total of 128 instances were transformed.   LUT6_2 => LUT6_2 (LUT5, LUT6): 79 instances   RAM16X1D => RAM32X1D (RAMD32(x2)): 32 instances   RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 16 instances   SRLC16E => SRL16E: 1 instance   
+// Elapsed time: 35 seconds
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // x (PAResourceOtoP.PAViews_PROJECT_SUMMARY, PlanAheadTabProject Summary)
+// TclEventType: CURR_DESIGN_SET
+// RouteApi: Init Delay Mediator Swing Worker Finished
+// ExpRunCommands.openImplResults elapsed time: 35.5s
+// TclEventType: DRC_ADDED
+// Tcl Message: open_run: Time (s): cpu = 00:00:40 ; elapsed = 00:00:35 . Memory (MB): peak = 3140.297 ; gain = 1322.902 
+// TclEventType: DRC_ADDED
+// TclEventType: METHODOLOGY_ADDED
+// TclEventType: POWER_UPDATED
+// [Engine Memory]: 2,577 MB (+5860kb) [00:02:01]
+// [GUI Memory]: 190 MB (+4121kb) [00:02:01]
+// [GUI Memory]: 201 MB (+1005kb) [00:02:01]
+// WARNING: HEventQueue.dispatchEvent() is taking  3885 ms.
+// TclEventType: TIMING_SUMMARY_UPDATED
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 142 MB. Current time: 12/29/26, 6:52:54 PM ICT
+// Elapsed Time for: 'PAResourceItoN.MsgLongTask_MESSAGE_LONG_TASK/q.a': 42s
+// 'ef' command handler elapsed time: 43 seconds
+// [GUI Memory]: 218 MB (+7955kb) [00:02:04]
+// WARNING: HEventQueue.dispatchEvent() is taking  1063 ms.
+dismissDialog("Open Implemented Design"); // bk (Open Implemented Design Progress)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 140 MB. Current time: 12/29/26, 6:52:56 PM ICT
+selectTab((HResource) null, (HResource) null, "Timing", 5); // ab
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Open Implemented Design, Report Utilization]", 29, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_RESOURCE_UTILIZATION
+selectButton(RDIResource.BaseDialog_OK, "OK", "Report Utilization"); // f (RDIResource.BaseDialog_OK)
+dismissDialog("Report Utilization"); // a (dialog0)
+// TclEventType: UTILIZATION_RESULT_GENERATED
+// Tcl Message: report_utilization -hierarchical_min_primitive_count 50 -name utilization_1 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 6:53:09 PM ICT
+dismissDialog("Report Utilization"); // bk (Report Utilization Progress)
+selectTab((HResource) null, (HResource) null, "Design Runs", 4); // ab
+selectTab((HResource) null, (HResource) null, "Utilization", 5); // ab
+// [GUI Memory]: 230 MB (+523kb) [00:02:21]
+expandTreeTable(PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TREETABLE, "platform_design_i (platform_design) ; 5959 ; 4008 ; 709 ; 128 ; 2097 ; 5788 ; 171 ; 8 ; 0 ; 4 ; 1 ; 1", 1); // y (PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TREETABLE, PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TABLE(Hierarchy))
+selectTreeTable(PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TREETABLE, "aes128_ip_0 (platform_design_aes128_ip_0_0) ; 3865 ; 1916 ; 600 ; 128 ; 1311 ; 3865 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0", 2, "aes128_ip_0 (platform_design_aes128_ip_0_0)", 0, true); // y (PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TREETABLE, PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TABLE(Hierarchy)) - Node
+selectTreeTable(PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TREETABLE, "aes128_ip_0 (platform_design_aes128_ip_0_0) ; 3865 ; 1916 ; 600 ; 128 ; 1311 ; 3865 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0", 2, "3865", 1, true); // y (PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TREETABLE, PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TABLE(Hierarchy)) - Node
+expandTreeTable(PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TREETABLE, "aes128_ip_0 (platform_design_aes128_ip_0_0) ; 3865 ; 1916 ; 600 ; 128 ; 1311 ; 3865 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0", 2); // y (PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TREETABLE, PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TABLE(Hierarchy))
+collapseTreeTable(PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TREETABLE, "aes128_ip_0 (platform_design_aes128_ip_0_0) ; 3865 ; 1916 ; 600 ; 128 ; 1311 ; 3865 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0", 2); // y (PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TREETABLE, PAResourceTtoZ.UtilizationHierViewTreeTablePanel_TABLE(Hierarchy))
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 6:53:36 PM ICT
+// Elapsed time: 50 seconds
+selectTab((HResource) null, (HResource) null, "Netlist", 1); // ab
+selectTab((HResource) null, (HResource) null, "Sources", 0); // ab
+selectTab((HResource) null, (HResource) null, "Device Constraints", 2); // ab
+selectTab((HResource) null, (HResource) null, "Timing", 6); // ab
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 6:54:17 PM ICT
+// Elapsed time: 23 seconds
+selectTab((HResource) null, (HResource) null, "Power", 7); // ab
+selectTab((HResource) null, (HResource) null, "Timing", 6); // ab
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 6:54:57 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 6:55:37 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 6:56:18 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 6:56:58 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 6:57:39 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 6:58:19 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 6:58:59 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 6:59:40 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:00:20 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:01:01 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:01:41 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:02:22 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:03:02 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:03:43 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:04:24 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:05:04 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:05:44 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:06:25 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:07:05 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:07:46 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:08:26 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:09:07 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:09:47 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:10:27 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:11:08 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:11:48 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:12:29 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:13:09 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:13:49 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:14:30 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 154 MB. Current time: 12/29/26, 7:15:10 PM ICT
+// Elapsed time: 1244 seconds
+selectTab((HResource) null, (HResource) null, "Reports", 3); // ab
+selectTab((HResource) null, (HResource) null, "Log", 2); // ab
+selectTab((HResource) null, (HResource) null, "Messages", 1); // ab
+selectTab((HResource) null, (HResource) null, "Log", 2); // ab
+selectTab((HResource) null, (HResource) null, "Reports", 3); // ab
+selectTab((HResource) null, (HResource) null, "Log", 2); // ab
+selectTab((HResource) null, (HResource) null, "Utilization", 5); // ab
+selectTab((HResource) null, (HResource) null, "Tcl Console", 0); // ab
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // h.b (RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE)
+// Tcl Command: '# Tao thu muc luu bao cao; set rpt_dir [file join [get_property DIRECTORY [current_project]] AES_REPORT]; ; file mkdir $rpt_dir; ; # 1. Bao cao tai nguyen tong the; report_utilization \;     -file [file join $rpt_dir 01_utilization.rpt]; ; # 2. Bao cao tai nguyen theo tung module; report_utilization \;     -hie...'
+// Tcl Command: '# Tao thu muc luu bao cao'
+// Tcl Command: 'set rpt_dir [file join [get_property DIRECTORY [current_project]] AES_REPORT]'
+// Tcl Command: ''
+// Tcl Command: 'file mkdir $rpt_dir'
+// Tcl Command: ''
+// Tcl Command: '# 1. Bao cao tai nguyen tong the'
+// Tcl Command: 'report_utilization \;     -file [file join $rpt_dir 01_utilization.rpt]'
+// Tcl Command: ''
+// Tcl Command: '# 2. Bao cao tai nguyen theo tung module'
+// Tcl Command: 'report_utilization \;     -hierarchical \;     -hierarchical_depth 20 \;     -hierarchical_min_primitive_count 0 \;     -file [file join $rpt_dir 02_utilization_hierarchical.rpt]'
+// Tcl Message: # Tao thu muc luu bao cao 
+// Tcl Message: set rpt_dir [file join [get_property DIRECTORY [current_project]] AES_REPORT] 
+// Tcl Message: F:/Project/AES-128-IP/AES_REPORT 
+// Tcl Message: file mkdir $rpt_dir 
+// Tcl Message: # 1. Bao cao tai nguyen tong the 
+// Tcl Message: report_utilization \     -file [file join $rpt_dir 01_utilization.rpt] 
+// Tcl Message: F:/Project/AES-128-IP/AES_REPORT/01_utilization.rpt 
+// Tcl Message: # 2. Bao cao tai nguyen theo tung module 
+// Tcl Message: report_utilization \     -hierarchical \     -hierarchical_depth 20 \     -hierarchical_min_primitive_count 0 \     -file [file join $rpt_dir 02_utilization_hierarchical.rpt] 
+// Tcl Command: ''
+// Tcl Command: '# 3. Bao cao timing'
+// Tcl Command: 'report_timing_summary \;     -delay_type min_max \;     -report_unconstrained \;     -max_paths 10 \;     -file [file join $rpt_dir 03_timing_summary.rpt]'
+// Tcl Message: F:/Project/AES-128-IP/AES_REPORT/02_utilization_hierarchical.rpt 
+// Tcl Message: # 3. Bao cao timing 
+// Tcl Message: report_timing_summary \     -delay_type min_max \     -report_unconstrained \     -max_paths 10 \     -file [file join $rpt_dir 03_timing_summary.rpt] 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs 
+// TclEventType: TIMING_RESULTS_STALE
+// Tcl Command: ''
+// Tcl Command: '# 4. Bao cao cong suat'
+// Tcl Command: 'report_power \;     -file [file join $rpt_dir 04_power.rpt]'
+// Tcl Message: # 4. Bao cao cong suat 
+// Tcl Message: report_power \     -file [file join $rpt_dir 04_power.rpt] 
+// Tcl Message: Command: report_power -file F:/Project/AES-128-IP/AES_REPORT/04_power.rpt Running Vector-less Activity Propagation... 
+// Tcl Message:  Finished Running Vector-less Activity Propagation 
+// TclEventType: POWER_UPDATED
+// Tcl Command: ''
+// Tcl Command: '# 5. Bao cao clock'
+// Tcl Command: 'report_clocks \;     -file [file join $rpt_dir 05_clocks.rpt]'
+// Tcl Command: ''
+// Tcl Command: '# 6. Bao cao duong timing setup'
+// Tcl Command: 'report_timing \;     -delay_type max \;     -max_paths 10 \;     -file [file join $rpt_dir 06_timing_setup.rpt]'
+// Tcl Command: ''
+// Tcl Command: '# 7. Bao cao duong timing hold'
+// Tcl Command: 'report_timing \;     -delay_type min \;     -max_paths 10 \;     -file [file join $rpt_dir 07_timing_hold.rpt]'
+// Tcl Command: ''
+// Tcl Command: '# 8. Kiem tra trang thai routing'
+// Tcl Command: 'report_route_status \;     -file [file join $rpt_dir 08_route_status.rpt]'
+// Tcl Command: ''
+// Tcl Command: '# 9. Luu thong tin project'
+// Tcl Command: 'set fp [open [file join $rpt_dir 09_project_info.txt] w]'
+// Tcl Command: ''
+// Tcl Command: 'puts $fp "Vivado: [version -short]"'
+// Tcl Command: 'puts $fp "Part: [get_property PART [current_project]]"'
+// Tcl Command: 'puts $fp "Top: [get_property TOP [current_fileset]]"'
+// Tcl Command: 'puts $fp "Design: [current_design]"'
+// Tcl Command: ''
+// Tcl Command: 'close $fp'
+// Tcl Command: ''
+// Tcl Command: 'puts "======================================"'
+// Tcl Command: 'puts "HOAN THANH XUAT BAO CAO"'
+// Tcl Command: 'puts "Thu muc: $rpt_dir"'
+// Tcl Command: 'puts "======================================"'
+// Tcl Message: 0 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered. report_power completed successfully 
+// Tcl Message: # 5. Bao cao clock 
+// Tcl Message: report_clocks \     -file [file join $rpt_dir 05_clocks.rpt] 
+// Tcl Message: F:/Project/AES-128-IP/AES_REPORT/05_clocks.rpt 
+// Tcl Message: # 6. Bao cao duong timing setup 
+// Tcl Message: report_timing \     -delay_type max \     -max_paths 10 \     -file [file join $rpt_dir 06_timing_setup.rpt] 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type max -sort_by slack. 
+// Tcl Message: # 7. Bao cao duong timing hold 
+// Tcl Message: report_timing \     -delay_type min \     -max_paths 10 \     -file [file join $rpt_dir 07_timing_hold.rpt] 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: min. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type min -sort_by slack. 
+// Tcl Message: # 8. Kiem tra trang thai routing 
+// Tcl Message: report_route_status \     -file [file join $rpt_dir 08_route_status.rpt] 
+// Tcl Message: # 9. Luu thong tin project 
+// Tcl Message: set fp [open [file join $rpt_dir 09_project_info.txt] w] 
+// Tcl Message: file1ce3f338160 
+// Tcl Message: puts $fp "Vivado: [version -short]" 
+// Tcl Message: puts $fp "Part: [get_property PART [current_project]]" 
+// Tcl Message: puts $fp "Top: [get_property TOP [current_fileset]]" 
+// Tcl Message: puts $fp "Design: [current_design]" 
+// Tcl Message: close $fp 
+// Tcl Message: puts "======================================" 
+// Tcl Message: ====================================== 
+// Tcl Message: puts "HOAN THANH XUAT BAO CAO" 
+// Tcl Message: HOAN THANH XUAT BAO CAO 
+// Tcl Message: puts "Thu muc: $rpt_dir" 
+// Tcl Message: Thu muc: F:/Project/AES-128-IP/AES_REPORT 
+// Tcl Message: puts "======================================" 
+// Tcl Message: ====================================== 
+dismissDialog("Tcl Command"); // bk (Tcl Command Progress)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:15:51 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:16:31 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:17:12 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:17:52 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:18:33 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:19:13 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:19:53 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:20:34 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:21:14 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:21:55 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:22:35 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:23:16 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:23:56 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:24:37 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:25:17 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:25:57 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:26:38 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:27:18 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:27:58 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:28:39 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:29:19 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:30:00 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:30:40 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:31:21 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:32:01 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:32:41 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:33:22 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:34:02 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:34:43 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:35:23 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:36:04 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:36:44 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:37:25 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:38:05 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:38:45 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:39:26 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:40:06 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:40:47 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:41:27 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:42:07 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:42:48 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:43:28 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:44:09 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:44:49 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:45:30 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:46:10 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:46:51 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:47:31 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:48:12 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:48:52 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:49:32 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:50:13 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 7:50:53 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:51:34 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:52:14 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:52:55 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:53:35 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:54:16 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:54:56 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:55:37 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:56:17 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:56:57 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:57:38 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:58:18 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:58:59 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 7:59:39 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:00:19 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 8:01:00 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 8:01:40 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:02:21 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:03:01 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:03:41 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 8:04:22 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 8:05:02 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:05:43 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:06:23 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:07:04 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:07:44 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:08:24 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:09:05 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:09:45 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:10:25 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:11:06 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:11:46 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:12:27 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:13:07 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:13:48 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:14:28 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:15:08 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 153 MB. Current time: 12/29/26, 8:15:49 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:16:29 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:17:10 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:17:50 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:18:31 PM ICT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,690 MB. GUI used memory: 155 MB. Current time: 12/29/26, 8:19:11 PM ICT

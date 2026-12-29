@@ -1,0 +1,63 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec 29 19:15:41 2026
+| Host         : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
+| Command      : report_clocks -file F:/Project/AES-128-IP/AES_REPORT/05_clocks.rpt
+| Design       : platform_design_wrapper
+| Device       : 7a35ti-csg324
+| Speed File   : -1L  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Report
+
+
+Attributes
+  P: Propagated
+  G: Generated
+  A: Auto-derived
+  R: Renamed
+  V: Virtual
+  I: Inverted
+  S: Pin phase-shifted with Latency mode
+
+Clock                                                              Period(ns)  Waveform(ns)    Attributes  Sources
+platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/DRCK    33.333      {0.000 16.667}  P           {platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/DRCK}
+platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE  33.333      {0.000 16.667}  P           {platform_design_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE}
+sys_clock                                                          10.000      {0.000 5.000}   P           {sys_clock}
+clk_out1_platform_design_clk_wiz_0_0                               10.000      {0.000 5.000}   P,G,A       {platform_design_i/clk_wiz_0/inst/mmcm_adv_inst/CLKOUT0}
+clkfbout_platform_design_clk_wiz_0_0                               10.000      {0.000 5.000}   P,G,A       {platform_design_i/clk_wiz_0/inst/mmcm_adv_inst/CLKFBOUT}
+
+
+====================================================
+Generated Clocks
+====================================================
+
+Generated Clock     : clk_out1_platform_design_clk_wiz_0_0
+Master Source       : platform_design_i/clk_wiz_0/inst/mmcm_adv_inst/CLKIN1
+Master Clock        : sys_clock
+Multiply By         : 1
+Generated Sources   : {platform_design_i/clk_wiz_0/inst/mmcm_adv_inst/CLKOUT0}
+
+Generated Clock     : clkfbout_platform_design_clk_wiz_0_0
+Master Source       : platform_design_i/clk_wiz_0/inst/mmcm_adv_inst/CLKIN1
+Master Clock        : sys_clock
+Multiply By         : 1
+Generated Sources   : {platform_design_i/clk_wiz_0/inst/mmcm_adv_inst/CLKFBOUT}
+
+
+
+====================================================
+User Uncertainty
+====================================================
+
+
+
+====================================================
+User Jitter
+====================================================
+
+Clock      Jitter(ns)
+sys_clock  0.100
+
